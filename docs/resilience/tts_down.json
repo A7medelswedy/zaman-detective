@@ -1,0 +1,55 @@
+{
+  "frame_max_ms": 23.3,
+  "frame_p99_ms": 8.0,
+  "frames": 8755,
+  "frames_over_50ms": 0,
+  "music_gap_worst_ms": 0.0,
+  "notes": [],
+  "ok": true,
+  "online_after_probe": true,
+  "playable": true,
+  "popups": [],
+  "row": "tts_down",
+  "slot_summaries": [
+    "خانة 1: 1 من 3 شظايا",
+    "خانة 2: فاضية",
+    "خانة 3: فاضية"
+  ],
+  "sounds": [
+    "music:pharaonic=playing"
+  ],
+  "total_s": 65.864,
+  "ttf_max_ms": 1863,
+  "turns": [
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "إيه اللي حصل هنا بالظبط؟",
+      "say": "يا سيدي، لا أجرؤ على الحديث! لكنني لاحظت أمراً مريباً، فمصاب",
+      "source": "online",
+      "ttf_ms": 1574
+    },
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "إنت كنت فين ساعة ما الحاجة اختفت؟",
+      "say": "كنت أحمل الحجارة الثقيلة لمرقد الفرعون، يا سيدي. حين غربت ال",
+      "source": "online",
+      "ttf_ms": 1554
+    },
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "شفت حد غريب؟",
+      "say": "لم أرَ أحداً يا سيدي، فكل العمال كانوا في خيامهم بعد شقاء ال",
+      "source": "online",
+      "ttf_ms": 1863
+    }
+  ],
+  "visible_errors": [],
+  "voice_overlap_ms": 0.0,
+  "window_s": 60.0
+}

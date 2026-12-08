@@ -1,0 +1,71 @@
+{
+  "eras": [
+    "pharaonic",
+    "prehistoric",
+    "fatimid"
+  ],
+  "reps": 1,
+  "layers": {
+    "offline_bank": {
+      "n": 451,
+      "schema_valid_pct": 100.0,
+      "guard_pass_pct": 99.8,
+      "era_leak_pct": 0.2,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 0,
+      "latency_ms_p95": 0,
+      "judge_mean": null,
+      "judge_n": 0,
+      "failure_reasons": {
+        "anachronism:ذهب": 1
+      }
+    },
+    "local": {
+      "n": 100,
+      "schema_valid_pct": 100.0,
+      "guard_pass_pct": 93.0,
+      "era_leak_pct": 6.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 5266,
+      "latency_ms_p95": 14427,
+      "judge_mean": null,
+      "judge_n": 0,
+      "failure_reasons": {
+        "anachronism:موبايل": 3,
+        "leaked_sem:f_stone_missing": 1,
+        "anachronism_sem:عربية": 1,
+        "anachronism_sem:موبايل": 1,
+        "anachronism_sem:انترنت": 1
+      }
+    },
+    "hybrid": {
+      "n": 100,
+      "schema_valid_pct": 83.0,
+      "guard_pass_pct": 83.0,
+      "era_leak_pct": 0.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 5160,
+      "latency_ms_p95": 6356,
+      "judge_mean": null,
+      "judge_n": 0,
+      "failure_reasons": {
+        "no_llm_answer": 17
+      },
+      "served_by": {
+        "local": 83,
+        "bank": 17
+      },
+      "attempts": {
+        "local:pass": 83,
+        "local:error:ReadTimeout": 13,
+        "local:guard:anachronism_sem:عربية": 2,
+        "local:guard:anachronism_sem:انترنت": 1,
+        "local:guard:prompt_leak": 1,
+        "local:guard:anachronism:موبايل": 1
+      }
+    }
+  }
+}

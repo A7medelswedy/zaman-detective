@@ -1,0 +1,45 @@
+# V17.2 free audio pipeline config (read by tools/gen_free_audio.py). Edit here, then:
+#   python tools/gen_free_audio.py voice    (generate missing clips only, never overwrites)
+#   python tools/gen_free_audio.py stt      (speech-to-text check of every generated clip)
+#   python tools/gen_free_audio.py status   (what exists, what is missing, licence rows)
+#
+# V18.1: the shipped clips are Gemini TTS (tools/gen_gemini_voice.py, same line list and ids). The edge-tts
+# profiles below are only a disabled last resort (`voice` needs ENABLE_EDGE_TTS=1).
+
+engine: edge-tts (free, no key). It calls Microsoft Edge's online "Read aloud" neural voices; it is an
+# UNOFFICIAL client of a Microsoft service (no SLA, terms may change). The game never calls it at run time:
+# every clip is pre-generated and shipped, so the offline path is the files themselves.
+# Only ar-EG voices are used (Egyptian Arabic). Characters differ by voice, rate, pitch and volume.
+
+engine: edge-tts
+loudness_target_lufs: -16.0   # same voice target as tools/audio/loudness.py
+peak_ceiling_dbfs: -1.0
+
+profiles:
+  archivist:   {voice: ar-EG-ShakirNeural, rate: "-10%", pitch: "-8Hz",  volume: "+0%"}   # older, calm, fatherly
+  forger:      {voice: ar-EG-ShakirNeural, rate: "-14%", pitch: "+3Hz",  volume: "-5%"}   # soft, persuasive
+  inner_voice: {voice: ar-EG-ShakirNeural, rate: "+8%",  pitch: "+10Hz", volume: "+0%"}   # 2026 student
+  narrator:    {voice: ar-EG-SalmaNeural,  rate: "-6%",  pitch: "+0Hz",  volume: "+0%"}   # history notes
+  tariq:       {voice: ar-EG-ShakirNeural, rate: "+6%",  pitch: "+2Hz",  volume: "+0%"}
+  umm_hamdan:  {voice: ar-EG-SalmaNeural,  rate: "-4%",  pitch: "-6Hz",  volume: "+0%"}
+  ayyub:       {voice: ar-EG-ShakirNeural, rate: "+2%",  pitch: "+6Hz",  volume: "+0%"}
+  hasan:       {voice: ar-EG-ShakirNeural, rate: "+4%",  pitch: "-4Hz",  volume: "+0%"}
+  qadi_ibrahim: {voice: ar-EG-ShakirNeural, rate: "-12%", pitch: "-12Hz", volume: "+0%"}
+  nassim:      {voice: ar-EG-ShakirNeural, rate: "-4%",  pitch: "-6Hz",  volume: "+0%"}
+
+# Fixed NPC lines (game/assets/audio/voice/npc/<npc>_<kind>.ogg, played by NpcVoice). Text follows the
+# "rudeness" reaction in content/voices.yaml. The 16+ existing greetings are never touched.
+npc_lines:
+  - {npc: tariq,        kind: t, text: "أعوذ بالله من البهتان! القاضي بيننا يا أخي، والكلام العالي ما يخوّفش تاجر."}
+  - {npc: umm_hamdan,   kind: t, text: "أنا ست في حماية الشرع، وما بخافش من الزعيق. اتكلم بأدب."}
+  - {npc: ayyub,        kind: t, text: "البيّنة على من ادّعى. لو معاك دليل، روح بيه للقاضي."}
+  - {npc: hasan,        kind: t, text: "هوّن عليك يا صاحبي، البحر نفسه ما بيزعقش كده."}
+  - {npc: qadi_ibrahim, kind: t, text: "من هدّد في مجلس القضاء أُخرج منه. احفظ لسانك."}
+  - {npc: nassim,       kind: t, text: "التهديد غش في الكلام، والمحتسب ما يخافش من غشاش."}
+
+# Lines hashed by text (game/assets/audio/voice/voice_<sha1[:10]>.ogg, played by Sound.play_voice) are
+# collected from code and content at run time: content/meta/meta.yaml (speaker -> profile, inner_voice,
+# history_ar), era history_note (narrator) and the Clock Room LINES in game/scripts/ui/clock_room_intro.gd.
+
+# SFX and music: one row per shipped file. Only CC0 / CC-BY sources. Loudness is normalised at play time by
+# game/data/audio_levels.json (tools/audio/loudness.py); `status` fails on any file without a row here.

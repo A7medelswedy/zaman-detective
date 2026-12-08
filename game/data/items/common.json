@@ -1,0 +1,55 @@
+{
+  "era": "common",
+  "currency": {
+    "id": "token",
+    "name_ar": "عملة المحقق"
+  },
+  "items": [
+    {
+      "id": "tool_ring_truth",
+      "name_ar": "خاتم الحقيقة",
+      "name_en": "Ring of Truth",
+      "rarity": "relic",
+      "type": "tool",
+      "value": 0,
+      "desc_ar": "يخلّي واحد يقول الحقيقة مرة واحدة. بس الشهادة المنتزعة بالإكراه مالهاش قيمة في المحكمة من غير ما حد يأيّدها.",
+      "uses": 3,
+      "sources": [
+        {
+          "kind": "quest",
+          "where": "hub_archivist"
+        }
+      ]
+    },
+    {
+      "id": "it_archivist_key",
+      "name_ar": "مفتاح أمين الأرشيف",
+      "name_en": "Archivist key",
+      "rarity": "relic",
+      "type": "key",
+      "value": 0,
+      "desc_ar": "بيفتح أبواب مش على الخريطة.",
+      "sources": [
+        {
+          "kind": "quest",
+          "where": "hub_archivist"
+        }
+      ]
+    },
+    {
+      "id": "it_cat_collar",
+      "name_ar": "طوق القطة",
+      "name_en": "The cat collar",
+      "rarity": "rare",
+      "type": "junk",
+      "value": 0,
+      "desc_ar": "القطة دايماً موجودة ومحدش فاهم ليه.",
+      "sources": [
+        {
+          "kind": "quest",
+          "where": "hub_archivist"
+        }
+      ]
+    }
+  ]
+}

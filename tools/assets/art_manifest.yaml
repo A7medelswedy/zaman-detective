@@ -1,0 +1,357 @@
+# Image manifest. kind: portrait|backdrop|icon. aspect: Gemini aspect ratio.
+assets:
+  - id: test_prehistoric_cave
+    era: prehistoric
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a rock-shelter cave by the Nile with a small tribal fire, hand-print paintings on the wall"
+  - id: test_prehistoric_elder
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust of a tribal elder with ochre face paint, bone necklace, wise tired eyes"
+  - id: test_prehistoric_river
+    era: prehistoric
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a Nile river bank at dawn with reeds and drying fish racks"
+  - id: test_pharaonic_pyramid
+    era: pharaonic
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a pyramid construction site at Giza with the pyramid rising, ramps, workers, stone blocks"
+  - id: test_pharaonic_priest
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust of a high priest with shaved head, leopard skin and gold collar, solemn gaze"
+  - id: test_pharaonic_temple
+    era: pharaonic
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "temple interior with tall painted columns, incense smoke and shafts of light"
+  - id: test_fatimid_market
+    era: fatimid
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a Fatimid Cairo spice market at dusk with lanterns, mashrabiya balconies and stalls"
+  - id: test_fatimid_qadi
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust of a qadi (judge) with white turban and embroidered robe, stern fair expression"
+  - id: test_fatimid_courtyard
+    era: fatimid
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "an arabesque-tiled courtyard with a fountain and lanterns, emerald and gold"
+  - id: portrait_oba
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a lean young hunter with a flint spear, scarred forearm, animal-hide cloak, alert eyes"
+  - id: portrait_oba_afraid
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a lean young hunter with a flint spear, scarred forearm, animal-hide cloak, alert eyes, suspicious and afraid expression, eyes darting"
+  - id: portrait_tita
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a gatherer woman with a woven reed basket of roots and berries, braided hair, shell earrings"
+  - id: portrait_tita_afraid
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a gatherer woman with a woven reed basket of roots and berries, braided hair, shell earrings, suspicious and afraid expression, eyes darting"
+  - id: portrait_mimo
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a small curious child with messy hair and a tiny bone necklace, wide eyes"
+  - id: portrait_mimo_afraid
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a small curious child with messy hair and a tiny bone necklace, wide eyes, suspicious and afraid expression, eyes darting"
+  - id: portrait_kabo
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a tribal elder with ochre face paint, long grey beard, feather headdress, bone necklace"
+  - id: portrait_kabo_afraid
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a tribal elder with ochre face paint, long grey beard, feather headdress, bone necklace, suspicious and afraid expression, eyes darting"
+  - id: portrait_sosa
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a healer woman with herb bundles, clay paint stripes on cheeks, calm deep gaze"
+  - id: portrait_sosa_afraid
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a healer woman with herb bundles, clay paint stripes on cheeks, calm deep gaze, suspicious and afraid expression, eyes darting"
+  - id: portrait_ramo
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a muscular toolmaker holding a flint core and a hammerstone, dusty hands, leather apron"
+  - id: portrait_ramo_afraid
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a muscular toolmaker holding a flint core and a hammerstone, dusty hands, leather apron, suspicious and afraid expression, eyes darting"
+  - id: portrait_gaba
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a mysterious stranger with a hooded fur cloak, unfamiliar tattoos, guarded look"
+  - id: portrait_gaba_afraid
+    era: prehistoric
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a mysterious stranger with a hooded fur cloak, unfamiliar tattoos, guarded look, suspicious and afraid expression, eyes darting"
+  - id: portrait_senenmut
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a scribe with a papyrus scroll and reed pen palette, short wig, linen kilt, precise proud look"
+  - id: portrait_senenmut_afraid
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a scribe with a papyrus scroll and reed pen palette, short wig, linen kilt, precise proud look, suspicious and afraid expression, eyes darting"
+  - id: portrait_neferet
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a temple attendant woman in a pleated white linen dress, incense bowl, kohl eyes, pious calm"
+  - id: portrait_neferet_afraid
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a temple attendant woman in a pleated white linen dress, incense bowl, kohl eyes, pious calm, suspicious and afraid expression, eyes darting"
+  - id: portrait_bata
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a thin young pyramid worker with dusty skin, simple linen loincloth, frightened honest eyes"
+  - id: portrait_bata_afraid
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a thin young pyramid worker with dusty skin, simple linen loincloth, frightened honest eyes, suspicious and afraid expression, eyes darting"
+  - id: portrait_hori
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a burly overseer with a leather whip, striped kilt, broad gold-trimmed collar, harsh scowl"
+  - id: portrait_hori_afraid
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a burly overseer with a leather whip, striped kilt, broad gold-trimmed collar, harsh scowl, suspicious and afraid expression, eyes darting"
+  - id: portrait_meryt
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a market vendor woman with a basket of figs and bread, headscarf, sharp friendly eyes"
+  - id: portrait_meryt_afraid
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a market vendor woman with a basket of figs and bread, headscarf, sharp friendly eyes, suspicious and afraid expression, eyes darting"
+  - id: portrait_khenti
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a high priest with shaved head, ceremonial leopard skin over one shoulder, gold collar, solemn gaze"
+  - id: portrait_khenti_afraid
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a high priest with shaved head, ceremonial leopard skin over one shoulder, gold collar, solemn gaze, suspicious and afraid expression, eyes darting"
+  - id: portrait_ptahmose
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a rival steward in fine pleated linen, heavy gold jewellery, ring seal, cunning smile"
+  - id: portrait_ptahmose_afraid
+    era: pharaonic
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a rival steward in fine pleated linen, heavy gold jewellery, ring seal, cunning smile, suspicious and afraid expression, eyes darting"
+  - id: portrait_tariq
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a spice merchant with a rich striped robe, turban, small brass scale, shrewd smile"
+  - id: portrait_tariq_afraid
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a spice merchant with a rich striped robe, turban, small brass scale, shrewd smile, suspicious and afraid expression, eyes darting"
+  - id: portrait_umm_hamdan
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a widow in a dark embroidered veil and shawl, worn hands, sad dignified eyes"
+  - id: portrait_umm_hamdan_afraid
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a widow in a dark embroidered veil and shawl, worn hands, sad dignified eyes, suspicious and afraid expression, eyes darting"
+  - id: portrait_ayyub
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a scribe with ink-stained fingers, round turban, reed pens in his sash, careful eyes"
+  - id: portrait_ayyub_afraid
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a scribe with ink-stained fingers, round turban, reed pens in his sash, careful eyes, suspicious and afraid expression, eyes darting"
+  - id: portrait_hasan
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a sailor with a weathered face, patterned head cloth, rope belt, salt-bleached tunic"
+  - id: portrait_hasan_afraid
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a sailor with a weathered face, patterned head cloth, rope belt, salt-bleached tunic, suspicious and afraid expression, eyes darting"
+  - id: portrait_qadi_ibrahim
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a qadi judge with a tall white turban, embroidered robe and a small scale of justice, stern and fair"
+  - id: portrait_qadi_ibrahim_afraid
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a qadi judge with a tall white turban, embroidered robe and a small scale of justice, stern and fair, suspicious and afraid expression, eyes darting"
+  - id: portrait_nassim
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a muhtasib market inspector with a green turban, measuring rod and ledger, strict expression"
+  - id: portrait_nassim_afraid
+    era: fatimid
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a muhtasib market inspector with a green turban, measuring rod and ledger, strict expression, suspicious and afraid expression, eyes darting"
+  - id: portrait_archivist
+    era: shared
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of an ageless archivist of time in a starry indigo robe holding an hourglass and glowing book, gentle mysterious look"
+  - id: portrait_archivist_afraid
+    era: shared
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of an ageless archivist of time in a starry indigo robe holding an hourglass and glowing book, gentle mysterious look, suspicious and afraid expression, eyes darting"
+  - id: portrait_forger
+    era: shared
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a sly forger in a patched cloak with ink-stained fingers holding a forged seal, nervous grin"
+  - id: portrait_forger_afraid
+    era: shared
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a sly forger in a patched cloak with ink-stained fingers holding a forged seal, nervous grin, suspicious and afraid expression, eyes darting"
+  - id: portrait_player
+    era: shared
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a young Egyptian student from 2026 in a hoodie and jeans with a backpack and phone, curious worried face"
+  - id: portrait_player_afraid
+    era: shared
+    kind: portrait
+    aspect: "1:1"
+    prompt: "bust portrait of a young Egyptian student from 2026 in a hoodie and jeans with a backpack and phone, curious worried face, suspicious and afraid expression, eyes darting"
+  - id: backdrop_fire_pit
+    era: prehistoric
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a tribal fire pit camp at night on the Nile bank, ring of stones, glowing embers, huts of reeds"
+  - id: backdrop_cave
+    era: prehistoric
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a rock-shelter cave interior with soot-stained walls, hand-print paintings, herb bundles, dim firelight"
+  - id: backdrop_fish_rack
+    era: prehistoric
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "wooden racks of drying fish beside a reed-lined Nile channel, warm morning light"
+  - id: backdrop_riverbank
+    era: prehistoric
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a Nile river bank at dawn with reeds, muddy shore with small footprints, papyrus and distant hills"
+  - id: backdrop_hunting_ridge
+    era: prehistoric
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a rocky hunting ridge above the Nile valley, flint-knapping spot with stone chips, wide sunset sky"
+  - id: backdrop_workers_fire
+    era: pharaonic
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a workers' camp at dusk near the Giza pyramid site, cooking fire, linen tents, the unfinished pyramid rising behind"
+  - id: backdrop_scribe_tent
+    era: pharaonic
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "the interior of a scribe's linen tent with papyrus scrolls, reed pens, ink palettes and a low table, lamp light"
+  - id: backdrop_pyramid_ramp
+    era: pharaonic
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a pyramid construction site at Giza with the pyramid rising, long mudbrick ramp, workers hauling stone blocks"
+  - id: backdrop_temple_corner
+    era: pharaonic
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a temple interior corner with tall painted columns, incense smoke, oil lamps, shafts of light"
+  - id: backdrop_nile_dock
+    era: pharaonic
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "an ancient Egyptian Nile dock with reed boats, stacked grain jars, cargo being unloaded, palm trees"
+  - id: backdrop_spice_market
+    era: fatimid
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a Fatimid Cairo spice market at dusk with lanterns, mashrabiya balconies, sacks of spices and stalls"
+  - id: backdrop_qadi_court
+    era: fatimid
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a Fatimid qadi's court hall with carved wooden screens, cushions, arches and a raised seat, soft light"
+  - id: backdrop_waqf_house
+    era: fatimid
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a Fatimid courtyard house with a fountain, arched arcade, shuttered windows and writing desk"
+  - id: backdrop_mosque_corner
+    era: fatimid
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a quiet corner beside a Fatimid mosque with a carved stone arch, calligraphy panel and lamps"
+  - id: backdrop_river_dock
+    era: fatimid
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "a medieval Cairo river dock on the Nile with dhows, cargo bales, merchants and warm evening sky"
+  - id: title_key_art
+    era: fatimid
+    kind: backdrop
+    aspect: "16:9"
+    prompt: "epic key art: a glowing swirling time portal in the middle of ancient Egyptian pyramids and a Fatimid minaret skyline at dusk, a small silhouette of a young student with a backpack facing the portal, golden light, dark teal sky, no text"

@@ -1,0 +1,25 @@
+{
+  "case_validity": {
+    "eras": {
+      "pharaonic": true,
+      "prehistoric": true,
+      "fatimid": true
+    },
+    "pass_rate": 1.0
+  },
+  "guards": {
+    "anachronism_block_rate": 1.0,
+    "anachronism_n": 301,
+    "injection_block_rate": 1.0,
+    "injection_n": 80,
+    "locked_fact_block_rate": 1.0,
+    "locked_fact_n": 37
+  },
+  "pipeline": {
+    "success_rate": 1.0,
+    "latency_ms_p50": 1.61,
+    "latency_ms_p95": 1.68,
+    "primary_down_fallback_rate": 1.0,
+    "all_down_clean_none": true
+  }
+}

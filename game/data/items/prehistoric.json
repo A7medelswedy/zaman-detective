@@ -1,0 +1,244 @@
+{
+  "era": "prehistoric",
+  "currency": {
+    "id": "shell_bead",
+    "name_ar": "خرزة صدف"
+  },
+  "items": [
+    {
+      "id": "it_fish_bone_tally",
+      "name_ar": "عصاية العدّ",
+      "name_en": "Tally stick",
+      "rarity": "uncommon",
+      "type": "clue",
+      "value": 2,
+      "desc_ar": "عصاية عليها خدوش. مين قال إن الحساب اتخترع في المدرسة؟",
+      "grants_clue": "c_fish_missing",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "mimo",
+          "min_trust": 1
+        },
+        {
+          "kind": "trade",
+          "where": "ramo",
+          "price": 3
+        }
+      ]
+    },
+    {
+      "id": "it_soot_flake",
+      "name_ar": "قشرة سناج",
+      "name_en": "Soot flake",
+      "rarity": "common",
+      "type": "clue",
+      "value": 1,
+      "desc_ar": "سواد من جوه الكهف، وريحته دخان جديد.",
+      "grants_clue": "c_cave_soot",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "hidden",
+          "where": "o_cave_soot",
+          "needs_tool": "tool_lantern"
+        },
+        {
+          "kind": "npc",
+          "where": "sosa",
+          "min_trust": 2
+        }
+      ]
+    },
+    {
+      "id": "it_guard_stick_notch",
+      "name_ar": "عود حراسة سليم",
+      "name_en": "Unused guard stick",
+      "rarity": "common",
+      "type": "clue",
+      "value": 1,
+      "desc_ar": "عود الليلة دي لسه سليم... يعني محدش استلم الحراسة.",
+      "grants_clue": "c_guard_sticks",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "kabo",
+          "min_trust": 2
+        },
+        {
+          "kind": "trade",
+          "where": "gaba",
+          "price": 2
+        }
+      ]
+    },
+    {
+      "id": "it_flint_chip",
+      "name_ar": "شظية صوان",
+      "name_en": "Flint chip",
+      "rarity": "uncommon",
+      "type": "clue",
+      "value": 2,
+      "desc_ar": "حادة كفاية تقطع الصبر. لسه طازة.",
+      "grants_clue": "c_flint_chips",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "trade",
+          "where": "ramo",
+          "price": 2
+        },
+        {
+          "kind": "npc",
+          "where": "ramo",
+          "min_trust": 2
+        }
+      ]
+    },
+    {
+      "id": "it_footprint_cast",
+      "name_ar": "قالب أثر قدم",
+      "name_en": "Footprint cast",
+      "rarity": "rare",
+      "type": "clue",
+      "value": 4,
+      "desc_ar": "طين اتشكّل على أثر. قدم صغيرة، ماشية من النهر ناحية الكهف.",
+      "grants_clue": "c_footprints",
+      "admissibility": "hearsay",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "gaba",
+          "min_trust": 2
+        },
+        {
+          "kind": "trade",
+          "where": "sosa",
+          "price": 3
+        }
+      ],
+      "combine": {
+        "with": "it_ochre_pot",
+        "makes": "it_marked_cast"
+      }
+    },
+    {
+      "id": "it_ochre_pot",
+      "name_ar": "مغرة حمراء",
+      "name_en": "Red ochre",
+      "rarity": "common",
+      "type": "trade",
+      "value": 2,
+      "desc_ar": "بتلوّن اللي يلمسها. المجرم الذكي بيغسل إيده.",
+      "sources": [
+        {
+          "kind": "trade",
+          "where": "sosa",
+          "price": 2
+        }
+      ]
+    },
+    {
+      "id": "it_marked_cast",
+      "name_ar": "قالب مؤشَّر بالمغرة",
+      "name_en": "Ochre-marked cast",
+      "rarity": "rare",
+      "type": "clue",
+      "value": 5,
+      "desc_ar": "المغرة ظهّرت تفاصيل ماكانتش باينة.",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "combine",
+          "where": "it_footprint_cast"
+        }
+      ]
+    },
+    {
+      "id": "tool_lantern",
+      "name_ar": "مشعل صغير",
+      "name_en": "Small torch",
+      "rarity": "common",
+      "type": "tool",
+      "value": 3,
+      "desc_ar": "بيكشف الأثر في الضلمة. استخدامات محدودة.",
+      "uses": 3,
+      "sources": [
+        {
+          "kind": "trade",
+          "where": "ramo",
+          "price": 2
+        },
+        {
+          "kind": "npc",
+          "where": "kabo",
+          "min_trust": 1
+        }
+      ]
+    },
+    {
+      "id": "it_shell_necklace",
+      "name_ar": "عقد صدف",
+      "name_en": "Shell necklace",
+      "rarity": "uncommon",
+      "type": "trade",
+      "value": 5,
+      "desc_ar": "عملة القبيلة، وكمان شكلها حلو.",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "mimo",
+          "min_trust": 1
+        }
+      ]
+    },
+    {
+      "id": "it_herb_bundle",
+      "name_ar": "حزمة أعشاب",
+      "name_en": "Herb bundle",
+      "rarity": "common",
+      "type": "clue",
+      "value": 1,
+      "desc_ar": "ريحتها حلوة، بس مش هي اللي عملت المصيبة.",
+      "grants_clue": "c_herbs",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "sosa",
+          "min_trust": 1
+        },
+        {
+          "kind": "trade",
+          "where": "mimo",
+          "price": 1
+        }
+      ]
+    },
+    {
+      "id": "it_totem_charm",
+      "name_ar": "تميمة عضم",
+      "name_en": "Bone charm",
+      "rarity": "uncommon",
+      "type": "clue",
+      "value": 2,
+      "desc_ar": "حد وقّعها بسرعة وهو بيجري.",
+      "grants_clue": "c_charm",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "gaba",
+          "min_trust": 1
+        },
+        {
+          "kind": "trade",
+          "where": "kabo",
+          "price": 2
+        }
+      ]
+    }
+  ]
+}

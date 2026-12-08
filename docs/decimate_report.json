@@ -1,0 +1,128 @@
+{
+ "game/assets/3d/buildings/bazaar/Abacus.glb": {
+  "before": 18276,
+  "planar": 18080,
+  "after": 14997,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/buildings/bazaar/Carpet_Roll.glb": {
+  "before": 30456,
+  "planar": 30252,
+  "after": 15227,
+  "target": 15228,
+  "merged_materials": 0
+ },
+ "game/assets/3d/buildings/egyptian_temples/scene.gltf": {
+  "before": 48874,
+  "planar": 42860,
+  "after": 24435,
+  "target": 24437,
+  "merged_materials": 0
+ },
+ "game/assets/3d/buildings/madrasa/Date_Palm.glb": {
+  "before": 15134,
+  "planar": 15134,
+  "after": 15134,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/buildings/madrasa/Pigeon_Cote.glb": {
+  "before": 17954,
+  "planar": 17954,
+  "after": 14997,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/buildings/minaret_v2/scene.gltf": {
+  "before": 19647,
+  "planar": 19324,
+  "after": 15000,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/buildings/mosque_bab_al_djazira/scene.gltf": {
+  "before": 28849,
+  "planar": 28409,
+  "after": 14939,
+  "target": 15000,
+  "merged_materials": 24
+ },
+ "game/assets/3d/buildings/temple_of_horus/scene.gltf": {
+  "before": 31255,
+  "planar": 30245,
+  "after": 15496,
+  "target": 15627,
+  "merged_materials": 34
+ },
+ "game/assets/3d/props/animals/donkey.glb": {
+  "before": 123288,
+  "planar": 96383,
+  "after": 14996,
+  "target": 15000,
+  "merged_materials": 1
+ },
+ "game/assets/3d/props/animals/goat.glb": {
+  "before": 115632,
+  "planar": 90811,
+  "after": 14998,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/props/ph/boulder_01/boulder_01.gltf": {
+  "before": 66122,
+  "planar": 65854,
+  "after": 26126,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/props/ph/brass_vase_01/brass_vase_01.gltf": {
+  "before": 21440,
+  "planar": 20162,
+  "after": 15000,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/props/ph/namaqualand_boulder_02/namaqualand_boulder_02.gltf": {
+  "before": 97964,
+  "planar": 97524,
+  "after": 14999,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/props/ph/tree_stump_01/tree_stump_01.gltf": {
+  "before": 41046,
+  "planar": 40347,
+  "after": 14999,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/props/ph/wicker_basket_01/wicker_basket_01.gltf": {
+  "before": 22276,
+  "planar": 21145,
+  "after": 15000,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/props/ph/wicker_basket_02/wicker_basket_02.gltf": {
+  "before": 17850,
+  "planar": 17741,
+  "after": 14998,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/props/ph/wooden_barrels_01/wooden_barrels_01.gltf": {
+  "before": 33142,
+  "planar": 31691,
+  "after": 14987,
+  "target": 15000,
+  "merged_materials": 0
+ },
+ "game/assets/3d/props/prehistoric/cave.glb": {
+  "before": 32082,
+  "planar": 22759,
+  "after": 14999,
+  "target": 15000,
+  "merged_materials": 2
+ }
+}

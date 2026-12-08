@@ -1,0 +1,107 @@
+{
+ "ayyub": {
+  "eye_m": 1.563,
+  "height_m": 1.678,
+  "tris": 31050
+ },
+ "bata": {
+  "eye_m": 1.39,
+  "height_m": 1.494,
+  "tris": 28516
+ },
+ "detective": {
+  "eye_m": 1.722,
+  "height_m": 1.84,
+  "tris": 34996
+ },
+ "gaba": {
+  "eye_m": 1.603,
+  "height_m": 1.709,
+  "tris": 35084
+ },
+ "hasan": {
+  "eye_m": 1.733,
+  "height_m": 1.844,
+  "tris": 37697
+ },
+ "hori": {
+  "eye_m": 1.984,
+  "height_m": 2.101,
+  "tris": 31367
+ },
+ "kabo": {
+  "eye_m": 1.56,
+  "height_m": 1.671,
+  "tris": 39745
+ },
+ "khenti": {
+  "eye_m": 1.987,
+  "height_m": 2.113,
+  "tris": 32690
+ },
+ "meryt": {
+  "eye_m": 1.443,
+  "height_m": 1.542,
+  "tris": 33908
+ },
+ "mimo": {
+  "eye_m": 1.288,
+  "height_m": 1.39,
+  "tris": 33082
+ },
+ "nassim": {
+  "eye_m": 1.903,
+  "height_m": 2.016,
+  "tris": 35835
+ },
+ "neferet": {
+  "eye_m": 1.54,
+  "height_m": 1.657,
+  "tris": 39199
+ },
+ "oba": {
+  "eye_m": 2.127,
+  "height_m": 2.252,
+  "tris": 38945
+ },
+ "ptahmose": {
+  "eye_m": 1.624,
+  "height_m": 1.731,
+  "tris": 38180
+ },
+ "qadi_ibrahim": {
+  "eye_m": 1.935,
+  "height_m": 2.06,
+  "tris": 35211
+ },
+ "ramo": {
+  "eye_m": 1.822,
+  "height_m": 1.939,
+  "tris": 35882
+ },
+ "senenmut": {
+  "eye_m": 1.696,
+  "height_m": 1.816,
+  "tris": 34354
+ },
+ "sosa": {
+  "eye_m": 1.599,
+  "height_m": 1.709,
+  "tris": 38416
+ },
+ "tariq": {
+  "eye_m": 1.91,
+  "height_m": 2.031,
+  "tris": 37755
+ },
+ "tita": {
+  "eye_m": 1.3,
+  "height_m": 1.399,
+  "tris": 37512
+ },
+ "umm_hamdan": {
+  "eye_m": 1.426,
+  "height_m": 1.526,
+  "tris": 33047
+ }
+}

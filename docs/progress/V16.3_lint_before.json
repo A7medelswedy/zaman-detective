@@ -1,0 +1,51 @@
+{
+ "counts": {
+  "bank_lines": 461,
+  "content_lines": 183,
+  "inner_voice_lines": 41
+ },
+ "summary": {
+  "dup_cross": 1,
+  "era_word": 1,
+  "short": 4,
+  "foreign": 0,
+  "dup_npc": 0,
+  "register": 0
+ },
+ "worst_npcs": {
+  "pharaonic/ptahmose": 1,
+  "fatimid/hasan": 1
+ },
+ "issues": {
+  "dup_cross": [
+   [
+    "pharaonic/ptahmose/ask_about_bata",
+    "(also khenti) عامل صغير لا أعرفه."
+   ]
+  ],
+  "short": [
+   [
+    "fatimid/tariq/unknown",
+    "في أمر آخر؟"
+   ],
+   [
+    "fatimid/ayyub/farewell",
+    "الله يوفّقك."
+   ],
+   [
+    "fatimid/hasan/farewell",
+    "الله يسلّمك."
+   ],
+   [
+    "fatimid/hasan/unknown",
+    "لا أعرف."
+   ]
+  ],
+  "era_word": [
+   [
+    "fatimid/hasan/exhausted",
+    "[باشا] دي كل حكايتي يا باشا. لو عايز حكاية تانية اسألني عن البحر."
+   ]
+  ]
+ }
+}

@@ -1,0 +1,6313 @@
+{
+ "game/assets/3d/anims/ual1.glb": {
+  "tris": 0,
+  "meshes": 0,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 0,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 2795,
+  "seconds": 1.96
+ },
+ "game/assets/3d/buildings/bazaar/Abacus.glb": {
+  "tris": 14997,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.04
+ },
+ "game/assets/3d/buildings/bazaar/Awning_Sail.glb": {
+  "tris": 2948,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Balance_Scale.glb": {
+  "tris": 4700,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Brass_Ewer.glb": {
+  "tris": 2688,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Caravan_Court_Base.glb": {
+  "tris": 3300,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Cargo_Pannier.glb": {
+  "tris": 6000,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Carpet_Roll.glb": {
+  "tris": 15227,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/bazaar/Carved_Entrance_Door.glb": {
+  "tris": 7508,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/bazaar/Coin_Counting_Board.glb": {
+  "tris": 3780,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Courtyard_Arcade_Corner.glb": {
+  "tris": 9176,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/bazaar/Courtyard_Arcade_Straight.glb": {
+  "tris": 4588,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Courtyard_Paving.glb": {
+  "tris": 5100,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Covered_Stable_Bay.glb": {
+  "tris": 5100,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Cushioned_Settle.glb": {
+  "tris": 6096,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Dried_Fruit_Tray.glb": {
+  "tris": 11792,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/bazaar/Folded_Cloth_Stack.glb": {
+  "tris": 1500,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Folded_Tent_Bundle.glb": {
+  "tris": 1044,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Grain_Measure.glb": {
+  "tris": 1760,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Lantern_Bracket.glb": {
+  "tris": 692,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Ledger_Stand.glb": {
+  "tris": 5196,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Lidded_Grain_Jar.glb": {
+  "tris": 1968,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Lodging_Key_Rack.glb": {
+  "tris": 5080,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Low_Tea_Table.glb": {
+  "tris": 4596,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Merchant_Seal.glb": {
+  "tris": 752,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Nested_Trade_Weights.glb": {
+  "tris": 3392,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Oil_Lantern.glb": {
+  "tris": 2144,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Pack_Saddle.glb": {
+  "tris": 4128,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Parapet_Return.glb": {
+  "tris": 1200,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Rolled_Sleeping_Mat.glb": {
+  "tris": 1408,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Roofed_Merchant_Lodging.glb": {
+  "tris": 11604,
+  "meshes": 6,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/bazaar/Rooftop_Stair.glb": {
+  "tris": 11100,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Rope_Coil_Rack.glb": {
+  "tris": 12744,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/bazaar/Saddle_Stand.glb": {
+  "tris": 4596,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Saddlebag_Pair.glb": {
+  "tris": 3124,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Sealed_Document_Tube.glb": {
+  "tris": 1000,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Spice_Chest.glb": {
+  "tris": 3672,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Spice_Scoop.glb": {
+  "tris": 1704,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Stable_Muck_Cart.glb": {
+  "tris": 4612,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Sunshade_Frame.glb": {
+  "tris": 3600,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Tea_Brazier.glb": {
+  "tris": 4608,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Tea_Serving_Tray.glb": {
+  "tris": 3584,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Tether_Rail.glb": {
+  "tris": 3568,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.05
+ },
+ "game/assets/3d/buildings/bazaar/Textile_Hanging_Rail.glb": {
+  "tris": 9220,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/bazaar/Trading_Counter.glb": {
+  "tris": 4896,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Traveling_Chest.glb": {
+  "tris": 3036,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Vaulted_Gatehouse.glb": {
+  "tris": 7588,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Water_Trough.glb": {
+  "tris": 2400,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Well_Curb.glb": {
+  "tris": 1552,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/bazaar/Well_Windlass.glb": {
+  "tris": 7848,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/bazaar/Woven_Stool.glb": {
+  "tris": 9696,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/column_painted/scene.gltf": {
+  "tris": 4914,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "Material.001_baseColor.png",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   },
+   {
+    "name": "Material.001_metallicRoughness.png",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.19
+ },
+ "game/assets/3d/buildings/egyptian_temples/scene.gltf": {
+  "tris": 24435,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "egypt_temple_1.001_baseColor.png",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   },
+   {
+    "name": "egypt_temple_1_baseColor.png",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   },
+   {
+    "name": "egypt_temple_2_baseColor.png",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.4
+ },
+ "game/assets/3d/buildings/madrasa/Ablution_Fountain.glb": {
+  "tris": 3564,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Book_Chest.glb": {
+  "tris": 1080,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 2,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Boundary_Wall_Run.glb": {
+  "tris": 1764,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Candle_Stand.glb": {
+  "tris": 232,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Carved_Plaster_Band.glb": {
+  "tris": 1444,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Cistern_Cover.glb": {
+  "tris": 800,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Courtyard_Arcade_Bay.glb": {
+  "tris": 5280,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Courtyard_Arcade_Corner.glb": {
+  "tris": 7305,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/madrasa/Courtyard_Paving_Module.glb": {
+  "tris": 204,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Courtyard_Stone_Bench.glb": {
+  "tris": 240,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Courtyard_Sundial.glb": {
+  "tris": 1772,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Courtyard_Tree_In_A_Well.glb": {
+  "tris": 968,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Courtyard_Wall_Bay.glb": {
+  "tris": 936,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Date_Palm.glb": {
+  "tris": 15134,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.04
+ },
+ "game/assets/3d/buildings/madrasa/Desert_Ground_Module.glb": {
+  "tris": 732,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Desert_Ground_Module_Dark.glb": {
+  "tris": 732,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Flat_Roof_Slab.glb": {
+  "tris": 348,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Floor_Cushion_Set.glb": {
+  "tris": 728,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Folding_Book_Rest.glb": {
+  "tris": 996,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Folding_Screen_Cane_lattice.glb": {
+  "tris": 3564,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 4,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Folding_Screen_Honeycomb_lattice.glb": {
+  "tris": 3600,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 4,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Folding_Screen_Star_lattice.glb": {
+  "tris": 4752,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 4,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Glazed_Dome_On_Drum_Large.glb": {
+  "tris": 6062,
+  "meshes": 6,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/madrasa/Half_Dome_Hood.glb": {
+  "tris": 3180,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Hanging_Lamp_Large.glb": {
+  "tris": 1200,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 1,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Hanging_Lamp_Small.glb": {
+  "tris": 1200,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 1,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Hypostyle_Prayer_Bay.glb": {
+  "tris": 2652,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Inkwell_And_Pen_Box.glb": {
+  "tris": 760,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 2,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Iron_Window_Grille.glb": {
+  "tris": 1200,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Laid_Mat_Run.glb": {
+  "tris": 528,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Low_Study_Desk.glb": {
+  "tris": 756,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Madrasa_Study_Cell_Front.glb": {
+  "tris": 4920,
+  "meshes": 7,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 2,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/madrasa/Matting_Roll.glb": {
+  "tris": 380,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Minaret_Balcony.glb": {
+  "tris": 11160,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.04
+ },
+ "game/assets/3d/buildings/madrasa/Minaret_Base.glb": {
+  "tris": 2036,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Minaret_Cap.glb": {
+  "tris": 2216,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Minaret_Shaft_Section.glb": {
+  "tris": 1504,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Minbar_With_Canopy.glb": {
+  "tris": 7130,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Muqarnas_Corbel_Block.glb": {
+  "tris": 912,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Painted_Ceiling_Coffer.glb": {
+  "tris": 1044,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Pigeon_Cote.glb": {
+  "tris": 14997,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.04
+ },
+ "game/assets/3d/buildings/madrasa/Plaster_Dome_On_Drum_Small.glb": {
+  "tris": 2424,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Plaster_Floor_Slab.glb": {
+  "tris": 120,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Prayer_Hall_Column.glb": {
+  "tris": 756,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Precinct_Gate.glb": {
+  "tris": 3904,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 4,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Qibla_Wall_Section_With_Mihrab.glb": {
+  "tris": 5052,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Sand_Drift.glb": {
+  "tris": 560,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.0
+ },
+ "game/assets/3d/buildings/madrasa/Shade_Canopy_On_Poles.glb": {
+  "tris": 3152,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Shoe_Rack.glb": {
+  "tris": 2484,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Squinch_Corner_Section.glb": {
+  "tris": 2064,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Standing_Lamp.glb": {
+  "tris": 1042,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Stepped_Entrance_Portal.glb": {
+  "tris": 7068,
+  "meshes": 7,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 7,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/madrasa/Tiled_Dado_Panel_Run.glb": {
+  "tris": 1164,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/madrasa/Tiled_Dado_Panel_Run_Turquoise.glb": {
+  "tris": 1164,
+  "meshes": 5,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Volume_Shelf_Run.glb": {
+  "tris": 13176,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/madrasa/Wall_Corner_Pier.glb": {
+  "tris": 504,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Wall_Lantern_Bracket.glb": {
+  "tris": 1004,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Water_Channel_Runnel.glb": {
+  "tris": 468,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/madrasa/Well_Head_With_Windlass.glb": {
+  "tris": 1280,
+  "meshes": 8,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 1,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/memphis_palace/scene.gltf": {
+  "tris": 968,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "material_baseColor.png",
+    "w": 1024,
+    "h": 512,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.04
+ },
+ "game/assets/3d/buildings/minaret_v2/scene.gltf": {
+  "tris": 15000,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "tower_mat_baseColor.jpeg",
+    "w": 4096,
+    "h": 4096,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.26
+ },
+ "game/assets/3d/buildings/mosque_bab_al_djazira/scene.gltf": {
+  "tris": 14939,
+  "meshes": 100,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 76,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "material_0_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_102_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_104_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_105_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_107_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_10_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_110_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_111_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_113_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_115_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_117_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_118_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_120_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_122_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_124_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_126_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_129_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_12_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_13_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_14_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_16_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_17_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_19_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_1_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_21_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_22_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_24_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_26_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_29_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_2_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_31_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_32_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_33_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_34_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_36_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_38_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_39_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_41_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_43_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_45_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_46_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_48_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_4_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_50_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_52_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_54_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_57_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_58_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_59_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_61_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_62_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_65_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_66_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_67_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_69_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_6_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_70_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_72_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_73_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_75_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_77_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_78_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_80_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_83_baseColor.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_84_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_86_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_88_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_8_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_90_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_93_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_95_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_97_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_98_baseColor.png",
+    "w": 256,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "material_99_baseColor.png",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   },
+   {
+    "name": "material_baseColor.jpeg",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.62
+ },
+ "game/assets/3d/buildings/prehist/Assembled_Survivor_Site.glb": {
+  "tris": 13836,
+  "meshes": 28,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.1
+ },
+ "game/assets/3d/buildings/prehist/Bone_Lashed_Pole.glb": {
+  "tris": 76,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Branch_Braced_Wall.glb": {
+  "tris": 864,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Branch_Corner_Walkway.glb": {
+  "tris": 140,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Ceremonial_Signal_Post.glb": {
+  "tris": 96,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Ceremonial_Triangle_Platform.glb": {
+  "tris": 332,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Clay_Baking_Oven.glb": {
+  "tris": 532,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Clay_Pot_Drying_Rack.glb": {
+  "tris": 264,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Communal_Basket_Shelves.glb": {
+  "tris": 132,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Communal_Crafting_Canopy.glb": {
+  "tris": 1184,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Communal_Fire_Hearth.glb": {
+  "tris": 532,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Communal_Haul_Winch.glb": {
+  "tris": 388,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Communal_Hearth_Platform.glb": {
+  "tris": 540,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Communal_Log_Bench.glb": {
+  "tris": 84,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Communal_Tool_Locker.glb": {
+  "tris": 152,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Construction_and_Service_Corner.glb": {
+  "tris": 14328,
+  "meshes": 25,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.07
+ },
+ "game/assets/3d/buildings/prehist/Cordage_Drying_Frame.glb": {
+  "tris": 320,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Creature_Gateway_Frame.glb": {
+  "tris": 1212,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Crib_Store_Platform.glb": {
+  "tris": 1860,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Earthwork_Access_Ramp.glb": {
+  "tris": 156,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Forked_Ridge_Support.glb": {
+  "tris": 240,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Gate_Counterweight_Frame.glb": {
+  "tris": 96,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Grain_Storage_Bin.glb": {
+  "tris": 444,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Hide_Entry_Flap.glb": {
+  "tris": 244,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 4,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Hide_Rain_Fly.glb": {
+  "tris": 876,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Hide_Roof_Hut_Frame.glb": {
+  "tris": 2832,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Hide_Screen_Wall.glb": {
+  "tris": 528,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Hide_Serving_Wall.glb": {
+  "tris": 660,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Hide_Smokehouse_Shell.glb": {
+  "tris": 2304,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Hide_Stretching_Frame.glb": {
+  "tris": 576,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Hide_Working_Table.glb": {
+  "tris": 72,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Lashing_Supply_Rack.glb": {
+  "tris": 1056,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Log_Door_Wall.glb": {
+  "tris": 1224,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Log_Wall.glb": {
+  "tris": 772,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Longhouse_Entry_Frame.glb": {
+  "tris": 1416,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Longhouse_King_Truss.glb": {
+  "tris": 72,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Longhouse_Scissor_Truss.glb": {
+  "tris": 84,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Longhouse_Smoke_Cowl.glb": {
+  "tris": 96,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.0
+ },
+ "game/assets/3d/buildings/prehist/Open_Pole_Wall.glb": {
+  "tris": 852,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Pit_Access_Platform.glb": {
+  "tris": 2160,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Pit_Cellar_Ladder.glb": {
+  "tris": 256,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Pole_Palisade.glb": {
+  "tris": 744,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Raised_Family_Sleep_Bay.glb": {
+  "tris": 132,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Raised_Granary_Shell.glb": {
+  "tris": 4332,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/buildings/prehist/Raised_Pole_Platform.glb": {
+  "tris": 1132,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Signal_Gong_Frame.glb": {
+  "tris": 372,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Sleeping_Hide_Cot.glb": {
+  "tris": 108,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Smoke_Vent_Roof.glb": {
+  "tris": 696,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Spear_Rest_Stand.glb": {
+  "tris": 264,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Split_Log_Walkway.glb": {
+  "tris": 1188,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Stone_Cooking_Counter.glb": {
+  "tris": 72,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Stone_Water_Trough.glb": {
+  "tris": 152,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Storage_Pit_Cover.glb": {
+  "tris": 96,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 2,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Storm_Pole_Roof_Brace.glb": {
+  "tris": 72,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.0
+ },
+ "game/assets/3d/buildings/prehist/Tall_Longhouse_Roof.glb": {
+  "tris": 1512,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Thatch_Barrel_Roof.glb": {
+  "tris": 4104,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Thatch_Gable_Roof.glb": {
+  "tris": 896,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Thatch_Hip_Roof.glb": {
+  "tris": 1080,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Thatch_Lean_To.glb": {
+  "tris": 540,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Totem_Cross_Post.glb": {
+  "tris": 292,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Tripod_Roof_Support.glb": {
+  "tris": 108,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Village_Direction_Pole.glb": {
+  "tris": 88,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Village_Pole_Gate.glb": {
+  "tris": 1684,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 4,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Village_Wash_Screen.glb": {
+  "tris": 2376,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Washing_Basin_Stand.glb": {
+  "tris": 408,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Woven_Door_Wall.glb": {
+  "tris": 2508,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Woven_High_Vent_Wall.glb": {
+  "tris": 3768,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Woven_Longhouse_Bay.glb": {
+  "tris": 2048,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Woven_Pergola.glb": {
+  "tris": 1296,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Woven_Privacy_Divider.glb": {
+  "tris": 264,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Woven_Sleep_Platform.glb": {
+  "tris": 660,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Woven_Wall.glb": {
+  "tris": 2304,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/prehist/Woven_Wall_Repair_Frame.glb": {
+  "tris": 816,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Woven_Window_Shutter.glb": {
+  "tris": 256,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 4,
+  "seconds": 0.01
+ },
+ "game/assets/3d/buildings/prehist/Woven_Window_Wall.glb": {
+  "tris": 3672,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wood",
+    "w": 256,
+    "h": 256,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/buildings/temple_of_horus/scene.gltf": {
+  "tris": 15496,
+  "meshes": 200,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 7,
+  "duplicate_material_groups": [
+   [
+    "Sandstom",
+    "Wall"
+   ]
+  ],
+  "images": [
+   {
+    "name": "aiji_HORUS02_baseColor.jpeg",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "Ankh_baseColor.jpeg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "Glyph_5_baseColor.jpeg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "Sandstom_1_baseColor.jpeg",
+    "w": 128,
+    "h": 128,
+    "packed": true
+   },
+   {
+    "name": "Sandstom_baseColor.jpeg",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.38
+ },
+ "game/assets/3d/characters/cast/ayyub.gltf": {
+  "tris": 31130,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 12,
+  "duplicate_material_groups": [
+   [
+    "ayyub_linen_e8e0ca",
+    "ayyub_linen_e7d6a8"
+   ],
+   [
+    "ayyub_wool_2a6a5a",
+    "ayyub_wool_2c3f6a"
+   ],
+   [
+    "ayyub_leather_6a4326",
+    "ayyub_leather_4a3020"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow005.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brownlight.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_tiraz.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_tiraz_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_wool.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_wool_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_young_caucasian_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.72
+ },
+ "game/assets/3d/characters/cast/bata.gltf": {
+  "tris": 28596,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "brow_eyebrow003.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brownlight.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_hairfab.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hairfab_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_young_african_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.69
+ },
+ "game/assets/3d/characters/cast/detective.gltf": {
+  "tris": 35076,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 12,
+  "duplicate_material_groups": [
+   [
+    "detective_coarse_5a4630",
+    "detective_coarse_c8b590"
+   ],
+   [
+    "detective_leather_4a2e1a",
+    "detective_leather_5a3d22"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow001.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_wool.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_wool_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "hair_short04.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "skin_young_caucasian_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.77
+ },
+ "game/assets/3d/characters/cast/gaba.gltf": {
+  "tris": 35164,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 8,
+  "duplicate_material_groups": [
+   [
+    "gaba_coarse_6a5030",
+    "gaba_coarse_8a6a42"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow012.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "lashes.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_old_african_female.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.73
+ },
+ "game/assets/3d/characters/cast/hasan.gltf": {
+  "tris": 37777,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 10,
+  "duplicate_material_groups": [
+   [
+    "hasan_coarse_8a6a44",
+    "hasan_coarse_a8482a"
+   ],
+   [
+    "hasan_stripes_e8dcc0",
+    "hasan_stripes_a8482a"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow002.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "clo_beardviking.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "clo_moustacheviking.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_stripes.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_stripes_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_middleage_caucasian_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.79
+ },
+ "game/assets/3d/characters/cast/hori.gltf": {
+  "tris": 31447,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 9,
+  "duplicate_material_groups": [
+   [
+    "hori_coarse_b39a6a",
+    "hori_coarse_8a5a34"
+   ],
+   [
+    "hori_leather_6a4a2a",
+    "hori_leather_6a4024",
+    "hori_leather_7a5530"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow002.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_middleage_african_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.69
+ },
+ "game/assets/3d/characters/cast/kabo.gltf": {
+  "tris": 39825,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 10,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "brow_eyebrow011.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "clo_beardviking.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "clo_moustacheviking.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_fur.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_fur_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "hair_long01.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "skin_old_african_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.86
+ },
+ "game/assets/3d/characters/cast/khenti.gltf": {
+  "tris": 32770,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 7,
+  "duplicate_material_groups": [
+   [
+    "khenti_linen_fbf6e8",
+    "khenti_linen_d9a93a"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow010.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leopard.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leopard_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_old_caucasian_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.72
+ },
+ "game/assets/3d/characters/cast/meryt.gltf": {
+  "tris": 33988,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 7,
+  "duplicate_material_groups": [
+   [
+    "meryt_coarse_c06a34",
+    "meryt_coarse_efe3c6"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow006.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "lashes.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_middleage_african_female.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.71
+ },
+ "game/assets/3d/characters/cast/mimo.gltf": {
+  "tris": 33162,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "brow_eyebrow003.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_hide.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "hair_short04.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "skin_young_african_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.72
+ },
+ "game/assets/3d/characters/cast/nassim.gltf": {
+  "tris": 35915,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 12,
+  "duplicate_material_groups": [
+   [
+    "nassim_leather_2c1a10",
+    "nassim_leather_2a1a12",
+    "nassim_leather_4a2c18",
+    "nassim_leather_7a5530"
+   ],
+   [
+    "nassim_clo_donitz_monk_robe_9a4430",
+    "nassim_clo_donitz_monk_robe_hood_off_3a2618"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow002.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "clo_robe__normal_gl.jpg",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "clo_robe_brown__diffuse.jpg",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_fur.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_fur_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_wool.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_wool_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_middleage_african_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.77
+ },
+ "game/assets/3d/characters/cast/neferet.gltf": {
+  "tris": 39279,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 10,
+  "duplicate_material_groups": [
+   [
+    "neferet_linen_f6eeda",
+    "neferet_linen_2bb3a8"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow008.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_usekh.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_usekh_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "hair_toigo_blunt_bob_with_bangs.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "lashes.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_young_caucasian_female.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.77
+ },
+ "game/assets/3d/characters/cast/oba.gltf": {
+  "tris": 39025,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 14,
+  "duplicate_material_groups": [
+   [
+    "oba_fur_8a5c38",
+    "oba_fur_6a452a"
+   ],
+   [
+    "oba_leather_4a2e1a",
+    "oba_leather_7a5530"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow002.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "clo_beardviking.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "clo_moustacheviking.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_fur.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_fur_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "hair_afro01.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "skin_young_african_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.84
+ },
+ "game/assets/3d/characters/cast/ptahmose.gltf": {
+  "tris": 38260,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 10,
+  "duplicate_material_groups": [
+   [
+    "ptahmose_linen_f1e3bd",
+    "ptahmose_linen_2c5fa8"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow004.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_usekh.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_usekh_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "hair_toigo_blunt_bob.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "skin_middleage_african_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.76
+ },
+ "game/assets/3d/characters/cast/qadi_ibrahim.gltf": {
+  "tris": 35291,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 10,
+  "duplicate_material_groups": [
+   [
+    "qadi_ibrahim_linen_f6f2e6",
+    "qadi_ibrahim_linen_e4dcc4"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow011.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "clo_beardviking.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "clo_moustacheviking.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "clo_robe__normal_gl.jpg",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "clo_robe_brown__diffuse.jpg",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_wool.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_wool_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_old_caucasian_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.81
+ },
+ "game/assets/3d/characters/cast/ramo.gltf": {
+  "tris": 35962,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 15,
+  "duplicate_material_groups": [
+   [
+    "ramo_leather_4a3220",
+    "ramo_leather_4a2e1a",
+    "ramo_leather_5a3a22",
+    "ramo_leather_7a5530"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow001.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brownlight.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_fur.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_fur_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "hair_short02.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "skin_young_caucasian_male2.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.77
+ },
+ "game/assets/3d/characters/cast/senenmut.gltf": {
+  "tris": 34434,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 9,
+  "duplicate_material_groups": [
+   [
+    "senenmut_linen_f2ead2",
+    "senenmut_linen_2c5fa8",
+    "senenmut_linen_e7d6a8"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow001.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "hair_short02.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "skin_young_caucasian_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.73
+ },
+ "game/assets/3d/characters/cast/sosa.gltf": {
+  "tris": 38496,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 10,
+  "duplicate_material_groups": [
+   [
+    "sosa_leather_8a7a52",
+    "sosa_leather_4a2e1a"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow009.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_hide.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "hair_ponytail01.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "lashes.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_middleage_caucasian_female.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.78
+ },
+ "game/assets/3d/characters/cast/tariq.gltf": {
+  "tris": 37835,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 12,
+  "duplicate_material_groups": [
+   [
+    "tariq_leather_8a4a22",
+    "tariq_leather_5a3020",
+    "tariq_leather_7a4a26"
+   ],
+   [
+    "tariq_clo_donitz_monk_robe_e6d4a4",
+    "tariq_clo_donitz_monk_robe_hood_off_7a2a4a"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow004.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "clo_beardviking.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "clo_moustacheviking.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "clo_robe__normal_gl.jpg",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "clo_robe_brown__diffuse.jpg",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_linen_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_middleage_caucasian_male.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.8
+ },
+ "game/assets/3d/characters/cast/tita.gltf": {
+  "tris": 37592,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 10,
+  "duplicate_material_groups": [
+   [
+    "tita_leather_5a3a22",
+    "tita_leather_7a5030"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow007.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "eye_brownlight.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_hide.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_hide_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "hair_long01.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "lashes.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_young_asian_female.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.77
+ },
+ "game/assets/3d/characters/cast/umm_hamdan.gltf": {
+  "tris": 33127,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 8,
+  "duplicate_material_groups": [
+   [
+    "umm_hamdan_clo_donitz_monk_robe_3a4f8a",
+    "umm_hamdan_clo_donitz_monk_robe_hood_9a3a30"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brow_eyebrow006.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "clo_robe__normal_gl.jpg",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "clo_robe_brown__diffuse.jpg",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "eye_brown.png",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_coarse_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather.jpg",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "fab_leather_n.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "lashes.png",
+    "w": 512,
+    "h": 512,
+    "packed": true
+   },
+   {
+    "name": "skin_middleage_caucasian_female.jpg",
+    "w": 2048,
+    "h": 2048,
+    "packed": true
+   }
+  ],
+  "actions": 11,
+  "seconds": 0.74
+ },
+ "game/assets/3d/models/animals/Bull.glb": {
+  "tris": 2498,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 7,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 12,
+  "seconds": 0.18
+ },
+ "game/assets/3d/models/animals/Donkey.glb": {
+  "tris": 2080,
+  "meshes": 2,
+  "skinned": true,
+  "shape_keys": false,
+  "materials": 8,
+  "duplicate_material_groups": [
+   [
+    "Hair",
+    "Main_Dark"
+   ]
+  ],
+  "images": [],
+  "actions": 13,
+  "seconds": 0.22
+ },
+ "game/assets/3d/props/animals/donkey.glb": {
+  "tris": 14996,
+  "meshes": 4,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "painted",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.06
+ },
+ "game/assets/3d/props/animals/goat.glb": {
+  "tris": 14998,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "painted",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.06
+ },
+ "game/assets/3d/props/fatimid/arcade.glb": {
+  "tris": 1670,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 8,
+  "duplicate_material_groups": [
+   [
+    "plaster_white",
+    "limestone",
+    "brick",
+    "limestone_dark",
+    "plaster_ochre",
+    "dark",
+    "lattice",
+    "wood_dark"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/props/fatimid/felucca.glb": {
+  "tris": 2606,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [
+   [
+    "plank",
+    "wood_dark",
+    "cloth_teal",
+    "cloth_linen",
+    "terracotta",
+    "sack"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/fatimid/gate.glb": {
+  "tris": 1140,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 8,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "brick",
+    "limestone_dark",
+    "dark",
+    "wood_dark",
+    "copper",
+    "cloth_teal",
+    "paint_gold"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/fatimid/house_a.glb": {
+  "tris": 1708,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 7,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "brick",
+    "wood_dark",
+    "limestone_dark",
+    "dark",
+    "lattice",
+    "plaster_white"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/fatimid/house_b.glb": {
+  "tris": 1526,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 8,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "brick",
+    "wood_dark",
+    "limestone_dark",
+    "dark",
+    "lattice",
+    "plaster_ochre",
+    "terracotta"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/fatimid/house_c.glb": {
+  "tris": 3846,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 9,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "brick",
+    "dark",
+    "wood_dark",
+    "terracotta",
+    "cloth_red",
+    "plaster_rose",
+    "lattice",
+    "limestone_dark"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/props/fatimid/house_d.glb": {
+  "tris": 1712,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 8,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "brick",
+    "wood_dark",
+    "limestone_dark",
+    "dark",
+    "lattice",
+    "plaster_ochre",
+    "terracotta"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/props/fatimid/house_e.glb": {
+  "tris": 3456,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 10,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "brick",
+    "dark",
+    "wood_dark",
+    "terracotta",
+    "cloth_red",
+    "cloth_teal",
+    "plaster_white",
+    "lattice",
+    "limestone_dark"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/props/fatimid/iwan.glb": {
+  "tris": 1714,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 11,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "brick",
+    "plaster_white",
+    "limestone_dark",
+    "plaster_ochre",
+    "dark",
+    "lattice",
+    "wood_dark",
+    "cloth_teal",
+    "paint_gold",
+    "cloth_red"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/props/fatimid/lantern_post.glb": {
+  "tris": 124,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [
+   [
+    "wood_dark",
+    "glow",
+    "copper"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/fatimid/paving.glb": {
+  "tris": 2,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.0
+ },
+ "game/assets/3d/props/fatimid/souk_roof.glb": {
+  "tris": 928,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [
+   [
+    "wood_dark",
+    "rope",
+    "cloth_linen",
+    "cloth_red",
+    "cloth_teal",
+    "cloth_gold"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/ph/boulder_01/boulder_01.gltf": {
+  "tris": 26126,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "boulder_01_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "boulder_01_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "boulder_01_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.14
+ },
+ "game/assets/3d/props/ph/brass_diya_lantern/brass_diya_lantern.gltf": {
+  "tris": 12742,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [
+   [
+    "brass_diya_lantern",
+    "brass_diya_lantern.001",
+    "brass_diya_lantern_glass"
+   ]
+  ],
+  "images": [
+   {
+    "name": "brass_diya_lantern_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "brass_diya_lantern_metal-brass_diya_lantern_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "brass_diya_lantern_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.08
+ },
+ "game/assets/3d/props/ph/brass_pot_01/brass_pot_01.gltf": {
+  "tris": 3760,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "brass_pot_01_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "brass_pot_01_metal-brass_pot_01_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "brass_pot_01_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.05
+ },
+ "game/assets/3d/props/ph/brass_vase_01/brass_vase_01.gltf": {
+  "tris": 15000,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "brass_vase_01_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "brass_vase_01_metal-brass_vase_01_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "brass_vase_01_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.06
+ },
+ "game/assets/3d/props/ph/ceramic_pot/ceramic_pot.gltf": {
+  "tris": 3592,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "ceramic_pot_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "ceramic_pot_metal-ceramic_pot_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "ceramic_pot_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.05
+ },
+ "game/assets/3d/props/ph/ceramic_vase_01/ceramic_vase_01.gltf": {
+  "tris": 10296,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "ceramic_vase_01_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "ceramic_vase_01_metal-ceramic_vase_01_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "ceramic_vase_01_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.04
+ },
+ "game/assets/3d/props/ph/ceramic_vase_02/ceramic_vase_02.gltf": {
+  "tris": 11128,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "ceramic_vase_02_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "ceramic_vase_02_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "ceramic_vase_02_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.05
+ },
+ "game/assets/3d/props/ph/folding_wooden_stool/folding_wooden_stool.gltf": {
+  "tris": 6324,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "folding_wooden_stool_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "folding_wooden_stool_metal-folding_wooden_stool_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "folding_wooden_stool_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.06
+ },
+ "game/assets/3d/props/ph/namaqualand_boulder_02/namaqualand_boulder_02.gltf": {
+  "tris": 14999,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "boulder_02_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "boulder_02_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "boulder_02_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.09
+ },
+ "game/assets/3d/props/ph/planter_pot_clay/planter_pot_clay.gltf": {
+  "tris": 3080,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "planter_pot_clay_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "planter_pot_clay_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "planter_pot_clay_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.06
+ },
+ "game/assets/3d/props/ph/rock_09/rock_09.gltf": {
+  "tris": 12416,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "rock_09_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "rock_09_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "rock_09_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.07
+ },
+ "game/assets/3d/props/ph/tree_stump_01/tree_stump_01.gltf": {
+  "tris": 14999,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "tree_stump_01_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "tree_stump_01_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "tree_stump_01_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.09
+ },
+ "game/assets/3d/props/ph/wicker_basket_01/wicker_basket_01.gltf": {
+  "tris": 15000,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wicker_basket_01_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wicker_basket_01_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wicker_basket_01_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.08
+ },
+ "game/assets/3d/props/ph/wicker_basket_02/wicker_basket_02.gltf": {
+  "tris": 14998,
+  "meshes": 2,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wicker_basket_02_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wicker_basket_02_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wicker_basket_02_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.09
+ },
+ "game/assets/3d/props/ph/wooden_barrels_01/wooden_barrels_01.gltf": {
+  "tris": 14987,
+  "meshes": 19,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wooden_barrels_01_barrel01_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_barrels_01_barrel01_metal-wooden_barrels_01_barrel01_rou",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_barrels_01_barrel01_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_barrels_01_barrel02_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_barrels_01_barrel02_metal-wooden_barrels_01_barrel02_rou",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_barrels_01_barrel02_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_barrels_01_pieces_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_barrels_01_pieces_metal-wooden_barrels_01_pieces_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_barrels_01_pieces_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.21
+ },
+ "game/assets/3d/props/ph/wooden_crate_01/wooden_crate_01.gltf": {
+  "tris": 6576,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wooden_crate_01_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_crate_01_metal-wooden_crate_01_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_crate_01_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.07
+ },
+ "game/assets/3d/props/ph/wooden_lantern_01/wooden_lantern_01.gltf": {
+  "tris": 8321,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wooden_lantern_01_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_lantern_01_glass_diff-wooden_lantern_01_glass_opacity",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_lantern_01_glass_metal-wooden_lantern_01_glass_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_lantern_01_glass_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_lantern_01_metal-wooden_lantern_01_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_lantern_01_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.12
+ },
+ "game/assets/3d/props/ph/wooden_table_02/wooden_table_02.gltf": {
+  "tris": 196,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [
+   {
+    "name": "wooden_table_02_diff",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_table_02_metal-wooden_table_02_rough",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   },
+   {
+    "name": "wooden_table_02_nor_gl",
+    "w": 1024,
+    "h": 1024,
+    "packed": true
+   }
+  ],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/props/pharaonic/awning.glb": {
+  "tris": 308,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [
+   [
+    "bark",
+    "wood",
+    "rope",
+    "linen",
+    "paint_red"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/blocks.glb": {
+  "tris": 1008,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "wood",
+    "copper"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/boat.glb": {
+  "tris": 2980,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 8,
+  "duplicate_material_groups": [
+   [
+    "plank",
+    "wood",
+    "reedmat",
+    "bark",
+    "linen",
+    "rope",
+    "terracotta",
+    "sack"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/props/pharaonic/bricks.glb": {
+  "tris": 1724,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [
+   [
+    "mudbrick",
+    "mud",
+    "wood"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/house_a.glb": {
+  "tris": 1688,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 7,
+  "duplicate_material_groups": [
+   [
+    "mudbrick",
+    "bark",
+    "wood",
+    "dark",
+    "limestone",
+    "reedmat",
+    "terracotta"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/house_b.glb": {
+  "tris": 1532,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 8,
+  "duplicate_material_groups": [
+   [
+    "mudbrick",
+    "plaster",
+    "bark",
+    "wood",
+    "dark",
+    "limestone",
+    "reedmat",
+    "terracotta"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/jar_stand.glb": {
+  "tris": 1656,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [
+   [
+    "bark",
+    "wood",
+    "terracotta",
+    "terracotta_dark"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.03
+ },
+ "game/assets/3d/props/pharaonic/mat_seat.glb": {
+  "tris": 440,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [
+   [
+    "reedmat",
+    "wood",
+    "linen"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/oven.glb": {
+  "tris": 908,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [
+   [
+    "plaster",
+    "dark",
+    "terracotta",
+    "limestone",
+    "bread"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/pavilion.glb": {
+  "tris": 1184,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [
+   [
+    "bark",
+    "wood",
+    "linen",
+    "paint_blue",
+    "paint_gold",
+    "reedmat"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/pier.glb": {
+  "tris": 2596,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [
+   [
+    "plank",
+    "bark",
+    "wood",
+    "rope"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/pylon.glb": {
+  "tris": 228,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "frieze",
+    "paint_gold",
+    "limestone_dark",
+    "bark",
+    "paint_red"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/pyramid_rising.glb": {
+  "tris": 14188,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "limestone_dark",
+    "mudbrick",
+    "wood",
+    "bark"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.04
+ },
+ "game/assets/3d/props/pharaonic/ramp.glb": {
+  "tris": 3186,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [
+   [
+    "mudbrick",
+    "bark",
+    "wood",
+    "limestone",
+    "rope",
+    "limestone_dark"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/props/pharaonic/rubble.glb": {
+  "tris": 560,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/sacks.glb": {
+  "tris": 2384,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [
+   [
+    "sack",
+    "rope",
+    "grain"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/sledge.glb": {
+  "tris": 316,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [
+   [
+    "wood",
+    "limestone",
+    "rope",
+    "bark"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/pharaonic/temple_wall.glb": {
+  "tris": 200,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 8,
+  "duplicate_material_groups": [
+   [
+    "limestone",
+    "frieze",
+    "paint_dark",
+    "paint_gold",
+    "paint_blue",
+    "paint_red",
+    "paint_teal",
+    "limestone_dark"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/acacia_a.glb": {
+  "tris": 744,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [
+   [
+    "bark",
+    "leaves"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/acacia_b.glb": {
+  "tris": 744,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [
+   [
+    "bark",
+    "leaves"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/campfire.glb": {
+  "tris": 4860,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 6,
+  "duplicate_material_groups": [
+   [
+    "ash",
+    "stone_dark",
+    "bark",
+    "wood",
+    "char",
+    "ember"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/props/prehistoric/canoe.glb": {
+  "tris": 1220,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [
+   [
+    "bark",
+    "wood"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/cave.glb": {
+  "tris": 14999,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.06
+ },
+ "game/assets/3d/props/prehistoric/fish_rack.glb": {
+  "tris": 4240,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [
+   [
+    "bark",
+    "wood",
+    "weave",
+    "fish"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/granary.glb": {
+  "tris": 2760,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [
+   [
+    "weave",
+    "thatch"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/grass_tall.glb": {
+  "tris": 132,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [
+   [
+    "grass_dry",
+    "grass"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/grass_tuft.glb": {
+  "tris": 108,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [
+   [
+    "grass_dry",
+    "grass"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/hut_hide.glb": {
+  "tris": 2568,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 5,
+  "duplicate_material_groups": [
+   [
+    "hide",
+    "hide_dark",
+    "dark",
+    "bark",
+    "stone"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/hut_reed.glb": {
+  "tris": 3060,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [
+   [
+    "thatch",
+    "dark",
+    "bark",
+    "stone"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/log_seat.glb": {
+  "tris": 112,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [
+   [
+    "bark",
+    "wood"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.0
+ },
+ "game/assets/3d/props/prehistoric/reeds.glb": {
+  "tris": 1626,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [
+   [
+    "grass_dry",
+    "reed"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/rock_0.glb": {
+  "tris": 1599,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/rock_1.glb": {
+  "tris": 1600,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/rock_2.glb": {
+  "tris": 1600,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/shrub.glb": {
+  "tris": 256,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 2,
+  "duplicate_material_groups": [
+   [
+    "bark",
+    "leaves"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.0
+ },
+ "game/assets/3d/props/prehistoric/spear_stand.glb": {
+  "tris": 468,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 4,
+  "duplicate_material_groups": [
+   [
+    "bark",
+    "wood",
+    "weave",
+    "flint"
+   ]
+  ],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/prehistoric/standing_stone.glb": {
+  "tris": 1360,
+  "meshes": 1,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/trees/date_palm_dead.glb": {
+  "tris": 276,
+  "meshes": 6,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 1,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.01
+ },
+ "game/assets/3d/props/trees/date_palm_mature.glb": {
+  "tris": 4086,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ },
+ "game/assets/3d/props/trees/date_palm_young.glb": {
+  "tris": 2586,
+  "meshes": 3,
+  "skinned": false,
+  "shape_keys": false,
+  "materials": 3,
+  "duplicate_material_groups": [],
+  "images": [],
+  "actions": 0,
+  "seconds": 0.02
+ }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "my-gateway",
+    "base_url": "https://YOUR-GATEWAY-HOST/anthropic-compatible-endpoint",
+    "token": "PUT_TOKEN_HERE",
+    "model": "MODEL_ID_AS_THE_GATEWAY_NAMES_IT"
+  },
+  {
+    "name": "freellmapi",
+    "base_url": "http://localhost:PORT",
+    "token": "PUT_TOKEN_HERE",
+    "model": "MODEL_ID"
+  }
+]

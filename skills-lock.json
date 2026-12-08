@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "godot-gdscript-patterns": {
+      "commit": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+      "computedHash": "96252265687bb1e9695984a97fe5e444757535e3ccec7ba5a6d611d8899bcb40",
+      "skillPath": "plugins/game-development/skills/godot-gdscript-patterns/SKILL.md",
+      "source": "wshobson/agents",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

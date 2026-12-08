@@ -1,0 +1,55 @@
+{
+  "frame_max_ms": 20.8,
+  "frame_p99_ms": 8.0,
+  "frames": 8697,
+  "frames_over_50ms": 0,
+  "music_gap_worst_ms": 0.0,
+  "notes": [],
+  "ok": true,
+  "online_after_probe": true,
+  "playable": true,
+  "popups": [],
+  "row": "slow_15s",
+  "slot_summaries": [
+    "خانة 1: 1 من 3 شظايا",
+    "خانة 2: فاضية",
+    "خانة 3: فاضية"
+  ],
+  "sounds": [
+    "music:pharaonic=playing"
+  ],
+  "total_s": 65.447,
+  "ttf_max_ms": 6016,
+  "turns": [
+    {
+      "got_text": true,
+      "layer": "bank",
+      "offline_reason": "deadline",
+      "q": "إيه اللي حصل هنا بالظبط؟",
+      "say": "مصابيح المعبد ماتولّعتش وقت الغروب زي العادة",
+      "source": "offline",
+      "ttf_ms": 6016
+    },
+    {
+      "got_text": true,
+      "layer": "bank",
+      "offline_reason": "slow_cooldown",
+      "q": "إنت كنت فين ساعة ما الحاجة اختفت؟",
+      "say": "هذا كل ما أعرفه يا سيدي، بحق النيل.",
+      "source": "offline",
+      "ttf_ms": 290
+    },
+    {
+      "got_text": true,
+      "layer": "bank",
+      "offline_reason": "slow_cooldown",
+      "q": "شفت حد غريب؟",
+      "say": "لم أفهم يا سيدي، سامحني. اسألني عمّا رأيت عند النار.",
+      "source": "offline",
+      "ttf_ms": 296
+    }
+  ],
+  "visible_errors": [],
+  "voice_overlap_ms": 0.0,
+  "window_s": 60.0
+}

@@ -1,0 +1,48 @@
+{"npc": "oba", "setting": "t70", "seed": 0, "cer": 0.023, "secs": 5.2, "gen_s": 29.1, "heard": "أنا أوبا رومحي ما يخيبش اسأل عن الصيد مش عن الليل يا غريب", "file": "oba_t70_s0.wav"}
+{"npc": "oba", "setting": "t70", "seed": 1, "cer": 0.205, "secs": 5.0, "gen_s": 20.4, "heard": "رومحي ما يخيبش يسأل عن الصيد مش عن الليل يا هريب", "file": "oba_t70_s1.wav"}
+{"npc": "oba", "setting": "t70", "seed": 2, "cer": 0.205, "secs": 6.7, "gen_s": 26.5, "heard": "أنا أوبا رومحي ما يخيبش اسأل عن السيد مش عن اللي يا غريب آه آه ما", "file": "oba_t70_s2.wav"}
+{"npc": "oba", "setting": "t45", "seed": 0, "cer": 0.023, "secs": 6.4, "gen_s": 27.2, "heard": "أنا أوبا رومحي ما يخيبش اسأل عن الصيد مش عن الليل يا غريب", "file": "oba_t45_s0.wav"}
+{"npc": "oba", "setting": "t45", "seed": 1, "cer": 0.023, "secs": 5.2, "gen_s": 22.4, "heard": "أنا أوبا رمحي ما يخيبش اسأل عن الصيد مش عن اللي يا غريب", "file": "oba_t45_s1.wav"}
+{"npc": "oba", "setting": "t45", "seed": 2, "cer": 0.023, "secs": 5.4, "gen_s": 23.2, "heard": "أنا أوبا. رومحي ما يخيبش. أسأل عن الصيد مش عن الليل يا غريب؟", "file": "oba_t45_s2.wav"}
+{"npc": "oba", "setting": "t55r", "seed": 0, "cer": 0.091, "secs": 5.1, "gen_s": 22.5, "heard": "أنا أوبة رومحي ما يخيبش أسأل عن الصيد مش عن اللي يغريب", "file": "oba_t55r_s0.wav"}
+{"npc": "oba", "setting": "t55r", "seed": 1, "cer": 0.023, "secs": 4.7, "gen_s": 20.7, "heard": "أنا أوبا رومحي ما يخيبش أسأل عن الصيد مش عن الليل يا غريب", "file": "oba_t55r_s1.wav"}
+{"npc": "oba", "setting": "t55r", "seed": 2, "cer": 0.091, "secs": 5.1, "gen_s": 20.4, "heard": "أنا أوبا رومحي ما يخيبش أسأل عن الصيد مش عن اللي غريب", "file": "oba_t55r_s2.wav"}
+{"npc": "oba", "setting": "t55long", "seed": 0, "cer": 0.023, "secs": 5.4, "gen_s": 22.2, "heard": "أنا أوبا رومحي ما يخيبش اسأل عن الصيد مش عن الليل يا غريب", "file": "oba_t55long_s0.wav"}
+{"npc": "oba", "setting": "t55long", "seed": 1, "cer": 0.0, "secs": 5.0, "gen_s": 20.4, "heard": "أنا أوبا رمحي ما يخيبش اسأل عن الصيد مش عن الليل يا غريب", "file": "oba_t55long_s1.wav", "text": "أَنَا أُوبَا. رُمْحِي مَا يِخِيبْشْ. اِسْأَل عَنِ الصِّيدْ، مِش عَنِ اللَّيْل يَا غَرِيبْ."}
+{"npc": "oba", "setting": "t55long", "seed": 2, "cer": 0.023, "secs": 5.0, "gen_s": 20.1, "heard": "أنا أوبا رومحي ما يخيبش أسأل عن الصيد مش عن الليل يا غريب", "file": "oba_t55long_s2.wav"}
+{"npc": "neferet", "setting": "t70", "seed": 0, "cer": 0.056, "secs": 4.4, "gen_s": 18.1, "heard": "مع تشاهدة عليها أنا كنت في المعبد وقت الغروب", "file": "neferet_t70_s0.wav", "text": "مَاعَت شَاهْدَة عَلَيَّا، أَنَا كُنْت فِي الْمَعْبَد وَقْت الْغُرُوبْ."}
+{"npc": "neferet", "setting": "t70", "seed": 1, "cer": 0.139, "secs": 3.9, "gen_s": 16.6, "heard": "معها تشاهد عليها أنا كنت في المعبد وقت الغروب", "file": "neferet_t70_s1.wav"}
+{"npc": "neferet", "setting": "t70", "seed": 2, "cer": 0.083, "secs": 4.8, "gen_s": 19.6, "heard": "معت شاهد عليها؟ أنا كنت في المعبد وقت الغروب", "file": "neferet_t70_s2.wav"}
+{"npc": "neferet", "setting": "t45", "seed": 0, "cer": 0.083, "secs": 4.0, "gen_s": 17.6, "heard": "معت شاهد عليها أنا كنت في المعبد وقت الغروب", "file": "neferet_t45_s0.wav"}
+{"npc": "neferet", "setting": "t45", "seed": 1, "cer": 0.111, "secs": 4.9, "gen_s": 20.3, "heard": "معت شاهد عليها أنا كنت في المعبض وقت الغروب", "file": "neferet_t45_s1.wav"}
+{"npc": "neferet", "setting": "t45", "seed": 2, "cer": 0.083, "secs": 4.4, "gen_s": 18.7, "heard": "معت شاهد علي أنا كنت في المعبد وقت الغروب", "file": "neferet_t45_s2.wav"}
+{"npc": "neferet", "setting": "t55r", "seed": 0, "cer": 0.083, "secs": 4.1, "gen_s": 17.5, "heard": "ما تشاهد عليه أنا كنت في المعبد وقت الغروب", "file": "neferet_t55r_s0.wav"}
+{"npc": "neferet", "setting": "t55r", "seed": 1, "cer": 0.139, "secs": 4.2, "gen_s": 17.4, "heard": "معها تشاهد علي أنا كنت في المعبد وقت الغروب", "file": "neferet_t55r_s1.wav"}
+{"npc": "neferet", "setting": "t55r", "seed": 2, "cer": 0.083, "secs": 4.1, "gen_s": 18.7, "heard": "معت شاهد عليها أنا كنت في المعبد وقت الغروب", "file": "neferet_t55r_s2.wav"}
+{"npc": "neferet", "setting": "t55long", "seed": 0, "cer": 0.083, "secs": 4.9, "gen_s": 21.0, "heard": "معت شاهد عليها أنا كنت في المعبد وقت الغروب", "file": "neferet_t55long_s0.wav"}
+{"npc": "neferet", "setting": "t55long", "seed": 1, "cer": 0.083, "secs": 4.2, "gen_s": 18.4, "heard": "معت شاهد عليها أنا كنت في المعبد وقت الغروب", "file": "neferet_t55long_s1.wav"}
+{"npc": "neferet", "setting": "t55long", "seed": 2, "cer": 0.083, "secs": 4.9, "gen_s": 21.0, "heard": "معت شاهد عليها أنا كنت في المعبد وقت الغروب", "file": "neferet_t55long_s2.wav"}
+{"npc": "umm_hamdan", "setting": "t70", "seed": 0, "cer": 0.14, "secs": 7.4, "gen_s": 29.8, "heard": "أهلاً يا ضناية أنا أم حمدان ودبيتي جدي وقف أصيل من أي خليفة", "file": "umm_hamdan_t70_s0.wav"}
+{"npc": "umm_hamdan", "setting": "t70", "seed": 1, "cer": 0.26, "secs": 7.9, "gen_s": 30.7, "heard": "أهلاً يا ضناية أنا أم محمدان وده بيت جدي وقف أصير من أيام الخليفة أشار أن أشار", "file": "umm_hamdan_t70_s1.wav"}
+{"npc": "umm_hamdan", "setting": "t70", "seed": 2, "cer": 0.14, "secs": 7.7, "gen_s": 29.4, "heard": "أهلاً يا ضناية أنا أم محمدان وده بيت جدتي وأف أصير من أيام خليفة", "file": "umm_hamdan_t70_s2.wav"}
+{"npc": "umm_hamdan", "setting": "t45", "seed": 0, "cer": 0.16, "secs": 6.8, "gen_s": 25.2, "heard": "أهلا يضنية أنا أم محمدان وده بيتكدي وأفقصين من أيام الخليفة", "file": "umm_hamdan_t45_s0.wav"}
+{"npc": "umm_hamdan", "setting": "t45", "seed": 1, "cer": 0.06, "secs": 6.5, "gen_s": 27.4, "heard": "أهلاً يا ضناية أنا أم حمدان و ده بيد جدي وأف أصيل من أيام الخليفة", "file": "umm_hamdan_t45_s1.wav"}
+{"npc": "umm_hamdan", "setting": "t45", "seed": 2, "cer": 0.04, "secs": 6.4, "gen_s": 22.7, "heard": "أهلاً يا ضناية أنا أم حمدان وده بيت جدي وأفأصيل من أيام الخليفة", "file": "umm_hamdan_t45_s2.wav", "text": "أَهْلًا يَا ضَنَايَا. أَنَا أُمّ حَمْدَانْ، وِدَه بَيْت جِدِّي، وَقْف أَصِيل مِن أَيَّام الْخَلِيفَة."}
+{"npc": "umm_hamdan", "setting": "t55r", "seed": 0, "cer": 0.06, "secs": 6.6, "gen_s": 23.2, "heard": "أهلاً يا ضناية أنا أم حمدان ودابيت جدي وأفأصيل من أيام الخليفة", "file": "umm_hamdan_t55r_s0.wav"}
+{"npc": "umm_hamdan", "setting": "t55r", "seed": 1, "cer": 0.04, "secs": 7.1, "gen_s": 26.1, "heard": "اهلا يا ضناية أنا أم حمدان ودابيت جدي وقف أصيل من أيام الخليفة", "file": "umm_hamdan_t55r_s1.wav"}
+{"npc": "umm_hamdan", "setting": "t55r", "seed": 2, "cer": 0.06, "secs": 6.7, "gen_s": 23.9, "heard": "أهلاً يا ضناية أنا أم حمدان ودبيت جدي وأفأصيل من أيام الخليفة", "file": "umm_hamdan_t55r_s2.wav"}
+{"npc": "umm_hamdan", "setting": "t55long", "seed": 0, "cer": 0.06, "secs": 6.6, "gen_s": 23.5, "heard": "أهلاً يا ضناية أنا أم حمدان ودابيت جدي وأفأصيل من أيام الخليفة", "file": "umm_hamdan_t55long_s0.wav"}
+{"npc": "umm_hamdan", "setting": "t55long", "seed": 1, "cer": 0.04, "secs": 7.1, "gen_s": 24.8, "heard": "اهلا يا ضناية أنا أم حمدان ودابيت جدي وقف أصيل من أيام الخليفة", "file": "umm_hamdan_t55long_s1.wav"}
+{"npc": "umm_hamdan", "setting": "t55long", "seed": 2, "cer": 0.06, "secs": 6.7, "gen_s": 24.4, "heard": "أهلاً يا ضناية أنا أم حمدان ودبيت جدي وأفأصيل من أيام الخليفة", "file": "umm_hamdan_t55long_s2.wav"}
+{"npc": "tariq", "setting": "t70", "seed": 0, "cer": 0.059, "secs": 6.9, "gen_s": 24.4, "heard": "البضاعة بضاعاتي والختم ختمي ومن عنده بينا فليأتي بها إلى القاضي", "file": "tariq_t70_s0.wav"}
+{"npc": "tariq", "setting": "t70", "seed": 1, "cer": 0.137, "secs": 5.4, "gen_s": 20.0, "heard": "للبضاعة بضعاتي والختم ختمي ومن عند بينا فليأتي بها إلى القادي", "file": "tariq_t70_s1.wav"}
+{"npc": "tariq", "setting": "t70", "seed": 2, "cer": 0.137, "secs": 5.7, "gen_s": 21.2, "heard": "البضاعة بضاعة والخدم ختمي ومن عند بينا فليأتي بها إلى القادي", "file": "tariq_t70_s2.wav"}
+{"npc": "tariq", "setting": "t45", "seed": 0, "cer": 0.039, "secs": 6.1, "gen_s": 23.6, "heard": "البضاعة بضاعتي والختم ختمي ومن عنده بينا فليأتي بها إلى القاضي", "file": "tariq_t45_s0.wav", "text": "الْبِضَاعَة بِضَاعَتِي وَالْخَتْمُ خَتْمِي، وَمَنْ عِنْدَه بَيِّنَة فَلْيَأْتِ بِهَا إِلَى الْقَاضِي."}
+{"npc": "tariq", "setting": "t45", "seed": 1, "cer": 0.059, "secs": 8.2, "gen_s": 28.9, "heard": "البضاعة بضاعتي والختم ختمي ومن عنده بينا فليأتي بها إلى القادي", "file": "tariq_t45_s1.wav"}
+{"npc": "tariq", "setting": "t45", "seed": 2, "cer": 0.118, "secs": 6.4, "gen_s": 22.6, "heard": "البيضاع بضعتي والختم ختمي ومن عنده بينا فليأتي بها إلى القادي", "file": "tariq_t45_s2.wav"}
+{"npc": "tariq", "setting": "t55r", "seed": 0, "cer": 0.098, "secs": 7.3, "gen_s": 24.6, "heard": "البضاعة بضاعتي والحتم ختمي ومن عنده بينا فليأتي بها إلا القادي", "file": "tariq_t55r_s0.wav"}
+{"npc": "tariq", "setting": "t55r", "seed": 1, "cer": 0.059, "secs": 6.2, "gen_s": 20.9, "heard": "للبضاعة بضاعتي والختم ختمي ومن عنده بينا فليأتي بها إلى القاضي", "file": "tariq_t55r_s1.wav"}
+{"npc": "tariq", "setting": "t55r", "seed": 2, "cer": 0.039, "secs": 6.5, "gen_s": 21.0, "heard": "البضاعة بضاعتي والختم ختمي ومن عنده بينا فليأتي بها إلى القاضي", "file": "tariq_t55r_s2.wav"}
+{"npc": "tariq", "setting": "t55long", "seed": 0, "cer": 0.098, "secs": 7.3, "gen_s": 23.3, "heard": "البضاعة بضاعتي والحتم ختمي ومن عنده بينا فليأتي بها إلا القادي", "file": "tariq_t55long_s0.wav"}
+{"npc": "tariq", "setting": "t55long", "seed": 1, "cer": 0.078, "secs": 5.6, "gen_s": 19.2, "heard": "للبضاعة بضاعتي والختم ختمي ومن عنده بينا فليأتي بها إلى القادي", "file": "tariq_t55long_s1.wav"}
+{"npc": "tariq", "setting": "t55long", "seed": 2, "cer": 0.078, "secs": 6.4, "gen_s": 21.1, "heard": "البضاعة بضاعتي والختم ختمي ومن عند بينا فليأتي بها إلى القادي", "file": "tariq_t55long_s2.wav"}

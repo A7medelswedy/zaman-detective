@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(godot *)",
+      "Bash(gdlint *)",
+      "Bash(gdformat *)",
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "Bash(pip *)",
+      "Bash(pytest *)",
+      "Bash(uvicorn *)",
+      "Bash(npx *)",
+      "Bash(blender *)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git log*)",
+      "Bash(git worktree *)",
+      "Bash(curl http://localhost*)",
+      "Bash(docker build *)",
+      "Bash(ls *)",
+      "Bash(mkdir *)"
+    ],
+    "deny": [
+      "Read(./backend/.env)",
+      "Read(./.env)",
+      "Bash(git push --force*)",
+      "Bash(rm -rf /*)"
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "eras": [
+    "pharaonic",
+    "prehistoric",
+    "fatimid"
+  ],
+  "reps": 1,
+  "layers": {
+    "offline_bank": {
+      "n": 451,
+      "schema_valid_pct": 100.0,
+      "guard_pass_pct": 99.8,
+      "era_leak_pct": 0.2,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 0,
+      "latency_ms_p95": 0,
+      "judge_mean": null,
+      "failure_reasons": {
+        "anachronism:ذهب": 1
+      }
+    },
+    "gemini": {
+      "n": 100,
+      "schema_valid_pct": 85.0,
+      "guard_pass_pct": 83.0,
+      "era_leak_pct": 0.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 2.0,
+      "latency_ms_p50": 2770,
+      "latency_ms_p95": 6401,
+      "judge_mean": 4.35,
+      "failure_reasons": {
+        "error:HTTPStatusError429": 14,
+        "prompt_leak": 2,
+        "error:HTTPStatusError503": 1
+      },
+      "models_used": {
+        "gemini-3.1-flash-lite": 37,
+        "gemini-3-flash-preview": 21,
+        "gemini-3.5-flash-lite": 182
+      },
+      "finish_reasons": {
+        "STOP": 240
+      }
+    },
+    "pipeline": {
+      "n": 100,
+      "schema_valid_pct": 76.0,
+      "guard_pass_pct": 76.0,
+      "era_leak_pct": 0.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 2711,
+      "latency_ms_p95": 4269,
+      "judge_mean": null,
+      "failure_reasons": {
+        "no_llm_answer": 24
+      },
+      "served_by": {
+        "bank": 24,
+        "gemini": 76
+      },
+      "attempts": {
+        "gemini:pass": 76,
+        "gemini:error:HTTPStatusError": 22,
+        "gemini:error:TimeoutError": 2,
+        "gemini:guard:leaked_sem:f_papyrus_missing": 1,
+        "gemini:guard:anachronism_sem:مسجد": 1
+      }
+    }
+  }
+}

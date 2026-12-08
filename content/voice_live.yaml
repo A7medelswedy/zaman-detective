@@ -1,0 +1,38 @@
+# V17.3 live voice identity for every speaking character (free-form NPC replies).
+# Compiled by tools/build_voice_profiles.py to game/data/voice_profiles.json (do not edit the JSON).
+# One identity across providers: edge = ar-EG voice + rate + pitch (same values as tools/audio/free_audio.yaml
+# where the character already has pre-generated clips); gemini = the closest Gemini TTS prebuilt voice; style =
+# a short English hint for Gemini (never spoken). The engine voice (Godot DisplayServer.tts_speak) is derived in
+# code from rate/pitch, so the three levels keep the same pace and register.
+# gender: f / m / child (child = higher pitch on every provider).
+
+npcs:
+  # prehistoric
+  oba:          {gender: m, edge: ar-EG-ShakirNeural, rate: "+8%",  pitch: "-6Hz",  gemini: Fenrir,     style: "loud, proud"}
+  tita:         {gender: f, edge: ar-EG-SalmaNeural,  rate: "-10%", pitch: "-4Hz",  gemini: Leda,       style: "soft, worried"}
+  mimo:         {gender: child, edge: ar-EG-ShakirNeural, rate: "+10%", pitch: "+40Hz", gemini: Puck,   style: "young, quick"}
+  kabo:         {gender: m, edge: ar-EG-ShakirNeural, rate: "-12%", pitch: "-14Hz", gemini: Charon,     style: "old, slow, grave"}
+  sosa:         {gender: f, edge: ar-EG-SalmaNeural,  rate: "-14%", pitch: "-10Hz", gemini: Aoede,      style: "old, wise, slow"}
+  ramo:         {gender: m, edge: ar-EG-ShakirNeural, rate: "+0%",  pitch: "+2Hz",  gemini: Orus,       style: "plain"}
+  gaba:         {gender: m, edge: ar-EG-ShakirNeural, rate: "-6%",  pitch: "-2Hz",  gemini: Iapetus,    style: "wary, low"}
+  # pharaonic
+  senenmut:     {gender: m, edge: ar-EG-ShakirNeural, rate: "-6%",  pitch: "+4Hz",  gemini: Algenib,    style: "formal, precise"}
+  neferet:      {gender: f, edge: ar-EG-SalmaNeural,  rate: "-4%",  pitch: "+6Hz",  gemini: Kore,       style: "polite, nervous"}
+  bata:         {gender: m, edge: ar-EG-ShakirNeural, rate: "+4%",  pitch: "+0Hz",  gemini: Puck,       style: "simple, tired"}
+  hori:         {gender: m, edge: ar-EG-ShakirNeural, rate: "-2%",  pitch: "-10Hz", gemini: Fenrir,     style: "firm, commanding"}
+  meryt:        {gender: f, edge: ar-EG-SalmaNeural,  rate: "+6%",  pitch: "+4Hz",  gemini: Callirrhoe, style: "lively, warm"}
+  khenti:       {gender: m, edge: ar-EG-ShakirNeural, rate: "-14%", pitch: "-12Hz", gemini: Charon,     style: "solemn, slow"}
+  ptahmose:     {gender: m, edge: ar-EG-ShakirNeural, rate: "-4%",  pitch: "+6Hz",  gemini: Orus,       style: "smooth, careful"}
+  # fatimid (edge values = tools/audio/free_audio.yaml)
+  tariq:        {gender: m, edge: ar-EG-ShakirNeural, rate: "+6%",  pitch: "+2Hz",  gemini: Orus,       style: "merchant, quick"}
+  umm_hamdan:   {gender: f, edge: ar-EG-SalmaNeural,  rate: "-4%",  pitch: "-6Hz",  gemini: Aoede,      style: "dignified"}
+  ayyub:        {gender: m, edge: ar-EG-ShakirNeural, rate: "+2%",  pitch: "+6Hz",  gemini: Algenib,    style: "scholarly"}
+  hasan:        {gender: m, edge: ar-EG-ShakirNeural, rate: "+4%",  pitch: "-4Hz",  gemini: Fenrir,     style: "rough, friendly"}
+  qadi_ibrahim: {gender: m, edge: ar-EG-ShakirNeural, rate: "-12%", pitch: "-12Hz", gemini: Charon,     style: "grave, slow"}
+  nassim:       {gender: m, edge: ar-EG-ShakirNeural, rate: "-4%",  pitch: "-6Hz",  gemini: Iapetus,    style: "stern"}
+  # story voices
+  inner_voice:  {gender: m, edge: ar-EG-ShakirNeural, rate: "+8%",  pitch: "+10Hz", gemini: Puck,       style: "witty, young"}
+  archivist:    {gender: m, edge: ar-EG-ShakirNeural, rate: "-10%", pitch: "-8Hz",  gemini: Charon,     style: "calm, fatherly"}
+  forger:       {gender: m, edge: ar-EG-ShakirNeural, rate: "-14%", pitch: "+3Hz",  gemini: Iapetus,    style: "soft, persuasive"}
+
+default:        {gender: m, edge: ar-EG-ShakirNeural, rate: "+0%",  pitch: "+0Hz",  gemini: Orus,       style: "natural"}

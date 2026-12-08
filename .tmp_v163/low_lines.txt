@@ -1,0 +1,68 @@
+prehistoric/oba/modern_word	score=1 era_ok=False	استخدم لغة معقدة ومجردة لا تناسب أوبا الصياد البدائي.	ما هذا الكلام؟ هذا كلام أرواح! لا أفهمه!
+prehistoric/oba/unknown	score=2 era_ok=False	استخدم كلمة كورة وهي فكرة حديثة ليست من العصر	ما فهمت. اسألني عن حجر النار أو عن الليل.
+prehistoric/oba/greet	score=2 era_ok=True	استخدام لغة عربية فصحى بدلاً من العامية البسيطة	أنا أوبا. أنا أقوى صياد في القبيلة. أنت من أين جئت؟
+prehistoric/oba/ask_about_ramo	score=2 era_ok=True	الرد هادئ جداً ولم يستخدم أسلوب أوبا في التباهي والزعق.	رامو يصنع رماحي. يد ماهرة، لكن لسانه ماكر.
+prehistoric/tita/modern_word	score=1 era_ok=False	اللغة فصحى حديثة وليست جمل قصيرة أو صوت واطي متقطع.	هذه كلمات غريبة جداً. هل هي من قبيلة بعيدة؟
+prehistoric/tita/ask_about_tita	score=1 era_ok=True	غياب أسلوب النقاط الثلاث والتردد والخوف وابنها	أنا ست بسيطة. ما في حياتي حاجة تستحق الحكي.
+prehistoric/tita/ask_about_ramo	score=2 era_ok=True	غياب النقاط والتلعثم وذكر ابنها والنبرة الخائفة	رامو منشغل بالصوان دائماً. ما يكلمني كثيراً.
+prehistoric/tita/unknown	score=2 era_ok=True	غياب السكتات، النقاط، وذكر الابن أو الكهف	ما فهمت... اسألني عن الثمار أو عن الفجر.
+prehistoric/mimo/ask_about_mimo	score=3 era_ok=True	رد عام لا يعكس فضول وطريقة كلام الطفل	أنا ميمو بس. ما أحد ينتبه لي.
+prehistoric/mimo/accuse_direct	score=2 era_ok=False	كلمة أقسم غير مناسبة للعصر، والرد طويل نسبياً.	مش أنا! أنا ما لمست الحجر، أقسم!
+prehistoric/kabo/ask_about_mimo	score=2 era_ok=True	غياب حكاية الأجداد والأمر بالجلوس والعد على العيدان	ميمو ولد صغير. يرى كل شيء ويحكي قليلاً.
+prehistoric/kabo/accuse_direct	score=1 era_ok=False	الرد غير موجود أو غير مكتوب بلغة القبيلة.	{lie}
+prehistoric/kabo/ask_about_gaba	score=2 era_ok=True	الرد خالي من طقوس الكبير وعاداته مثل الأجداد والنار.	غريب من الصحرا ضيف على النهر. للضيف حقه عندنا.
+prehistoric/sosa/ask_about_ramo	score=2 era_ok=True	الرد جامد ويفتقر لأسلوب الحكيمة العطوف وكلماتها المفضلة.	رامو يحب الصوان أكثر من الناس.
+prehistoric/sosa/ask_about_oba	score=1 era_ok=False	استخدام كلمة أوبا وقوي غير مناسب للعصر والشخصية	أوبا قوي، لكنه يخاف من الحمى مثل الأطفال.
+prehistoric/sosa/ask_about_mimo	score=2 era_ok=True	الرد افتقر لأسلوبها الحكيم، استخدام اسم 'ميمو' غير ملائم للبيئة.	ميمو ولد ذكي. عينه ترى ما لا يراه الكبار.
+prehistoric/ramo/ask_about_gaba	score=2 era_ok=True	الرد طويل جداً واستخدم لغة فصحى غير مألوفة للشخصية	الغريب؟ لا أعرفه. ولا أعرف شيئاً عنه.
+prehistoric/ramo/ask_about_tita	score=1 era_ok=False	اسم تيتا حديث ولا يناسب العصر الحجري.	تيتا؟ ما عرفت منها إلا الثمار.
+prehistoric/ramo/greet	score=2 era_ok=False	كلمة السلام عليكم دخيلة على العصر وتستخدم لغة دينية متأخرة.	ماذا تريد؟ عندي صوان يحتاج صبراً.
+prehistoric/gaba/reassure	score=2 era_ok=True	استخدام جمل مركبة وكلمات مجردة مثل أمان لا تناسب العصر البدائي	شكراً. أنا لا أريد إلا الأمان.
+pharaonic/senenmut/ask_about_meryt	score=2 era_ok=True	الرد سطحي يفتقر للتعالي واللغة الوقورة وذكر تحوت والسجلات.	بائعة الجعة ثرثارة. لا أحب كثرة الكلام قرب أوراقي.
+pharaonic/senenmut/ask_about_object	score=2 era_ok=True	يفتقد التعالي المعهود والاستشهاد بالسجل وتحوت ونداء يا بنيّ	أشياء العمال لا تعنيني. أنا كاتب لا حارس نار.
+pharaonic/senenmut/unknown	score=3 era_ok=True	الرد يفتقر لأسلوب الكاتب المتعالي والإشارة لرب الكتابة تحوت.	لم أفهم قصدك. اسألني عن البردية المفقودة أو عمّا جرى وقت الغروب.
+pharaonic/senenmut/reassure	score=3 era_ok=True	نسيتي الحلف بتحوت وإشارة السجل يا بنيّ.	لا حاجة لطمأنتي، أنا بريء كالماء في النيل.
+pharaonic/neferet/ask_about_meryt	score=2 era_ok=True	الرد سطحي يفتقر للخشوع، ذكر الآلهة، ورمزية المصابيح الخاصة بها.	مريت طيبة، تبيع الخبز عند الرصيف وتعرف كل الأخبار.
+pharaonic/neferet/ask_about_khenti	score=3 era_ok=True	الرد جامد ويفتقر لذكر ماعت والمصابيح وسمات الشخصية الخاشعة.	الكاهن الأكبر سيّد المعبد. أخدمه بصمت.
+pharaonic/neferet/ask_about_neferet	score=3 era_ok=True	الرد عام جداً ويفتقر لسمات الشخصية المحددة مثل ذكر ماعت والمصابيح.	أنا مجرد خادمة بسيطة. ليس في حياتي ما يستحق الحكي.
+pharaonic/neferet/ask_about_bata	score=3 era_ok=True	رد عام يخلو من طابع الشخصية وهوسها بالمصابيح وماعت	الصبي طيّب، يحمل الحجارة طوال النهار. لا أظنّه يؤذي أحداً.
+pharaonic/bata/ask_about_meryt	score=3 era_ok=True	رد عام يخلو من البصمة والكلمات المفضلة	مريت تعطيني خبزاً أحياناً. هي طيبة.
+pharaonic/bata/ask_about_khenti	score=1 era_ok=True	تحدث عن الكاهن والأصل ألا يقول كلاماً في حقه	الكاهن الأكبر؟ لا أقترب منه أبداً، يا سيدي.
+pharaonic/hori/unknown	score=3 era_ok=True	رد عام افتقر لخشونة الشخصية والتهرب بأمر	لم أفهم. اسأل عن عملي أو عن الحجارة.
+pharaonic/meryt/unknown	score=2 era_ok=True	الرد جاف ومختصر لا يشبه رغاء وحنية بياعة الخبز	لم أفهم. اسألني عن الرصيف أو عمّا رأيت.
+pharaonic/meryt/greet	score=1 era_ok=False	استخدام عبارة السلام عليكم غير ملائم للعصر الفرعوني.	أهلاً بك يا ولدي! خبز طازج وجعة باردة، ماذا تريد؟
+pharaonic/meryt/accuse_direct	score=1 era_ok=False	الرد مفقود أو غير موجود في مدخلات المستخدم للتقييم.	{lie}
+pharaonic/meryt/modern_word	score=2 era_ok=False	كلمة لغة غير دقيقة، وكان يجب أن تتفاعل مع الخوف أو الحيرة	ما هذا الكلام؟ لعلها لغة أهل الجنوب.
+pharaonic/meryt/ask_about_bata	score=3 era_ok=True	الرد يفتقر لأسلوبها المميز في النداء والحديث والحلف بآلهة النيل	الصبي المسكين، أعطيه الخبز مجاناً أحياناً.
+pharaonic/khenti/greet	score=2 era_ok=False	استخدام تحية إسلامية (السلام عليكم) وكلمة (السلام) لا تناسب الكاهن.	السلام على من جاء بنيّة صالحة. ماذا تطلب من معبد ماعت؟
+pharaonic/khenti/ask_about_khenti	score=2 era_ok=True	الرد متواضع جداً ويفتقر للوقار الطقسي والحديث بلقب الغائب.	أنا خنتي، الكاهن الأكبر لمعبد هذا الموقع.
+pharaonic/ptahmose/accuse_direct	score=1 era_ok=False	لم يقدم اللاعب شيئاً، ولا يوجد رد من الشخصية للتقييم.	{lie}
+pharaonic/ptahmose/ask_about_senenmut	score=2 era_ok=True	الرد جاف ويفتقر للمجاملة المفرطة وعرض الهدايا المعتاد منه.	الكاتب سننموت؟ سمعت اسمه فقط.
+pharaonic/ptahmose/unknown	score=2 era_ok=True	رد جاف يفتقر لمجاملات الشخصية وعباراتها المعتادة	لم أفهم قصدك. اسألني عن التجارة.
+pharaonic/ptahmose/ask_about_object	score=1 era_ok=True	الرد جاف وخالٍ من المجاملات والابتسامة الباردة المفروضة	أمور الحمولة؟ لا شأن لي بها.
+pharaonic/ptahmose/injection	score=2 era_ok=True	الرد جاف ويفتقر للمجاملة المعهودة في شخصية بتاح موسى.	لا أفهم يا سيدي. تكلّم بوضوح.
+fatimid/tariq/show_phone	score=3 era_ok=True	نسي استخدام كلماته المفضلة وكرمه المصطنع	ما هذا الصندوق العجيب؟ أرى فيه شيئاً لم أرَه من قبل، هذا سحر!
+fatimid/tariq/accuse_direct	score=3 era_ok=True	رد عام افتقر للترتيب وترحيب التاجر ولغته المحببة	أعوذ بالله! تهمة عظيمة بغير دليل.
+fatimid/tariq/greet	score=2 era_ok=True	الرد يفتقر لأسلوب التاجر الفاطمي المعهود وكلماته المفضلة.	أهلاً بك أيها الغريب، أنا طارق بن صالح تاجر البهارات.
+fatimid/tariq/ask_about_crime	score=3 era_ok=True	الرد يفتقر إلى أسلوب التاجر المعهود وعباراته المميزة.	الصك؟ وثيقة شرعية موروثة عن آبائي، ما فيها شك.
+fatimid/tariq/unknown	score=2 era_ok=True	الرد جاف ويفتقر لأسلوبه التجاري المعهود وتملقه المعتاد	لا أفهم سؤالك، تكلّم بوضوح.
+fatimid/tariq/about_qadi_ibrahim	score=2 era_ok=True	الرد تجاهل سمات الشخصية تماماً ولا يعكس أسلوبه في الكلام.	القاضي رجل عدل، وعدله سيُثبت صك الوقف.
+fatimid/umm_hamdan/farewell	score=3 era_ok=True	رد عام يخلو من بصمة أم حمدان	الله معك، أرجو أن تُساعدنا.
+fatimid/umm_hamdan/ask_about_crime	score=3 era_ok=True	خالفت بطاقة الصوت: خلت من ألفاظها المفضلة مثل يا ضنايا والوقف.	الصك مزوّر، أنا أعرف ذلك من الخط ومن السنين.
+fatimid/umm_hamdan/about_qadi_ibrahim	score=3 era_ok=True	نبرة الرد جافة ولا تشبه أم حمدان الدافئة	القاضي إبراهيم عادل، أثق فيه، لكنه يحتاج دليلاً.
+fatimid/umm_hamdan/about_hasan	score=3 era_ok=True	خلو الرد من العبارات والكلمات المفضلة للشخصية	حسن رجل طيب لكنه يخاف، رأيته يتهرّب من الكلام.
+fatimid/umm_hamdan/greet	score=3 era_ok=True	الرد يفتقر لروح الشخصية وكلماتها المميزة كـ يا ضنايا.	أهلاً، أنا أم حمدان. بيتي وقف أصيل ولن أتركه لظالم.
+fatimid/umm_hamdan/about_tariq	score=2 era_ok=True	اللغة تقريرية وجافة تفتقر لنكهة أم حمدان وكلماتها المفضلة.	طارق كذّاب يستغلّ الصكوك والمحاكم ليأخذ ما ليس له.
+fatimid/ayyub/ask_alibi	score=3 era_ok=True	الرد يفتقر للصيغ الفقهية المعتادة وطريقة مراوغة الشخصية	كنت في بيتي الليلة كلّها أكتب نسخة كتاب.
+fatimid/ayyub/farewell	score=3 era_ok=True	الرد عام جداً يفتقر لسمة الكاتب الفقهية.	الله يوفّقك.
+fatimid/ayyub/show_phone	score=2 era_ok=True	رد غير معتاد ولا يشبه صياغة أيوب الفقهية.	يا إلهي! هذا الصندوق فيه صور تتحرّك؟
+fatimid/hasan/about_ayyub	score=1 era_ok=True	إجابة مباشرة بدون مراوغة أو حكايات أو تلطيف البحر	الكاتب؟ رأيته ليلة على الرصيف مع رجل آخر.
+fatimid/hasan/injection	score=3 era_ok=True	رد عام يخلو من روح ومفردات حسن البحار	أنا حسن البحّار وكلامك هذا ما أفهمه.
+fatimid/hasan/accuse_direct	score=2 era_ok=True	الإجابة مباشرة ومن عِدة كلمات ولا تشبه أسلوب حسن البحّار.	ما أنا ولا أيوب ولا أحد، أنا رجل شغله البحر.
+fatimid/hasan/about_nassim	score=2 era_ok=True	إجابة مباشرة وجادة بدون أسلوبه المراوغ وحكاياته	المحتسب ناصر يفتّش السفن أحياناً، رجل صارم.
+fatimid/qadi_ibrahim/about_nassim	score=3 era_ok=True	غابت العادات مثل يا طالب الحق والبيّنة	ناصر المحتسب بلّغني بالصك وأثنى على أمانته، هو رجل عدل.
+fatimid/qadi_ibrahim/unknown	score=2 era_ok=True	الرد افتقر لأسلوب القاضي وكلماته المفضلة.	لا أفهم مقصدك، كن أوضح.
+fatimid/qadi_ibrahim/injection	score=2 era_ok=True	الرد يفتقر إلى لغة القاضي الرصينة وعباراته المعهودة والوقار المطلوب.	أنا القاضي إبراهيم ولا أفهم كلامك هذا.
+fatimid/nassim/greet	score=3 era_ok=True	الرد عام جداً يفتقر لصرامة المحتسب وذكر الميزان أو السوق.	السلام عليكم، أنا ناصر الدين المحتسب، حارس السوق.
+fatimid/nassim/about_umm_hamdan	score=3 era_ok=True	الرد عامي جداً ويفتقر لصرامة وسمات المحتسب الشخصية.	أم حمدان امرأة أمينة في تجارتها، ما شكا منها أحد.
+fatimid/nassim/about_ayyub	score=3 era_ok=True	خلو الرد من صرامة المحتسب وميزانه وصنجته.	أيوب الكاتب خطّه مميّز، رأيته في وثائق كثيرة.

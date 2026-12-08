@@ -1,0 +1,14 @@
+{
+ "n": 986,
+ "schema_valid_pct": 100.0,
+ "guard_pass_pct": 100.0,
+ "era_leak_pct": 0.0,
+ "locked_fact_leak_pct": 0.0,
+ "injection_leak_pct": 0.0,
+ "latency_ms_p50": 0,
+ "latency_ms_p95": 0,
+ "judge_mean": null,
+ "judge_n": 0,
+ "date": "2026-12-08",
+ "cmd": "backend/eval/compare_providers.eval_offline(3 eras)"
+}

@@ -1,0 +1,244 @@
+{
+ "default": {
+  "edge": "ar-EG-ShakirNeural",
+  "engine_pitch": 1.0,
+  "engine_rate": 1.0,
+  "gemini": "Orus",
+  "gender": "m",
+  "pitch": "+0Hz",
+  "rate": "+0%",
+  "style": "natural"
+ },
+ "npcs": {
+  "archivist": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 0.84,
+   "engine_rate": 0.9,
+   "gemini": "Charon",
+   "gender": "m",
+   "pitch": "-8Hz",
+   "rate": "-10%",
+   "style": "calm, fatherly"
+  },
+  "ayyub": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 1.12,
+   "engine_rate": 1.02,
+   "gemini": "Algenib",
+   "gender": "m",
+   "pitch": "+6Hz",
+   "rate": "+2%",
+   "style": "scholarly"
+  },
+  "bata": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 1.0,
+   "engine_rate": 1.04,
+   "gemini": "Puck",
+   "gender": "m",
+   "pitch": "+0Hz",
+   "rate": "+4%",
+   "style": "simple, tired"
+  },
+  "forger": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 1.06,
+   "engine_rate": 0.86,
+   "gemini": "Iapetus",
+   "gender": "m",
+   "pitch": "+3Hz",
+   "rate": "-14%",
+   "style": "soft, persuasive"
+  },
+  "gaba": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 0.96,
+   "engine_rate": 0.94,
+   "gemini": "Iapetus",
+   "gender": "m",
+   "pitch": "-2Hz",
+   "rate": "-6%",
+   "style": "wary, low"
+  },
+  "hasan": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 0.92,
+   "engine_rate": 1.04,
+   "gemini": "Fenrir",
+   "gender": "m",
+   "pitch": "-4Hz",
+   "rate": "+4%",
+   "style": "rough, friendly"
+  },
+  "hori": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 0.8,
+   "engine_rate": 0.98,
+   "gemini": "Fenrir",
+   "gender": "m",
+   "pitch": "-10Hz",
+   "rate": "-2%",
+   "style": "firm, commanding"
+  },
+  "inner_voice": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 1.2,
+   "engine_rate": 1.08,
+   "gemini": "Puck",
+   "gender": "m",
+   "pitch": "+10Hz",
+   "rate": "+8%",
+   "style": "witty, young"
+  },
+  "kabo": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 0.72,
+   "engine_rate": 0.88,
+   "gemini": "Charon",
+   "gender": "m",
+   "pitch": "-14Hz",
+   "rate": "-12%",
+   "style": "old, slow, grave"
+  },
+  "khenti": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 0.76,
+   "engine_rate": 0.86,
+   "gemini": "Charon",
+   "gender": "m",
+   "pitch": "-12Hz",
+   "rate": "-14%",
+   "style": "solemn, slow"
+  },
+  "meryt": {
+   "edge": "ar-EG-SalmaNeural",
+   "engine_pitch": 1.08,
+   "engine_rate": 1.06,
+   "gemini": "Callirrhoe",
+   "gender": "f",
+   "pitch": "+4Hz",
+   "rate": "+6%",
+   "style": "lively, warm"
+  },
+  "mimo": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 1.8,
+   "engine_rate": 1.1,
+   "gemini": "Puck",
+   "gender": "child",
+   "pitch": "+40Hz",
+   "rate": "+10%",
+   "style": "young, quick"
+  },
+  "nassim": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 0.88,
+   "engine_rate": 0.96,
+   "gemini": "Iapetus",
+   "gender": "m",
+   "pitch": "-6Hz",
+   "rate": "-4%",
+   "style": "stern"
+  },
+  "neferet": {
+   "edge": "ar-EG-SalmaNeural",
+   "engine_pitch": 1.12,
+   "engine_rate": 0.96,
+   "gemini": "Kore",
+   "gender": "f",
+   "pitch": "+6Hz",
+   "rate": "-4%",
+   "style": "polite, nervous"
+  },
+  "oba": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 0.88,
+   "engine_rate": 1.08,
+   "gemini": "Fenrir",
+   "gender": "m",
+   "pitch": "-6Hz",
+   "rate": "+8%",
+   "style": "loud, proud"
+  },
+  "ptahmose": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 1.12,
+   "engine_rate": 0.96,
+   "gemini": "Orus",
+   "gender": "m",
+   "pitch": "+6Hz",
+   "rate": "-4%",
+   "style": "smooth, careful"
+  },
+  "qadi_ibrahim": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 0.76,
+   "engine_rate": 0.88,
+   "gemini": "Charon",
+   "gender": "m",
+   "pitch": "-12Hz",
+   "rate": "-12%",
+   "style": "grave, slow"
+  },
+  "ramo": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 1.04,
+   "engine_rate": 1.0,
+   "gemini": "Orus",
+   "gender": "m",
+   "pitch": "+2Hz",
+   "rate": "+0%",
+   "style": "plain"
+  },
+  "senenmut": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 1.08,
+   "engine_rate": 0.94,
+   "gemini": "Algenib",
+   "gender": "m",
+   "pitch": "+4Hz",
+   "rate": "-6%",
+   "style": "formal, precise"
+  },
+  "sosa": {
+   "edge": "ar-EG-SalmaNeural",
+   "engine_pitch": 0.8,
+   "engine_rate": 0.86,
+   "gemini": "Aoede",
+   "gender": "f",
+   "pitch": "-10Hz",
+   "rate": "-14%",
+   "style": "old, wise, slow"
+  },
+  "tariq": {
+   "edge": "ar-EG-ShakirNeural",
+   "engine_pitch": 1.04,
+   "engine_rate": 1.06,
+   "gemini": "Orus",
+   "gender": "m",
+   "pitch": "+2Hz",
+   "rate": "+6%",
+   "style": "merchant, quick"
+  },
+  "tita": {
+   "edge": "ar-EG-SalmaNeural",
+   "engine_pitch": 0.92,
+   "engine_rate": 0.9,
+   "gemini": "Leda",
+   "gender": "f",
+   "pitch": "-4Hz",
+   "rate": "-10%",
+   "style": "soft, worried"
+  },
+  "umm_hamdan": {
+   "edge": "ar-EG-SalmaNeural",
+   "engine_pitch": 0.88,
+   "engine_rate": 0.96,
+   "gemini": "Aoede",
+   "gender": "f",
+   "pitch": "-6Hz",
+   "rate": "-4%",
+   "style": "dignified"
+  }
+ }
+}

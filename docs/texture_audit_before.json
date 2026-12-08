@@ -1,0 +1,2936 @@
+[
+{
+"path": "assets/3d/buildings/column_painted/textures/Material.001_baseColor.png",
+"w": 2048,
+"h": 2048,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 16777216.0
+},
+{
+"path": "assets/3d/buildings/column_painted/textures/Material.001_metallicRoughness.png",
+"w": 2048,
+"h": 2048,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 16777216.0
+},
+{
+"path": "assets/3d/buildings/egyptian_temples/textures/egypt_temple_1.001_baseColor.png",
+"w": 2048,
+"h": 2048,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 16777216.0
+},
+{
+"path": "assets/3d/buildings/egyptian_temples/textures/egypt_temple_1_baseColor.png",
+"w": 2048,
+"h": 2048,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 16777216.0
+},
+{
+"path": "assets/3d/buildings/egyptian_temples/textures/egypt_temple_2_baseColor.png",
+"w": 2048,
+"h": 2048,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 16777216.0
+},
+{
+"path": "assets/3d/buildings/memphis_palace/textures/material_baseColor.png",
+"w": 1024,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 2097152.0
+},
+{
+"path": "assets/3d/buildings/minaret_v2/textures/tower_mat_baseColor.jpeg",
+"w": 4096,
+"h": 4096,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 67108864.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_0_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_102_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_104_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_105_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_107_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_10_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_110_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_111_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_113_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_115_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_117_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_118_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_120_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_122_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_124_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_126_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_129_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_12_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_13_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_14_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_16_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_17_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_19_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_1_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_21_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_22_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_24_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_26_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_29_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_2_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_31_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_32_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_33_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_34_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_36_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_38_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_39_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_41_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_43_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_45_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_46_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_48_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_4_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_50_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_52_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_54_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_57_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_58_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_59_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_61_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_62_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_65_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_66_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_67_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_69_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_6_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_70_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_72_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_73_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_75_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_77_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_78_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_80_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_83_baseColor.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_84_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_86_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_88_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_8_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_90_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_93_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_95_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_97_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_98_baseColor.png",
+"w": 256,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 524288.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_99_baseColor.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/mosque_bab_al_djazira/textures/material_baseColor.jpeg",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 262144.0
+},
+{
+"path": "assets/3d/buildings/prehist/Assembled_Survivor_Site_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Bone_Lashed_Pole_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Branch_Braced_Wall_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Branch_Corner_Walkway_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Ceremonial_Signal_Post_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Ceremonial_Triangle_Platform_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Clay_Pot_Drying_Rack_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Communal_Basket_Shelves_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Communal_Crafting_Canopy_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Communal_Haul_Winch_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Communal_Log_Bench_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Communal_Tool_Locker_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Construction_and_Service_Corner_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Cordage_Drying_Frame_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Creature_Gateway_Frame_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Crib_Store_Platform_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Earthwork_Access_Ramp_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Forked_Ridge_Support_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Gate_Counterweight_Frame_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Grain_Storage_Bin_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Hide_Rain_Fly_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Hide_Roof_Hut_Frame_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Hide_Screen_Wall_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Hide_Serving_Wall_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Hide_Smokehouse_Shell_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Hide_Stretching_Frame_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Hide_Working_Table_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Lashing_Supply_Rack_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Log_Door_Wall_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Log_Wall_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Longhouse_Entry_Frame_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Longhouse_King_Truss_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Longhouse_Scissor_Truss_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Open_Pole_Wall_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Pit_Access_Platform_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Pole_Palisade_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Raised_Family_Sleep_Bay_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Raised_Granary_Shell_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Raised_Pole_Platform_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Signal_Gong_Frame_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Sleeping_Hide_Cot_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Smoke_Vent_Roof_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Spear_Rest_Stand_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Split_Log_Walkway_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Stone_Cooking_Counter_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Storage_Pit_Cover_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Tall_Longhouse_Roof_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Thatch_Barrel_Roof_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Thatch_Gable_Roof_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Thatch_Hip_Roof_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Thatch_Lean_To_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Totem_Cross_Post_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Tripod_Roof_Support_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Village_Direction_Pole_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Village_Pole_Gate_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Village_Wash_Screen_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Woven_Door_Wall_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Woven_High_Vent_Wall_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Woven_Longhouse_Bay_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Woven_Pergola_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Woven_Privacy_Divider_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Woven_Sleep_Platform_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Woven_Wall_Repair_Frame_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Woven_Wall_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Woven_Window_Shutter_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/prehist/Woven_Window_Wall_wood.webp",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/buildings/temple_of_horus/textures/aiji_HORUS02_baseColor.jpeg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/buildings/temple_of_horus/textures/Ankh_baseColor.jpeg",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/temple_of_horus/textures/Glyph_5_baseColor.jpeg",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/buildings/temple_of_horus/textures/Sandstom_1_baseColor.jpeg",
+"w": 128,
+"h": 128,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 65536.0
+},
+{
+"path": "assets/3d/buildings/temple_of_horus/textures/Sandstom_baseColor.jpeg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow001.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow002.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow003.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow004.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow005.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow006.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow007.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow008.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow009.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow010.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow011.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/brow_eyebrow012.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/clo_beardviking.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/clo_moustacheviking.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/clo_robe_brown__diffuse.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 699050.6666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/clo_robe__normal_gl.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 699050.6666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/clo_shiftdress.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 699050.6666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/eye_brown.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/eye_brownlight.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_coarse.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_coarse_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_fur.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_fur_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_hairfab.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_hairfab_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_hide.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_hide_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_leather.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_leather_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_leopard.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_leopard_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_linen.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_linen_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_stripes.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_stripes_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_tiraz.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_tiraz_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_usekh.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_usekh_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_wool.jpg",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/fab_wool_n.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 174762.66666666666
+},
+{
+"path": "assets/3d/characters/cast/tex/hair_afro01.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/hair_long01.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/hair_ponytail01.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/hair_short01.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/hair_short02.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/hair_short03.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/hair_short04.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/hair_toigo_blunt_bob.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/hair_toigo_blunt_bob_with_bangs.png",
+"w": 1024,
+"h": 1024,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/lashes.png",
+"w": 512,
+"h": 512,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_middleage_african_female.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_middleage_african_male.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_middleage_caucasian_female.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_middleage_caucasian_male.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_old_african_female.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_old_african_male.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_old_caucasian_male.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_young_african_male.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_young_asian_female.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_young_caucasian_female.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_young_caucasian_male.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/characters/cast/tex/skin_young_caucasian_male2.jpg",
+"w": 2048,
+"h": 2048,
+"mode": 2,
+"mips": true,
+"normal": false,
+"bytes": 2796202.6666666665
+},
+{
+"path": "assets/3d/pbr/Flagstone/Flagstone_1K-JPG_Color.jpg",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/pbr/Flagstone/Flagstone_1K-JPG_NormalGL.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Flagstone/Flagstone_1K-JPG_Roughness.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Ground080/Ground080.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/pbr/Ground080/Ground080_1K-JPG_AmbientOcclusion.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Ground080/Ground080_1K-JPG_Color.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Ground080/Ground080_1K-JPG_NormalGL.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Ground080/Ground080_1K-JPG_Roughness.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Ground097/Ground097.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/pbr/Ground097/Ground097_1K-JPG_AmbientOcclusion.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Ground097/Ground097_1K-JPG_Color.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Ground097/Ground097_1K-JPG_NormalGL.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Ground097/Ground097_1K-JPG_Roughness.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/GroundGrass/GroundGrass_1K-JPG_Color.jpg",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/pbr/GroundGrass/GroundGrass_1K-JPG_NormalGL.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/GroundGrass/GroundGrass_1K-JPG_Roughness.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Planks040/Planks040.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/pbr/Planks040/Planks040_1K-JPG_AmbientOcclusion.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Planks040/Planks040_1K-JPG_Color.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Planks040/Planks040_1K-JPG_Metalness.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Planks040/Planks040_1K-JPG_NormalGL.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Planks040/Planks040_1K-JPG_Roughness.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Plaster007/Plaster007.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/pbr/Plaster007/Plaster007_1K-JPG_AmbientOcclusion.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Plaster007/Plaster007_1K-JPG_Color.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Plaster007/Plaster007_1K-JPG_NormalGL.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Plaster007/Plaster007_1K-JPG_Roughness.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Rock064/Rock064.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/pbr/Rock064/Rock064_1K-JPG_AmbientOcclusion.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Rock064/Rock064_1K-JPG_Color.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Rock064/Rock064_1K-JPG_NormalGL.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/pbr/Rock064/Rock064_1K-JPG_Roughness.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/animals/donkey_painted.webp",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 5592405.333333333
+},
+{
+"path": "assets/3d/props/animals/goat_painted.webp",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 5592405.333333333
+},
+{
+"path": "assets/3d/props/fatimid/tex/lattice.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/props/fatimid/tex/paving.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/props/ph/boulder_01/textures/boulder_01_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/boulder_01/textures/boulder_01_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/boulder_01/textures/boulder_01_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/brass_diya_lantern/textures/brass_diya_lantern_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/brass_diya_lantern/textures/brass_diya_lantern_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/brass_diya_lantern/textures/brass_diya_lantern_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/brass_pot_01/textures/brass_pot_01_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/brass_pot_01/textures/brass_pot_01_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/brass_pot_01/textures/brass_pot_01_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/brass_vase_01/textures/brass_vase_01_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/brass_vase_01/textures/brass_vase_01_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/brass_vase_01/textures/brass_vase_01_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/ceramic_pot/textures/ceramic_pot_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/ceramic_pot/textures/ceramic_pot_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/ceramic_pot/textures/ceramic_pot_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/ceramic_vase_01/textures/ceramic_vase_01_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/ceramic_vase_01/textures/ceramic_vase_01_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/ceramic_vase_01/textures/ceramic_vase_01_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/ceramic_vase_02/textures/ceramic_vase_02_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/ceramic_vase_02/textures/ceramic_vase_02_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/ceramic_vase_02/textures/ceramic_vase_02_rough_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/folding_wooden_stool/textures/folding_wooden_stool_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/folding_wooden_stool/textures/folding_wooden_stool_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/folding_wooden_stool/textures/folding_wooden_stool_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/namaqualand_boulder_02/textures/namaqualand_boulder_02_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/namaqualand_boulder_02/textures/namaqualand_boulder_02_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/namaqualand_boulder_02/textures/namaqualand_boulder_02_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/planter_pot_clay/textures/planter_pot_clay_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/planter_pot_clay/textures/planter_pot_clay_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/planter_pot_clay/textures/planter_pot_clay_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/rock_09/textures/rock_09_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/rock_09/textures/rock_09_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/rock_09/textures/rock_09_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/tree_stump_01/textures/tree_stump_01_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/tree_stump_01/textures/tree_stump_01_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/tree_stump_01/textures/tree_stump_01_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wicker_basket_01/textures/wicker_basket_01_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wicker_basket_01/textures/wicker_basket_01_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wicker_basket_01/textures/wicker_basket_01_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wicker_basket_02/textures/wicker_basket_02_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wicker_basket_02/textures/wicker_basket_02_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wicker_basket_02/textures/wicker_basket_02_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_barrels_01/textures/wooden_barrels_01_barrel01_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_barrels_01/textures/wooden_barrels_01_barrel01_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_barrels_01/textures/wooden_barrels_01_barrel01_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_barrels_01/textures/wooden_barrels_01_barrel02_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_barrels_01/textures/wooden_barrels_01_barrel02_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_barrels_01/textures/wooden_barrels_01_barrel02_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_barrels_01/textures/wooden_barrels_01_pieces_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_barrels_01/textures/wooden_barrels_01_pieces_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_barrels_01/textures/wooden_barrels_01_pieces_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_crate_01/textures/wooden_crate_01_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_crate_01/textures/wooden_crate_01_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_crate_01/textures/wooden_crate_01_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_lantern_01/textures/wooden_lantern_01_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_lantern_01/textures/wooden_lantern_01_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_lantern_01/textures/wooden_lantern_01_glass_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_lantern_01/textures/wooden_lantern_01_glass_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_lantern_01/textures/wooden_lantern_01_glass_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_lantern_01/textures/wooden_lantern_01_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_table_02/textures/wooden_table_02_arm_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_table_02/textures/wooden_table_02_diff_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/ph/wooden_table_02/textures/wooden_table_02_nor_gl_1k.jpg",
+"w": 1024,
+"h": 1024,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 4194304.0
+},
+{
+"path": "assets/3d/props/pharaonic/tex/frieze.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/props/pharaonic/tex/limestone.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/props/pharaonic/tex/linen.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/props/pharaonic/tex/mudbrick.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/props/pharaonic/tex/plaster.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/props/pharaonic/tex/reedmat.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": false,
+"normal": false,
+"bytes": 1048576.0
+},
+{
+"path": "assets/3d/props/prehistoric/tex/bark.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/props/prehistoric/tex/hide.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/props/prehistoric/tex/leaves.png",
+"w": 256,
+"h": 256,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 349525.3333333333
+},
+{
+"path": "assets/3d/props/prehistoric/tex/thatch.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+},
+{
+"path": "assets/3d/props/prehistoric/tex/weave.png",
+"w": 512,
+"h": 512,
+"mode": 0,
+"mips": true,
+"normal": false,
+"bytes": 1398101.3333333333
+}
+]

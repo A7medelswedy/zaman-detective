@@ -1,0 +1,985 @@
+# Fatimid Cairo era (~969 AD). Era 3: qadi/hisba law, forged waqf deed, 7 NPCs.
+# Meta-plot: the Forger's trace = a waqf deed on paper centuries ahead of its time (watermark).
+# Emits echo tags: fatimid:spice_family_saved, fatimid:forger_traced
+# (consumed by hub/finale scenes)
+meta:
+  id: fatimid
+  name_ar: القاهرة الفاطمية
+  year_label: حوالي ٩٦٩ ميلادية — السوق القديم
+  order: 3
+  palette: ['#c47a1e', '#7b3f1a', '#1a3a5c', '#e8d5a3']
+  music: fatimid_theme
+
+belief_frame: >
+  مصر تحت حكم الدولة الفاطمية، والإسلام هو الدين والقانون.
+  القاضي هو حاكم العدل، والمحتسب حارس السوق.
+  الأوقاف هي أملاك حبسها أصحابها لخدمة الدين والناس ولا تُباع.
+  الكتابة والشهود مقدسان، والحِيَل القانونية معروفة عند العلماء.
+
+register: >
+  عربي فصيح فيه نكهة عصرية بسيطة؛ التجار يتكلموا بعامية بغداد-مصر المبكرة.
+  الكلام فيه احترام للقاضي والعلماء، وشيء من المكايدة بين التجار.
+  الشخصيات بتفهم العامية المصرية بتاعة اللاعب بس بترد بأسلوب عصرها.
+
+forbidden_concepts:
+  - كهرباء
+  - موبايل
+  - تليفون
+  - انترنت
+  - عربية
+  - طيارة
+  - بندقية
+  - كمبيوتر
+  - ورق بنكنوت
+  - فرعون
+  - هرم
+  - ديناصور
+  - فيروس
+  - بكتيريا
+
+map:
+  scene: res://scenes/eras/fatimid.tscn
+  grid: 12
+  start: spice_market
+  slots: [dawn, morning, noon, afternoon, dusk]
+  clock:
+    start: 360
+    slot_starts: [360, 480, 660, 810, 960]
+    costs: {travel: 30, talk: 10, examine: 10, confront: 15}
+    deadline: {at: 1140, flag: 'fatimid:deadline_missed', text_ar: حلّ الغروب وقامت صلاة المغرب، والقاضي ختم الجلسة.
+        الحكم صدر بغياب دليل كافٍ.}
+  locations:
+  - id: spice_market
+    name_ar: سوق البهارات
+    map_pos: [0.45, 0.6]
+    spawn: [5, 9]
+    view:
+      backdrop: backdrop_spice_market
+      exits:
+        mosque_corner: [0.47, 0.3]
+        qadi_court: [0.05, 0.61]
+        river_dock: [0.47, 0.93]
+        waqf_house: [0.95, 0.61]
+      npcs:
+        ayyub: [0.87, 0.86]
+        hasan: [0.66, 0.88]
+        tariq: [0.24, 0.62]
+        umm_hamdan: [0.72, 0.57]
+      objects:
+        o_forger_seal: [0.58, 0.7]
+        o_coin_clipping: [0.81, 0.74]
+        o_spice_bag: [0.33, 0.81]
+        o_light_weights: [0.5, 0.82]
+    blocked_cells:
+    - [6, 6]
+    - [6, 5]
+    - [5, 6]
+    props:
+    - cell: [6, 6]
+      scale: [2, 2]
+    object_cells:
+      o_forger_seal: [7, 7]
+      o_spice_bag: [3, 9]
+      o_coin_clipping: [10, 7]
+      o_light_weights: [6, 9]
+    npc_cells:
+      tariq: [3, 3]
+      umm_hamdan: [8, 3]
+      ayyub: [9, 8]
+      hasan: [8, 9]
+    exits:
+    - cell: [0, 5]
+      to: qadi_court
+    - cell: [11, 5]
+      to: waqf_house
+    - cell: [5, 0]
+      to: mosque_corner
+    - cell: [5, 11]
+      to: river_dock
+  - id: qadi_court
+    name_ar: مجلس القاضي
+    map_pos: [0.08, 0.4]
+    spawn: [6, 9]
+    view:
+      backdrop: backdrop_qadi_court
+      exits:
+        mosque_corner: [0.53, 0.3]
+        spice_market: [0.95, 0.64]
+      npcs:
+        qadi_ibrahim: [0.33, 0.6]
+        umm_hamdan: [0.33, 0.78]
+      objects:
+        o_deed_copy: [0.26, 0.78]
+        o_witness_list: [0.74, 0.6]
+        o_official_seal: [0.55, 0.82]
+        o_qadi_body: [0.6, 0.69]
+        o_bloody_knife: [0.52, 0.69]
+        o_rejected_petition: [0.35, 0.52]
+        o_seal_wax: [0.78, 0.69]
+    blocked_cells:
+    - [4, 4]
+    - [5, 4]
+    - [4, 5]
+    props:
+    - cell: [4, 4]
+      scale: [2, 2]
+    object_cells:
+      o_deed_copy: [2, 8]
+      o_witness_list: [9, 3]
+      o_official_seal: [7, 9]
+      o_qadi_body: [6, 7]
+      o_bloody_knife: [5, 7]
+      o_rejected_petition: [3, 5]
+      o_seal_wax: [8, 7]
+    npc_cells:
+      qadi_ibrahim: [3, 3]
+      umm_hamdan: [3, 8]
+    exits:
+    - cell: [11, 6]
+      to: spice_market
+    - cell: [6, 0]
+      to: mosque_corner
+  - id: waqf_house
+    name_ar: بيت الوقف
+    map_pos: [0.88, 0.5]
+    spawn: [2, 5]
+    view:
+      backdrop: backdrop_waqf_house
+      exits:
+        mosque_corner: [0.72, 0.3]
+        spice_market: [0.05, 0.64]
+      npcs:
+        ayyub: [0.4, 0.6]
+        nassim: [0.74, 0.85]
+        tariq: [0.67, 0.6]
+      objects:
+        o_ink_vial: [0.74, 0.81]
+        o_original_deed: [0.33, 0.81]
+    blocked_cells:
+    - [6, 6]
+    - [7, 6]
+    - [6, 7]
+    props:
+    - cell: [6, 6]
+      scale: [2, 2]
+    object_cells:
+      o_original_deed: [3, 9]
+      o_ink_vial: [9, 9]
+    npc_cells:
+      tariq: [8, 3]
+      ayyub: [4, 3]
+      nassim: [9, 10]
+    exits:
+    - cell: [0, 6]
+      to: spice_market
+    - cell: [9, 0]
+      to: mosque_corner
+  - id: mosque_corner
+    name_ar: ركن المسجد
+    map_pos: [0.5, 0.05]
+    spawn: [5, 9]
+    view:
+      backdrop: backdrop_mosque_corner
+      exits:
+        qadi_court: [0.05, 0.61]
+        spice_market: [0.47, 0.93]
+        waqf_house: [0.95, 0.61]
+      npcs:
+        nassim: [0.33, 0.74]
+        qadi_ibrahim: [0.67, 0.6]
+      objects:
+        o_calligraphy_scroll: [0.74, 0.57]
+        o_ledger_page: [0.26, 0.81]
+        o_nomination_list: [0.45, 0.75]
+    blocked_cells:
+    - [5, 5]
+    - [6, 5]
+    props:
+    - cell: [5, 5]
+      scale: [3, 2]
+    object_cells:
+      o_calligraphy_scroll: [9, 2]
+      o_ledger_page: [2, 9]
+      o_nomination_list: [4, 9]
+    npc_cells:
+      qadi_ibrahim: [8, 3]
+      nassim: [3, 7]
+    exits:
+    - cell: [0, 5]
+      to: qadi_court
+    - cell: [11, 5]
+      to: waqf_house
+    - cell: [5, 11]
+      to: spice_market
+  - id: river_dock
+    name_ar: رصيف النهر
+    map_pos: [0.45, 0.98]
+    spawn: [5, 2]
+    view:
+      backdrop: backdrop_river_dock
+      exits:
+        spice_market: [0.47, 0.3]
+      npcs:
+        ayyub: [0.26, 0.6]
+        hasan: [0.67, 0.74]
+        nassim: [0.33, 0.78]
+      objects:
+        o_ship_manifest: [0.26, 0.81]
+        o_watermark_paper: [0.81, 0.81]
+        o_cheap_scale: [0.55, 0.84]
+        o_boat_log: [0.45, 0.66]
+    blocked_cells:
+    - [3, 6]
+    - [4, 6]
+    props:
+    - cell: [3, 6]
+      scale: [2, 1]
+    object_cells:
+      o_ship_manifest: [2, 9]
+      o_watermark_paper: [10, 9]
+      o_cheap_scale: [7, 10]
+      o_boat_log: [5, 8]
+    npc_cells:
+      hasan: [8, 7]
+      nassim: [3, 8]
+      ayyub: [2, 3]
+    exits:
+    - cell: [5, 0]
+      to: spice_market
+  schedule:
+    tariq: {default: spice_market, morning: waqf_house, noon: waqf_house}
+    umm_hamdan: {default: qadi_court, dawn: spice_market, afternoon: spice_market}
+    ayyub: {default: spice_market, morning: waqf_house, dusk: river_dock}
+    hasan: {default: river_dock, morning: spice_market, noon: spice_market}
+    qadi_ibrahim: {default: qadi_court, noon: mosque_corner, dusk: mosque_corner}
+    nassim: {default: mosque_corner, afternoon: river_dock, dusk: waqf_house}
+
+objects:
+- {id: o_forger_seal, name_ar: ورقة مختومة على دكة السوق, area: spice_market, gives_clue: c_forger_seal}   # V19 Forger trace, found by hand
+- {id: o_spice_bag, name_ar: كيس بهارات بختم ممزوج, area: spice_market, gives_clue: c_spice_stamp}
+- {id: o_coin_clipping, name_ar: دراهم منقوصة الوزن في علبة صغيرة, area: spice_market, gives_clue: c_coin_clip}
+- {id: o_deed_copy, name_ar: نسخة صك الوقف عند القاضي, area: qadi_court, gives_clue: c_deed_copy_text}
+- {id: o_witness_list, name_ar: قائمة شهود القاضي, area: qadi_court, gives_clue: c_witness_names}
+- {id: o_original_deed, name_ar: الصك الأصلي في بيت الوقف, area: waqf_house, gives_clue: c_original_deed}
+- {id: o_ink_vial, name_ar: قارورة حبر متروكة وراء الباب, area: waqf_house, gives_clue: c_ink_modern}
+- {id: o_calligraphy_scroll, name_ar: لفيفة خط جميل بأسماء الوقف, area: mosque_corner, gives_clue: c_scroll_names}
+- {id: o_ledger_page, name_ar: صفحة حساب قديمة ممزقة, area: mosque_corner, gives_clue: c_ledger_gap}
+- {id: o_ship_manifest, name_ar: بيان الحمولة بالرصيف, area: river_dock, gives_clue: c_manifest_paper}
+- {id: o_watermark_paper, name_ar: ورقة بعلامة مائية غريبة, area: river_dock, gives_clue: c_watermark}
+- {id: o_light_weights, name_ar: صنجات ميزان طارق, area: spice_market, gives_clue: c_light_weights}
+- {id: o_cheap_scale, name_ar: ميزان صغير على الرصيف, area: river_dock, gives_clue: c_cheap_scale}
+- {id: o_boat_log, name_ar: سجل حارس الرصيف, area: river_dock, gives_clue: c_boat_log}
+- {id: o_official_seal, name_ar: نسخة الختم الرسمي, area: qadi_court, gives_clue: c_official_seal}
+- {id: o_qadi_body, name_ar: ديوان الأحكام المفتوح, area: qadi_court, gives_clue: c_body_court}
+- {id: o_bloody_knife, name_ar: سكينة قصيرة على المكتب, area: qadi_court, gives_clue: c_market_knife}
+- {id: o_rejected_petition, name_ar: ورقة اعتراض على الحكم, area: qadi_court, gives_clue: c_court_petition}
+- {id: o_nomination_list, name_ar: قائمة الترشيحات لمنصب القاضي, area: mosque_corner, gives_clue: c_nomination_list}
+- {id: o_seal_wax, name_ar: شمع أحمر سليم على المكتب, area: qadi_court, gives_clue: c_seal_wax}
+
+npc_archetypes:
+  - {role: merchant, traits: [shrewd, nervous], typical_secret: "tax fraud or black market trade"}
+  - {role: qadi, traits: [formal, just], typical_secret: "pressured by a faction"}
+  - {role: widow, traits: [grieving, determined], typical_secret: "knows who forged the deed"}
+  - {role: scribe, traits: [precise, bribable], typical_secret: "wrote the forgery under duress"}
+
+fallback_case:
+  era: fatimid
+  showcase: true   # 7 NPCs, 14 clues, 2 red herrings, 4 loopholes
+  title: "صك الوقف المزور"
+  premise: >
+    تقدّم التاجر طارق بن صالح بصك وقف يدّعي فيه أن حيّ البهارات وقفٌ قديم عليه،
+    ويطالب بإخراج أسرة أم حمدان من بيتها ومحلّها الذي ورثته أباً عن جدّ.
+    القاضي إبراهيم يفحص الصك وسيصدر حكمه عند الغروب.
+    المحتسب ناصر بلّغ أن الصك مشبوه؛ فرصة للتحقيق قبل أن يُبَتّ فيه.
+  culprit_id: ayyub
+  motive_id: "الحصول على عمولة من طارق مقابل تزوير الصك"
+  motive_options:
+    - "الحصول على عمولة من طارق مقابل تزوير الصك"
+    - "الانتقام من أم حمدان التي رفضت تزويجه"
+    - "أوامر من تاجر منافس في السوق"
+    - "الطمع في امتلاك بيت الوقف بنفسه"
+
+  facts:
+    - {id: f_deed_forged, era: fatimid, text: "صك الوقف مزوَّر، كتبه أيوب الكاتب بأمر من طارق"}
+    - {id: f_tariq_ordered, era: fatimid, text: "طارق بن صالح هو من طلب من أيوب تزوير الصك وعرض عليه مبلغاً"}
+    - {id: f_ayyub_wrote, era: fatimid, text: "أيوب بن كامل كتب الصك المزور بيده وأضاف شهوداً وهميين"}
+    - {id: f_umm_hamdan_right, era: fatimid, text: "أم حمدان لها حق شرعي في البيت والمحل بموجب وقف أصيل قديم"}
+    - {id: f_hasan_saw, era: fatimid, text: "حسن البحّار رأى أيوب وطارق يتفاوضان ليلاً على الرصيف"}
+    - {id: f_ink_mismatch, era: fatimid, text: "الحبر المستخدم في الصك حديث لا يتفق مع تاريخه المدّعى"}
+    - {id: f_watermark_anachronism, era: fatimid, text: "الورق يحمل علامة مائية لم تُعرف إلا في قرون لاحقة — أثر المزوّر الكبير"}
+    - {id: f_nassim_pressured, era: fatimid, text: "ناصر المحتسب تعرّض لضغط من طارق لإغلاق عيني عن الصك لكنه رفض"}
+    - {id: f_witness_fake, era: fatimid, text: "شهود الصك مجهولو النسب، لم يُسجَّل أحد منهم في سجلات القاضي"}
+    - {id: f_coin_fraud, era: fatimid, text: "طارق يبيع دراهم منقوصة الوزن في السوق — غش منفصل لا علاقة له بالصك"}
+    - {id: f_qadi_pressured, era: fatimid, text: "القاضي إبراهيم ابتُلي بضغط من تجار النافذين لكنه متمسك بالشرع"}
+
+  lies:
+    - {id: l_ayyub_innocent, npc_id: ayyub, kind: guilty,
+       false_statement: "والله ما كتبت غير صكوك أمينة طول عمري، والصك ده رأيته لأول مرة عند القاضي",
+       hides_fact: f_ayyub_wrote}
+    - {id: l_tariq_honest, npc_id: tariq, kind: protective,
+       false_statement: "الصك حقيقي ورثته من جدي، وما عندي أي علاقة بكتّاب السوق",
+       hides_fact: f_tariq_ordered}
+    - {id: l_hasan_absent, npc_id: hasan, kind: protective,
+       false_statement: "كنت في المركب طول الليل ما نزلت الرصيف خالص",
+       hides_fact: f_hasan_saw}
+    - {id: l_nassim_unaware, npc_id: nassim, kind: protective,
+       false_statement: "ما اتكلمتش مع طارق في أمر الصك، بلّغت القاضي فقط لأن الختم مريب",
+       hides_fact: f_nassim_pressured}
+    - {id: l_qadi_no_pressure, npc_id: qadi_ibrahim, kind: protective,
+       false_statement: "ما أحد تكلم معي في هذه القضية خارج المجلس",
+       hides_fact: f_qadi_pressured}
+
+  clues:
+    - {id: c_forger_seal, source: object, red_herring: true, location_or_npc: o_forger_seal,
+       text: "تحت الختم على ورقة في السوق علامة مائية لورق هيتصنع بعد قرون. التوقيع التالت لنفس الإيد. مين محتاج التزوير ده؟", contradicts: [], requires: []}
+    - {id: c_original_deed, source: object, location_or_npc: o_original_deed,
+       text: "الصك الأصلي لأسرة أم حمدان: خط مختلف وتاريخ أقدم، الختم أصيل",
+       contradicts: [l_tariq_honest], requires: []}
+    - {id: c_ink_modern, source: object, location_or_npc: o_ink_vial,
+       text: "قارورة حبر وراء باب بيت الوقف: تركيبها حديث لا يناسب وثيقة بهذا العمر",
+       contradicts: [l_ayyub_innocent], requires: []}
+    - {id: c_deed_copy_text, source: object, location_or_npc: o_deed_copy,
+       text: "نسخة الصك عند القاضي: خط يشبه أسلوب أيوب، وشاهدان مجهولان النسب",
+       contradicts: [], requires: []}
+    - {id: c_witness_names, source: object, location_or_npc: o_witness_list,
+       text: "قائمة القاضي: لا يوجد في سجلات المدينة أحد بأسماء شهود الصك",
+       contradicts: [l_tariq_honest], requires: [c_deed_copy_text]}
+    - {id: c_watermark, source: object, location_or_npc: o_watermark_paper,
+       text: "الورقة عليها علامة مائية لا تُعرف في هذا الزمان — أثر غريب لا تفسير له إلا لمن يعرف سرّ المزوِّر",
+       contradicts: [l_tariq_honest], requires: []}
+    - {id: c_spice_stamp, source: object, location_or_npc: o_spice_bag, red_herring: true,
+       text: "ختم كيس البهارات ممزوج من سوقين مختلفين — مخالفة تجارية منفصلة عن القضية",
+       contradicts: [], requires: []}
+    - {id: c_coin_clip, source: object, location_or_npc: o_coin_clipping, red_herring: true,
+       text: "دراهم منقوصة بيعها طارق في السوق — غش منفصل، يزيد الشك في شخصيته لكن لا يثبت التزوير",
+       contradicts: [], requires: []}
+    - {id: c_umm_hamdan_testimony, source: npc, location_or_npc: umm_hamdan,
+       text: "أم حمدان: سمعت طارق يقول لأيوب 'الليلة تكتب ما أمليه وتاخد ما اتفقنا'",
+       contradicts: [l_ayyub_innocent, l_tariq_honest],
+       requires: ["lie_broken:l_ayyub_innocent"]}
+    - {id: c_hasan_testimony, source: npc, location_or_npc: hasan,
+       text: "حسن: والله رأيت أيوب وطارق على الرصيف بعد العشاء وبينهم ورق وذهب",
+       contradicts: [l_hasan_absent],
+       requires: ["lie_broken:l_ayyub_innocent"]}
+    - {id: c_ayyub_admit, source: npc, location_or_npc: ayyub,
+       text: "أيوب بعد الكسر: طارق أعطاني عشرة دنانير وأنا كتبت الصك وجعلت اسمين لا أعرفهما",
+       contradicts: [],
+       requires: ["lie_broken:l_ayyub_innocent"]}
+    - {id: c_scroll_names, source: object, location_or_npc: o_calligraphy_scroll,
+       text: "لفيفة أسماء واقفي المسجد: خط أيوب واضح في الحرف 'م' المميز",
+       contradicts: [l_ayyub_innocent], requires: [c_deed_copy_text]}
+    - {id: c_nassim_testimony, source: npc, location_or_npc: nassim,
+       text: "ناصر المحتسب: طارق عرض عليّ مبلغاً لأغمض عيني، رفضت وبلّغت القاضي فوراً",
+       contradicts: [l_nassim_unaware, l_qadi_no_pressure],
+       requires: ["lie_broken:l_tariq_honest"]}
+    - {id: c_ledger_gap, source: object, location_or_npc: o_ledger_page,
+       text: "صفحة حساب قديمة: الوقف الأصيل لأسرة أم حمدان مسجّل منذ عشرين سنة",
+       contradicts: [l_tariq_honest], requires: [c_original_deed]}
+    - {id: c_manifest_paper, source: object, location_or_npc: o_ship_manifest,
+       text: "بيان الحمولة: مركب حسن كان رابضاً منذ المغرب، والملاح مسجّل أنه انصرف آخر الليل",
+       contradicts: [l_hasan_absent], requires: []}
+
+  npcs:
+    - id: tariq
+      name: "طارق بن صالح التاجر"
+      role: merchant
+      persona: >
+        تاجر ناعم الكلام وعنده لسان حلو، يبتسم كثيراً ويتكلم بأسلوب الواثق.
+        يلجأ إلى الغموض والتحويل لما يُضغط عليه، ويحتج دائماً بالشرع لصالحه.
+      knows: [f_deed_forged, f_tariq_ordered, f_coin_fraud]
+      secret: f_tariq_ordered
+      lies: [l_tariq_honest]
+      reveal_conditions:
+        f_coin_fraud: always
+        f_tariq_ordered: "after_lie_broken:l_tariq_honest"
+
+    - id: umm_hamdan
+      name: "أم حمدان صاحبة المحل"
+      role: widow
+      persona: >
+        امرأة في الأربعينيات، ثابتة وحازمة رغم قلقها.
+        تتكلم بوضوح وتحتج بالوقف القديم. تعرف أكثر مما تُظهر لكنها تنتظر من يثق فيه.
+      knows: [f_umm_hamdan_right, f_ayyub_wrote]
+      secret: f_ayyub_wrote
+      lies: []
+      reveal_conditions:
+        f_umm_hamdan_right: always
+        f_ayyub_wrote: "after_lie_broken:l_ayyub_innocent"
+
+    - id: ayyub
+      name: "أيوب بن كامل الكاتب"
+      role: scribe
+      persona: >
+        كاتب في الثلاثينيات، يبدو هادئاً ومتعاوناً لكن عيناه تتهرّبان.
+        يستعمل الصياغة الفقهية ليُضفي شرعية على كلامه. يتفكك حين يواجَه بالخط.
+      knows: [f_deed_forged, f_ayyub_wrote, f_tariq_ordered, f_ink_mismatch]
+      secret: f_ayyub_wrote
+      lies: [l_ayyub_innocent]
+      reveal_conditions:
+        f_ink_mismatch: "after_lie_broken:l_ayyub_innocent"
+        f_deed_forged: "after_lie_broken:l_ayyub_innocent"
+        f_ayyub_wrote: "after_lie_broken:l_ayyub_innocent"
+        f_tariq_ordered: "after_lie_broken:l_ayyub_innocent"
+
+    - id: hasan
+      name: "حسن المصري البحّار"
+      role: sailor
+      persona: >
+        رجل بسيط يعمل على المركب، لا يحب المشاكل. يعرف ما رآه لكنه خايف.
+        يتكلم بجمل قصيرة وحين يطمئن يفصح بكل ما يعرفه.
+      knows: [f_hasan_saw]
+      secret: null
+      lies: [l_hasan_absent]
+      reveal_conditions:
+        f_hasan_saw: "after_lie_broken:l_hasan_absent"
+
+    - id: qadi_ibrahim
+      name: "القاضي إبراهيم بن يوسف"
+      role: qadi
+      persona: >
+        قاضٍ مهيب في الستينيات، يتكلم بهدوء ودقة. يلتزم بالشرع ويقاوم الضغوط
+        لكنه يحتاج دليلاً دامغاً قبل أن يُبطل الصك. يُقدّر من يتكلم بالدليل.
+      knows: [f_witness_fake, f_qadi_pressured]
+      secret: f_qadi_pressured
+      lies: [l_qadi_no_pressure]
+      reveal_conditions:
+        f_witness_fake: always
+        f_qadi_pressured: "after_lie_broken:l_qadi_no_pressure"
+
+    - id: nassim
+      name: "ناصر الدين المحتسب"
+      role: muhtasib
+      persona: >
+        محتسب صارم في الأربعينيات، يتحرى الغش في السوق بنظرة ثاقبة.
+        شجاع حين يرى الظلم لكنه يحتاط. أول من شك في الصك وبلّغ القاضي.
+      knows: [f_nassim_pressured, f_deed_forged, f_witness_fake]
+      secret: f_nassim_pressured
+      lies: [l_nassim_unaware]
+      reveal_conditions:
+        f_witness_fake: always
+        f_deed_forged: "after_lie_broken:l_nassim_unaware"
+        f_nassim_pressured: "after_lie_broken:l_tariq_honest"
+
+  trial:
+    court_ar: "مجلس القاضي إبراهيم"
+    law_ar: >
+      قانون القاضي الفاطمي: الصك يحتاج شاهدَين عدلَين مسجَّلَين.
+      الدليل المأخوذ بغير وجه شرعي لا يُقبل. الدعوى أمام القاضي لا المحتسب.
+      الحِيلة القانونية: خطأ الاختصاص أو الشاهد يُبطل الدعوى.
+    charge: {accused_id: ayyub, offense_ar: "تزوير صك وقف شرعي"}
+    procedure:
+      - {id: open, text_ar: "افتتاح الجلسة وتلاوة الدعوى", requires: []}
+      - {id: oath, text_ar: "طلب اليمين من المدّعى عليه", requires: [open]}
+      - {id: evidence, text_ar: "عرض الأدلة والوثائق", requires: [open]}
+      - {id: argument, text_ar: "المرافعة والردود", requires: [evidence]}
+    elements:
+      - {id: e_forged_writing, text_ar: "الصك كُتب بيد المتهم أيوب",
+         proven_by: [c_scroll_names, c_ayyub_admit]}
+      - {id: e_commissioned, text_ar: "أيوب كتبه بأمر ومقابل مال",
+         proven_by: [c_umm_hamdan_testimony, c_ayyub_admit]}
+    evidence_rules:
+      - {clue: c_umm_hamdan_testimony, needs_oath: umm_hamdan,
+         reason_ar: "شهادة أم حمدان تحتاج يمين شرعياً قدام القاضي"}
+      - {clue: c_hasan_testimony, needs_oath: hasan,
+         reason_ar: "شهادة حسن البحار تحتاج يمين شرعياً وإلا لا تُقبل"}
+      - {clue: c_spice_stamp, inadmissible: true,
+         reason_ar: "مخالفة ختم البهارات خارجة عن اختصاص القاضي، تذهب للمحتسب"}
+      - {clue: c_coin_clip, inadmissible: true,
+         reason_ar: "الدراهم المنقوصة قضية سوقية، اختصاصها المحتسب لا القاضي"}
+    loopholes:
+      - {id: l_fake_witnesses, requires_clues: [c_witness_names],
+         text_ar: "شهود الصك غير مسجّلين في سجلات المدينة، فشهادتهم باطلة وفق شرط الشاهد العدل. الصك ساقط لانعدام شروطه.",
+         fail_ar: "ما عندكش دليل على مجهولية الشهود"}
+      - {id: l_wrong_court, requires_clues: [c_spice_stamp],
+         text_ar: "الدعوى في الصك تشمل بضاعة السوق، واختصاصها المحتسب لا القاضي. القضية تُحوَّل وتُوقف.",
+         fail_ar: "محتاج دليل أن الدعوى تشمل بضاعة السوق"}
+      - {id: l_ink_anachronism, requires_clues: [c_ink_modern, c_original_deed],
+         text_ar: "الحبر المستخدم لا يتفق مع تاريخ الصك المدّعى والأصل القديم يثبت التعارض. الصك مطعون فيه لفساد المادة.",
+         fail_ar: "محتاج قارورة الحبر والصك الأصلي مع بعض"}
+      - {id: l_watermark_forger, requires_clues: [c_watermark],
+         text_ar: "العلامة المائية على الورق لا توجد في هذا العصر؛ أثر غريب يدل على تزوير بأداة مجهولة المصدر. القاضي يُبطل الصك ويحيل الأمر للديوان.",
+         fail_ar: "ما عندكش الورقة ذات العلامة الغريبة"}
+
+  forger_trace: {clue_id: c_watermark}
+
+  defense_trial:   # V3.8: a DEFENSE case. Tariq counter-sues the innocent Umm Hamdan; code decides, the LLM only voices.
+    role: defense
+    court_ar: "مجلس القاضي إبراهيم (دعوى طارق المضادة)"
+    law_ar: "الأصل براءة الذمة. الشاهد المتأثر بالمصلحة لا يُقبل، والدليل من غير اختصاص القاضي يُرفض."
+    charge: {accused_id: umm_hamdan, offense_ar: "تزوير الصك الأصلي للوقف (دعوى طارق)"}
+    max_strikes: 3
+    procedure:
+      - {id: open, text_ar: "افتتاح الجلسة وتلاوة الدعوى المضادة", requires: []}
+      - {id: oath, text_ar: "طلب اليمين من الشهود", requires: [open]}
+      - {id: cross, text_ar: "استجواب شهود الادعاء والاعتراضات", requires: [open]}
+      - {id: evidence, text_ar: "عرض أدلة الدفاع", requires: [open]}
+      - {id: argument, text_ar: "المرافعة", requires: [evidence]}
+    elements:   # the prosecution wins unless EVERY element is torn down
+      - {id: e_original_forged, text_ar: "الصك الأصلي لأم حمدان مزوّر"}
+      - {id: e_by_her, text_ar: "أم حمدان هي من زوّرته"}
+    prosecution_evidence:
+      - {id: pe_spice_seal, element: e_original_forged, clue: c_spice_stamp, text_ar: "ختم كيس بهارات ممزوج يدل على تلاعب في ختم الوقف"}
+      - {id: pe_coins, element: e_by_her, clue: c_coin_clip, text_ar: "دراهم منقوصة وُجدت في السوق قرب محلها"}
+      - {id: pe_copy_hearsay, element: "", clue: "", text_ar: "نسخة الصك المقدّمة من طارق (للعلم فقط)"}
+    statements:
+      - id: s1_inherited
+        witness: tariq
+        element: e_original_forged
+        text_ar: "صكي ورثته عن جدي، أما صك أم حمدان فمضروب، والخط غريب والتاريخ مشبوه."
+        press_ar: "مضروب إزاي؟ وإنت شفت الأصل بنفسك قبل كده؟"
+        contradicted_by: [c_original_deed, c_ledger_gap]
+        broken_ar: "اعتراض! الصك الأصلي بخطه وختمه الأصيل، وسجل الوقف بيثبت حق أم حمدان من عشرين سنة."
+      - id: s2_her_scribe
+        witness: tariq
+        element: e_by_her
+        text_ar: "أيوب كان بيكتب لها، وهي اللي أمرته يكتب الصك الأصلي من جديد."
+        press_ar: "وأيوب ده إنت اللي كلمته ليلاً على الرصيف، مش كده؟"
+        contradicted_by: [c_ayyub_admit, c_hasan_testimony]
+        broken_ar: "اعتراض! أيوب اعترف إن طارق هو اللي دفع، وحسن شاف الاتنين على الرصيف."
+      - id: s3_ayyub_saw
+        witness: ayyub
+        element: e_by_her
+        text_ar: "شفتها بعيني بتكتب الصك بالليل في بيت الوقف."
+        press_ar: "بالليل؟ في أنهي ساعة؟ ومين كان معاك؟"
+        contradicted_by: [c_ink_modern, c_scroll_names, c_manifest_paper]
+        broken_ar: "اعتراض! الحبر الحديث وخط لفيفة الأسماء دي أسلوب أيوب هو، مش أم حمدان."
+    evidence_rules:
+      - {clue: c_hasan_testimony, needs_oath: hasan, reason_ar: "شهادة حسن البحار تحتاج يمين شرعياً"}
+      - {clue: c_spice_stamp, inadmissible: true, reason_ar: "مخالفة ختم البهارات خارج اختصاص القاضي"}
+      - {clue: c_coin_clip, inadmissible: true, reason_ar: "الدراهم المنقوصة قضية سوقية، اختصاصها المحتسب لا القاضي"}
+    loopholes:
+      - {id: l_interested_witness, requires_clues: [c_ayyub_admit, c_umm_hamdan_testimony],
+         text_ar: "شاهد الادعاء الأساسي أيوب أخد مالاً من طارق نفسه؛ شاهد له مصلحة مالية لا تُقبل شهادته. الدعوى المضادة ساقطة.",
+         fail_ar: "محتاج اعتراف أيوب وشهادة أم حمدان مع بعض"}
+
+extra_cases:
+- id: fatimid_short_weights
+  kind: side
+  era: fatimid
+  title: الصنجة الخفيفة
+  tag_ar: قضية فرعية
+  premise: المحتسب ناصر وزن بهارات الصبح في السوق فطلعت أخف من المكتوب. الصنجات المختومة اتبدّلت بصنجات رخيصة بليل،
+    والزباين بدأوا يزعقوا. لازم تعرف مين بدّل الصنج، وتثبته من غير ما تعتمد على شهادة بيمين.
+  real_history: {title_ar: الحسبة في القاهرة الفاطمية, source_ar: المحتسب كان موظف بيراقب الأسواق والموازين والأسعار
+      ويمنع الغش في الوزن، وبيحكم بسرعة في مخالفات السوق. الفاطميين نظّموا الحسبة من أول قيام القاهرة. المحتسب ماكانش
+      بياخد شهادة بيمين زي القاضي.}
+  culprit_id: hasan
+  motive_id: بيع بضاعة ناقصة الوزن بربح زيادة
+  motive_options: [بيع بضاعة ناقصة الوزن بربح زيادة, الانتقام من المحتسب, سداد دين لتاجر, تنفيذ أمر طارق]
+  facts:
+  - {id: f_weights_light, era: fatimid, text: صنجات سوق البهارات أخف من الصنجة المختومة بحوالي الخُمس}
+  - {id: f_hasan_swapped, era: fatimid, text: حسن البحّار بدّل الصنجات بليل بصنجات رخيصة جابها من الرصيف}
+  - {id: f_tariq_buys_cheap, era: fatimid, text: طارق اشترى من حسن بضاعة بالوزن الناقص وعارف إن الصنج مغشوش}
+  - {id: f_umm_saw_sack, era: fatimid, text: أم حمدان شافت حسن بيشيل كيس تقيل ناحية الدكاكين بعد العشا}
+  - {id: f_seal_intact, era: fatimid, text: الختم الرسمي عند القاضي سليم، يعني الغش في الصنج نفسه مش في الختم}
+  - {id: f_ayyub_recorded, era: fatimid, text: أيوب الكاتب سجّل آخر فحص للسوق من عشرة أيام}
+  lies:
+  - {id: l_hasan_slept_boat, npc_id: hasan, kind: guilty, false_statement: كنت نايم في المركب طول الليل، ماسبتش
+      الرصيف, hides_fact: f_hasan_swapped}
+  - {id: l_tariq_all_sealed, npc_id: tariq, kind: protective, false_statement: كل صنجاتي مختومة من المحتسب وماحدش
+      لمسها, hides_fact: f_tariq_buys_cheap}
+  clues:
+  - id: c_light_weights
+    source: object
+    location_or_npc: o_light_weights
+    text: الصنجات على ميزان طارق أخف من المختومة، وعليها ختم مقلّد باهت
+    contradicts: [l_tariq_all_sealed]
+    requires: []
+  - id: c_cheap_scale
+    source: object
+    location_or_npc: o_cheap_scale
+    text: ميزان صغير مرمي على الرصيف وجنبه صنج بنفس الشكل والمعدن
+    contradicts: [l_hasan_slept_boat]
+    requires: [c_light_weights]
+  - id: c_boat_log
+    source: object
+    location_or_npc: o_boat_log
+    text: حارس الرصيف سجّل إن حسن نزل من المركب بعد العشا ورجع قبل الفجر
+    contradicts: [l_hasan_slept_boat]
+    requires: []
+  - id: c_official_seal
+    source: object
+    location_or_npc: o_official_seal
+    text: نسخة الختم الرسمي عند القاضي سليمة ومتطابقة مع السجل
+    contradicts: []
+    requires: []
+    red_herring: true
+  - id: c_umm_night
+    source: npc
+    location_or_npc: umm_hamdan
+    text: 'أم حمدان: شفت حسن بيشيل كيس تقيل ناحية الدكاكين بعد العشا'
+    contradicts: []
+    requires: []
+  - id: c_nassim_check
+    source: npc
+    location_or_npc: nassim
+    text: 'ناصر: آخر فحص كان من عشرة أيام وكل الصنجات وقتها مختومة'
+    contradicts: []
+    requires: []
+  - id: c_tariq_admit
+    source: npc
+    location_or_npc: tariq
+    text: طارق اعترف إنه اشترى من حسن بضاعة بالوزن الناقص
+    contradicts: []
+    requires: ['lie_broken:l_tariq_all_sealed']
+  - id: c_ayyub_record
+    source: npc
+    location_or_npc: ayyub
+    text: 'أيوب: سجل الفحص الأخير عندي بتاريخه ومختوم'
+    contradicts: []
+    requires: []
+  npcs:
+  - id: hasan
+    name: حسن البحّار
+    role: sailor
+    persona: بحّار خفيف الظل وكلامه كتير، بيحب الدراهم ويكره الأسئلة المباشرة. لما يتحاصر بيهزّر ويغيّر الموضوع.
+    knows: [f_hasan_swapped]
+    secret: f_hasan_swapped
+    lies: [l_hasan_slept_boat]
+    reveal_conditions: {f_hasan_swapped: 'after_lie_broken:l_hasan_slept_boat'}
+  - id: tariq
+    name: طارق بن صالح التاجر
+    role: merchant
+    persona: تاجر بهارات واسع الحيلة بيتكلم بثقة وكرم مصطنع. بيخاف على سمعته أكتر من فلوسه.
+    knows: [f_weights_light, f_tariq_buys_cheap]
+    secret: f_tariq_buys_cheap
+    lies: [l_tariq_all_sealed]
+    reveal_conditions: {f_weights_light: always, f_tariq_buys_cheap: 'after_lie_broken:l_tariq_all_sealed'}
+  - id: nassim
+    name: ناصر المحتسب
+    role: muhtasib
+    persona: محتسب جاد وصارم وبيحب النظام، بيتكلم بقوانين السوق ومابيسيبش غشاش. بيتضايق لو حد شكّك في فحصه.
+    knows: [f_seal_intact]
+    secret: null
+    lies: []
+    reveal_conditions: {f_seal_intact: always}
+  - id: umm_hamdan
+    name: أم حمدان
+    role: widow
+    persona: ست كبيرة قوية وطيبة، بتسهر على باب بيتها وبتلاحظ كل حاجة في الحارة. بتتكلم بدفا وبتخاف من المشاكل.
+    knows: [f_umm_saw_sack]
+    secret: null
+    lies: []
+    reveal_conditions: {f_umm_saw_sack: always}
+  - id: ayyub
+    name: أيوب الكاتب
+    role: scribe
+    persona: كاتب دقيق وهادي بيحب الأرقام والتواريخ، بيتكلم بإيجاز ومابيحبش يتورط في شغل غيره.
+    knows: [f_ayyub_recorded]
+    secret: null
+    lies: []
+    reveal_conditions: {f_ayyub_recorded: always}
+  history_note: في القاهرة الفاطمية كان المحتسب بيراقب الأسواق والموازين والأسعار ويمنع الغش في الوزن، وبيتصرف بسرعة
+    في مخالفات السوق من غير جلسة قضاء طويلة. الشهادة بيمين والصكوك كانت من شغل القاضي.
+  trial:
+    court_ar: مجلس المحتسب في السوق
+    law_ar: 'الحسبة: المحتسب يحكم فوراً في الغش في الوزن، بس مابياخدش شهادة بيمين. الدليل لازم يتشاف ويتوزن.'
+    charge: {accused_id: hasan, offense_ar: تبديل الصنجات المختومة بصنجات أخف}
+    procedure:
+    - id: open
+      text_ar: المحتسب يفتح مجلس السوق ويقرأ المخالفة
+      requires: []
+    - id: oath
+      text_ar: التحقق من الأوزان والأختام
+      requires: [open]
+    - id: evidence
+      text_ar: عرض الأدلة المادية
+      requires: [open]
+    - id: argument
+      text_ar: رد المتهم والحكم
+      requires: [evidence]
+    elements:
+    - id: e_swapped
+      text_ar: الصنجات المختومة اتبدّلت بصنجات أخف
+      proven_by: [c_light_weights, c_cheap_scale]
+    - id: e_by_accused
+      text_ar: حسن هو اللي بدّل الصنجات
+      proven_by: [c_boat_log, c_cheap_scale]
+    max_strikes: 3
+    statements:
+    - id: s1_slept
+      witness: hasan
+      element: e_by_accused
+      text_ar: أنا نايم في المركب طول الليل، ماسبتش الرصيف.
+      press_ar: طول الليل؟ ولا حد شافك بعد العشا؟
+      contradicted_by: [c_boat_log, c_cheap_scale]
+      broken_ar: اعتراض! سجل الحارس بيقول إنك نزلت بعد العشا، والميزان والصنج على الرصيف.
+    - id: s2_not_mine
+      witness: hasan
+      element: e_swapped
+      text_ar: الصنجات دي مش من عندي ولا أعرفها.
+      press_ar: ولا واحدة؟ وإيه اللي جنب الميزان على الرصيف؟
+      contradicted_by: [c_cheap_scale, c_light_weights]
+      broken_ar: اعتراض! الصنج اللي على الرصيف نفس المعدن والشكل، وده مطابق للمقلّد في السوق.
+    evidence_rules:
+    - {clue: c_umm_night, inadmissible: true, reason_ar: المحتسب مابياخدش شهادة بيمين، الدليل لازم يكون مادي}
+    - {clue: c_official_seal, inadmissible: true, reason_ar: الختم الرسمي سليم، ومالوش علاقة باللي حصل}
+    loopholes:
+    - id: l_old_inspection
+      requires_clues: [c_nassim_check, c_ayyub_record]
+      text_ar: آخر فحص كان من عشرة أيام، وكل الصنجات وقتها مختومة. التبديل حصل بعده، فالتحقيق يتركّز على الأيام
+        الأخيرة.
+      fail_ar: محتاج شهادة المحتسب وسجل الكاتب مع بعض
+- id: fatimid_chain_qadi
+  kind: side
+  era: fatimid
+  unlocks_after: [fatimid_main]
+  title: الصفحة المقطوعة من ديوان القاضي
+  tag_ar: قضية متسلسلة
+  premise: 'بعد ما القاضي إبراهيم حكم في قضية صك الوقف المزور، حد دخل مجلسه بعد العشا وقطع صفحة الحكم من ديوان الأحكام
+    بسكينة قصيرة. من غير الصفحة الحكم ممكن يتنقض، والقاضي ممكن يتعزل لأنه ضيّع سجله. والناس بدأت ترشح نفسها للمنصب،
+    وواحد فيهم هو اللي قطع الصفحة.'
+  real_history: {title_ar: تعيين القضاة في الدولة الفاطمية, source_ar: في الدولة الفاطمية كان القاضي بيتعين بقرار
+      من الخليفة أو الوزير، وكانت المناصب الكبيرة محل طموح الموظفين. المقريزي بيذكر تعيين وعزل القضاة في تاريخ القاهرة.}
+  culprit_id: nassim
+  motive_id: الطموح لمنصب القاضي بعد ما رفض حكمه
+  motive_options: [الطموح لمنصب القاضي بعد ما رفض حكمه, الانتقام من القاضي بسبب حكم الصك, سرقة أختام المجلس, تنفيذ
+      أمر طارق]
+  facts:
+  - {id: f_qadi_murdered, era: fatimid, text: صفحة حكم الصك اتقطعت من ديوان القاضي إبراهيم بعد العشا بسكينة قصيرة}
+  - {id: f_nassim_rejected, era: fatimid, text: ناصر المحتسب رفض حكم قضية الصك علنًا وقال إن القاضي ظالم}
+  - {id: f_nassim_wanted_seat, era: fatimid, text: ناصر طامح يتعين قاضي، واسمه أول قائمة الترشيحات}
+  - {id: f_tariq_alibi, era: fatimid, text: طارق كان في عزومة عند حسن على الرصيف وقت العشا}
+  - {id: f_knife_spice, era: fatimid, text: السكينة من عدّة فحص البهارات وعليها دهن البهارات}
+  - {id: f_umm_saw_nassim, era: fatimid, text: أم حمدان شافت ناصر داخل ناحية المجلس قبل العشا}
+  lies:
+  - {id: l_nassim_home, npc_id: nassim, kind: guilty, false_statement: كنت في بيتي من بعد المغرب وماقربتش من المجلس,
+    hides_fact: f_umm_saw_nassim}
+  - {id: l_tariq_shop, npc_id: tariq, kind: protective, false_statement: كنت لوحدي في الدكان برصّ البضاعة وقت العشا,
+    hides_fact: f_tariq_alibi}
+  clues:
+  - id: c_body_court
+    source: object
+    location_or_npc: o_qadi_body
+    text: 'ديوان الأحكام مفتوح على المكتب والدواة مقلوبة: صفحة حكم الصك مقطوعة من الخياطة بسكينة'
+    contradicts: []
+    requires: []
+  - id: c_market_knife
+    source: object
+    location_or_npc: o_bloody_knife
+    text: سكينة قصيرة عليها دهن البهارات زي عدّة فحص المحتسب، وفي سنّها خيط من خياطة الديوان
+    contradicts: []
+    requires: [c_body_court]
+  - id: c_court_petition
+    source: object
+    location_or_npc: o_rejected_petition
+    text: 'ورقة مرمية في المجلس مكتوب عليها: حكم الصك ظلم ولازم يتنقض، بخط يشبه سجلات السوق'
+    contradicts: []
+    requires: []
+  - id: c_umm_nassim
+    source: npc
+    location_or_npc: umm_hamdan
+    text: 'أم حمدان: شفت ناصر داخل ناحية المجلس قبل العشا'
+    contradicts: [l_nassim_home]
+    requires: []
+  - id: c_hasan_dinner
+    source: npc
+    location_or_npc: hasan
+    text: 'حسن: طارق كان عندي في عزومة على الرصيف وقت العشا ومانزلش'
+    contradicts: [l_tariq_shop]
+    requires: []
+  - id: c_nomination_list
+    source: object
+    location_or_npc: o_nomination_list
+    text: 'قائمة الترشيحات لمنصب القاضي بخط الكاتب: ناصر أول المترشحين، ووراه تلاتة من أهل البلد'
+    contradicts: []
+    requires: []
+  - id: c_seal_wax
+    source: object
+    location_or_npc: o_seal_wax
+    text: شمع أحمر سليم على مكتب القاضي مالوش علاقة بالحادث
+    contradicts: []
+    requires: []
+    red_herring: true
+  npcs:
+  - id: nassim
+    name: ناصر المحتسب
+    role: muhtasib
+    persona: محتسب جاد وصارم وطموح، بيتكلم بقوانين السوق، وبيتحسس لما حد يقرب من موضوع المنصب. مقتنع إنه أحق بالقضاء
+      من أي حد.
+    knows: [f_nassim_rejected, f_nassim_wanted_seat]
+    secret: f_nassim_wanted_seat
+    lies: [l_nassim_home]
+    reveal_conditions: {f_nassim_rejected: always, f_nassim_wanted_seat: 'after_lie_broken:l_nassim_home'}
+  - id: tariq
+    name: طارق بن صالح التاجر
+    role: merchant
+    persona: تاجر بهارات واسع الحيلة، زعلان من حكم الصك لأنه ضرّ تجارته، بس بيخاف يتورط في مشكلة مع القاضي.
+    knows: [f_tariq_alibi]
+    secret: f_tariq_alibi
+    lies: [l_tariq_shop]
+    reveal_conditions: {f_tariq_alibi: 'after_lie_broken:l_tariq_shop'}
+  - id: hasan
+    name: حسن البحّار
+    role: sailor
+    persona: بحّار خفيف الظل، بيحب العزايم والحكايات، وبيشوف كل اللي بيعدي على الرصيف.
+    knows: [f_tariq_alibi]
+    secret: null
+    lies: []
+    reveal_conditions: {f_tariq_alibi: always}
+  - id: umm_hamdan
+    name: أم حمدان
+    role: widow
+    persona: ست كبيرة بتسهر على باب بيتها وبتلاحظ كل حاجة في الحارة، وخايفة تشهد على حد من الكبار.
+    knows: [f_umm_saw_nassim]
+    secret: null
+    lies: []
+    reveal_conditions: {f_umm_saw_nassim: always}
+  history_note: تعيين القضاة في الدولة الفاطمية كان بقرار من الخليفة أو الوزير، والمنصب كان محل طموح. المقريزي بيذكر
+    حوادث تعيين وعزل القضاة في القاهرة.
+  trial:
+    court_ar: مجلس الحكم المؤقت في قاعة القاضي
+    law_ar: 'في إتلاف سجلات القضاء لازم بيّنة: شهادة عدل أو دليل مادي يربط المتهم بالمكان والأداة. الكلام المرسل مابيثبتش تهمة.'
+    charge: {accused_id: nassim, offense_ar: قطع صفحة الحكم من ديوان القاضي إبراهيم}
+    procedure:
+    - id: open
+      text_ar: فتح المجلس المؤقت وقراءة التهمة
+      requires: []
+    - id: oath
+      text_ar: سماع أهل البلد والمرشحين
+      requires: [open]
+    - id: evidence
+      text_ar: عرض الأدلة المادية
+      requires: [open]
+    - id: argument
+      text_ar: رد المتهم والحكم
+      requires: [evidence]
+    elements:
+    - id: e_weapon
+      text_ar: الأداة من عدّة فحص المحتسب
+      proven_by: [c_market_knife, c_body_court]
+    - id: e_presence
+      text_ar: ناصر كان في المجلس وقت الحادث
+      proven_by: [c_umm_nassim]
+    - id: e_motive
+      text_ar: ناصر رفض الحكم وطامح في المنصب
+      proven_by: [c_court_petition, c_nomination_list]
+    max_strikes: 3
+    statements:
+    - id: s1_home
+      witness: nassim
+      element: e_presence
+      text_ar: كنت في بيتي من بعد المغرب وماقربتش من المجلس.
+      press_ar: ولا حد شافك في الحارة قبل العشا؟
+      contradicted_by: [c_umm_nassim]
+      broken_ar: اعتراض! أم حمدان شافتك داخل ناحية المجلس قبل العشا.
+    - id: s2_anyone
+      witness: nassim
+      element: e_weapon
+      text_ar: سكاكين السوق عند كل التجار، ماتربطنيش بحاجة.
+      press_ar: بس السكينة دي عليها دهن البهارات بتاع الفحص، وده عدّتك انت.
+      contradicted_by: [c_market_knife, c_court_petition]
+      broken_ar: اعتراض! دهن البهارات على السكينة، وورقة رفض الحكم بخط سجلات سوقك.
+    evidence_rules:
+    - {clue: c_seal_wax, inadmissible: true, reason_ar: الشمع السليم مالوش علاقة بالحادث}
+    loopholes:
+    - id: l_tariq_cleared
+      requires_clues: [c_hasan_dinner, c_umm_nassim]
+      text_ar: طارق كان بيكدب عن مكانه بس عنده براءة العزومة، فالشبهة بتتحول لصاحب السكينة والطموح.
+      fail_ar: محتاج براءة طارق وشهادة أم حمدان مع بعض
+
+world_changes:
+- when: prehistoric:taught_fire
+  location: spice_market
+  kind: sign
+  cell: [3, 3]
+  text: يُحكى أن نار الأجداد البعيدين منحها غريب جاء من النهر
+- when: pharaonic:deadline_missed
+  location: qadi_court
+  kind: sign
+  cell: [4, 4]
+  text: أسرة الكاتب سننموت تحمل اسماً فرعونياً لا يزال في الوثائق
+- when: solved:pharaonic
+  location: spice_market
+  kind: prop
+  cell: [5, 5]
+  scale: [1, 1]
+  color: d9a441
+- when: solved:pharaonic
+  location: spice_market
+  kind: sign
+  cell: [5, 5]
+  text: عائلة القسيم — أحفاد كاتب فرعوني تقول الروايات
+- when: solved:fatimid
+  location: waqf_house
+  kind: sign
+  cell: [3, 3]
+  text: بيت أم حمدان — وقف أصيل محفوظ بحكم القاضي
+- when: fatimid:forger_traced
+  location: qadi_court
+  kind: sign
+  cell: [9, 2]
+  text: الورقة الغريبة أُرسلت للديوان ولم يُعرف سرّها
+- when: side_pre_paint
+  location: mosque_corner
+  kind: sign
+  cell: [3, 6]
+  text: يُحكى عن حجر منقوش بأصباغ قديمة حفظته الأجيال من عهد ما قبل الفيضان
+- when: side_pha_scarab
+  location: spice_market
+  kind: prop
+  cell: [6, 3]
+  scale: [1, 1]
+  color: 2e6e8a
+- when: side_pha_scarab
+  location: spice_market
+  kind: sign
+  cell: [6, 3]
+  text: تميمة جعران فيروزية — من مقتنيات أسرة الصائغ منذ زمن الفراعنة
+- when: side_pre_trap
+  location: river_dock
+  kind: sign
+  cell: [4, 5]
+  text: عائلة المركبية يقولون إن جدّهم حرس حدود الوادي في الزمن القديم
+
+echo_hooks:
+- when: prehistoric:taught_fire
+  effects:
+  - {type: legend, npc: nassim, text_seed: يُحكى أن من يملك سرّ النار الأولى يملك سرّ الزمان}
+  - {type: trust, npc: umm_hamdan, delta: 1}
+- when: prehistoric:shamed_culprit
+  effects:
+  - {type: legend, npc: tariq, text_seed: 'مثل قديم: الذي يغش قومه يغش نفسه آخر الأمر'}
+- when: solved:pharaonic
+  effects:
+  - {type: legend, npc: qadi_ibrahim, text_seed: أسرة القسيم التجار يقولون إن جدّهم كان كاتباً شهيراً في الزمن القديم}
+  - {type: trust, npc: nassim, delta: 1}
+  - {type: flag, flag: 'echo:pharaonic_scribe'}
+- when: side_pre_paint
+  effects:
+  - {type: legend, npc: qadi_ibrahim, text_seed: في وثائق الوقف إشارة لحجر منقوش توارثته الأسر منذ آلاف السنين}
+- when: side_pha_scarab
+  effects:
+  - {type: legend, npc: tariq, text_seed: صائغ المدينة يفخر بتميمة جعران ورثها عن أجداد قدامى}
+  - {type: trust, npc: umm_hamdan, delta: 1}
+
+history_note: 'في العصر الفاطمي، كانت القاهرة (المعزّية) مركزاً للتجارة والعلم. نظام الأوقاف كان ركيزة الحياة الاجتماعية:
+  أوقاف المساجد والبيمارستانات (المستشفيات) وقفها أصحابها حبساً لله فلا تُباع ولا تُورث. القضاء الشرعي كان يستلزم شاهدَين
+  عدلَين معروفَين، والمحتسب كان ناظراً على السوق وحامياً لحقوق المستهلكين.'
+history_source_ar: المقريزي، المواعظ والاعتبار بذكر الخطط والآثار؛ ووثائق جنيزة القاهرة عن تجارة ومحاكم العصر الفاطمي
+
+quiz:
+  - q: "ما هو الوقف في الفقه الإسلامي؟"
+    options: ["بيع أرض للدولة", "تخصيص مال لخدمة الدين والناس ولا يُباع", "قرض بفائدة"]
+    answer: 1
+  - q: "ما وظيفة المحتسب في السوق الإسلامي؟"
+    options: ["جمع الضرائب", "الرقابة على الأسعار والجودة وحماية المستهلكين", "إدارة الجيش"]
+    answer: 1
+  - q: "لماذا كانت القاهرة الفاطمية مهمة؟"
+    options: ["كانت أول عاصمة إسلامية", "كانت مركزاً للتجارة والعلم في أفريقيا والشرق", "كانت ميناء صيد فقط"]
+    answer: 1
+
+papers:
+- {id: p_fat_deed_draft, kind_ar: ورقة ممزقة, title_ar: مسودة صك الوقف, zone: waqf_house, dx: 1.5, dz: 2.0, text_ar: مسودة
+    مكتوبة ومشطوبة كذا مرة، بنفس صياغة صك الوقف المقدَّم للقاضي بالظبط. حد كان بيتمرن على تقليد الخط والصياغة قبل ما يكتب
+    النسخة الأخيرة.}
+- {id: p_fat_qadi_note, kind_ar: ورقة من دفتر القاضي, title_ar: خوف من الطموح, zone: qadi_court, dx: -2.0, dz: 2.5,
+  text_ar: 'بخط القاضي إبراهيم: المحتسب بيلح عليّا أراجع أحكام قديمة، وعينه على الكرسي قبل القضية. أنا مابخافش من
+    الغاضب، أنا بخاف من الطموح.'}
+- {id: p_fat_names, kind_ar: قائمة أسماء, title_ar: من يصلح للقضاء؟, zone: mosque_corner, dx: 1.0, dz: -1.5, text_ar: 'ورقة
+    متداولة في الجامع: لو منصب القضاء خلى يومًا، مين يستاهل؟ أول اسم متكتب بخط عريض: ناصر المحتسب.'}
+
+flashbacks:
+- {id: f_fat_knife, zone: qadi_court, dx: 3.0, dz: 3.0, radius: 4.0, title_ar: السكينة القصيرة, text_ar: 'فجأة افتكرت:
+    ناصر المحتسب في السوق، بيغرز سكينته القصيرة في شكاير البهارات يشمها ويتأكد من الجودة. نفس المقبض. نفس الطول.
+    الصورة دي كانت قدامك من يومها.'}

@@ -1,0 +1,57 @@
+{
+  "frame_max_ms": 23.2,
+  "frame_p99_ms": 8.0,
+  "frames": 8709,
+  "frames_over_50ms": 0,
+  "music_gap_worst_ms": 0.0,
+  "notes": [
+    "every user:// profile file removed"
+  ],
+  "ok": true,
+  "online_after_probe": true,
+  "playable": true,
+  "popups": [],
+  "row": "first_launch",
+  "slot_summaries": [
+    "خانة 1: فاضية",
+    "خانة 2: فاضية",
+    "خانة 3: فاضية"
+  ],
+  "sounds": [
+    "music:pharaonic=playing"
+  ],
+  "total_s": 65.552,
+  "ttf_max_ms": 2132,
+  "turns": [
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "إيه اللي حصل هنا بالظبط؟",
+      "say": "يا سيدي، أنا مجرد خادم بسيط أخاف غضب الآلهة. حين غربت شمس رع",
+      "source": "online",
+      "ttf_ms": 1713
+    },
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "إنت كنت فين ساعة ما الحاجة اختفت؟",
+      "say": "أقسم لك بماعت، كنت أحمل حجارة البناء بعيداً عن خيمة الكاتب س",
+      "source": "online",
+      "ttf_ms": 2132
+    },
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "شفت حد غريب؟",
+      "say": "لم أرَ أحداً يا سيدي، فقلبي يرتجف خوفاً من غضب الآلهة. لكنني",
+      "source": "online",
+      "ttf_ms": 1836
+    }
+  ],
+  "visible_errors": [],
+  "voice_overlap_ms": 0.0,
+  "window_s": 60.0
+}

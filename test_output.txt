@@ -1,0 +1,171 @@
+﻿Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+---  GUT  ---
+[1m[INFO]:  [0musing [C:/Users/amras/AppData/Roaming/Godot/app_userdata/Zaman Detective] for temporary output.
+Godot version:  4.7.2
+GUT version:  9.6.1
+[4m
+
+res://tests/test_case_engine.gd
+[0m* test_era_loaded
+* test_gated_fact_hidden_until_lie_broken
+* test_confront_without_clue_fails_and_raises_suspicion
+* test_confront_wrong_clue_fails
+* test_gated_clue_needs_requirement
+* test_wrong_accusation
+* test_replay_solution_path_solves_case
+[1m7/7 passed.
+[0m[4m
+
+res://tests/test_era_scene.gd
+[0m* test_scene_builds_and_interacts
+C:/Users/amras/bin/Godot_v4.7.2-stable_win64.exe : SCRIPT ERROR: Parse Error: Could not find type "Settings" in the 
+current scope.
+At line:1 char:72
++ ... tive/game'; C:/Users/amras/bin/Godot_v4.7.2-stable_win64.exe --headle ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (SCRIPT ERROR: P... current scope.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   at: GDScript::reload (res://scripts/world/era_scene.gd:27)
+   GDScript backtrace (most recent call first):
+       [0] test_scene_builds_and_interacts (res://tests/test_era_scene.gd:7)
+       [1] _run_test (res://addons/gut/gut.gd:622)
+       [2] _test_the_scripts (res://addons/gut/gut.gd:835)
+       [3] test_scripts (res://addons/gut/gut.gd:1047)
+       [4] run_tests (res://addons/gut/gui/GutRunner.gd:198)
+       [5] _run_tests (res://addons/gut/cli/gut_cli.gd:239)
+       [6] main (res://addons/gut/cli/gut_cli.gd:297)
+       [7] _init (res://addons/gut/gut_cmdln.gd:39)
+SCRIPT ERROR: Parse Error: Identifier "Settings" not declared in the current scope.
+   at: GDScript::reload (res://scripts/world/era_scene.gd:229)
+   GDScript backtrace (most recent call first):
+       [0] test_scene_builds_and_interacts (res://tests/test_era_scene.gd:7)
+       [1] _run_test (res://addons/gut/gut.gd:622)
+       [2] _test_the_scripts (res://addons/gut/gut.gd:835)
+       [3] test_scripts (res://addons/gut/gut.gd:1047)
+       [4] run_tests (res://addons/gut/gui/GutRunner.gd:198)
+       [5] _run_tests (res://addons/gut/cli/gut_cli.gd:239)
+       [6] main (res://addons/gut/cli/gut_cli.gd:297)
+       [7] _init (res://addons/gut/gut_cmdln.gd:39)
+ERROR: Failed to load script "res://scripts/world/era_scene.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] test_scene_builds_and_interacts (res://tests/test_era_scene.gd:7)
+       [1] _run_test (res://addons/gut/gut.gd:622)
+       [2] _test_the_scripts (res://addons/gut/gut.gd:835)
+       [3] test_scripts (res://addons/gut/gut.gd:1047)
+       [4] run_tests (res://addons/gut/gui/GutRunner.gd:198)
+       [5] _run_tests (res://addons/gut/cli/gut_cli.gd:239)
+       [6] main (res://addons/gut/cli/gut_cli.gd:297)
+       [7] _init (res://addons/gut/gut_cmdln.gd:39)
+[31m    [Failed]:  [0m[0] expected to equal [6]:  3 npcs + 3 objects
+      at line 11
+SCRIPT ERROR: Invalid access to property or key 'world' on a base object of type 'Node2D'.
+   at: test_scene_builds_and_interacts (res://tests/test_era_scene.gd:12)
+   GDScript backtrace (most recent call first):
+       [0] test_scene_builds_and_interacts (res://tests/test_era_scene.gd:12)
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Parse Error: Could not find type "Settings" in the current scope.
+    [2] <engine-2>Parse Error: Identifier "Settings" not declared in the current scope.
+    [3] <engine-0>Failed to load script "res://scripts/world/era_scene.gd" with error "Parse error".
+    [4] <engine-2>Invalid access to property or key 'world' on a base object of type 'Node2D'.
+      at line 12
+[1m0/1 passed.
+[0m[4m
+
+res://tests/test_offline.gd
+[0m* test_normalize
+* test_intent_accuracy_at_least_80
+    intent accuracy 1.00 (38/38)
+* test_unknown_gets_in_character_deflection
+* test_offline_never_reveals_locked_facts
+* test_router_falls_back_offline_on_bad_remote
+* test_router_rejects_remote_leaking_locked_fact
+* test_router_accepts_valid_remote
+* test_full_case_playable_with_no_backend
+[1m8/8 passed.
+[0m[4m
+
+res://tests/test_prehistoric.gd
+[0m* test_intent_basics
+* test_full_case_playable_with_no_backend
+[1m2/2 passed.
+[0m[4m
+
+res://tests/test_remote.gd
+[0m* test_valid_online_reply_records_lie
+* test_locked_fact_rejected_goes_offline
+* test_foreign_lie_rejected
+* test_empty_remote_goes_offline
+[1m4/4 passed.
+[0m[4m
+
+res://tests/test_sanity.gd
+[0m* test_sanity
+* test_viewport_is_pixel_perfect
+[1m2/2 passed.
+[0m[4m
+
+res://tests/test_ui.gd
+[0m* test_dialogue_thinking_and_typewriter
+SCRIPT ERROR: Invalid access to property or key 'dialogue' on a base object of type 'Node2D'.
+   at: test_dialogue_thinking_and_typewriter (res://tests/test_ui.gd:15)
+   GDScript backtrace (most recent call first):
+       [0] test_dialogue_thinking_and_typewriter (res://tests/test_ui.gd:15)
+       [1] _scene (res://tests/test_ui.gd:10)
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Invalid access to property or key 'dialogue' on a base object of type 'Node2D'.
+      at line 15
+* test_full_case_via_ui
+SCRIPT ERROR: Invalid access to property or key 'router' on a base object of type 'Node2D'.
+   at: test_full_case_via_ui (res://tests/test_ui.gd:32)
+   GDScript backtrace (most recent call first):
+       [0] test_full_case_via_ui (res://tests/test_ui.gd:32)
+       [1] _scene (res://tests/test_ui.gd:10)
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Invalid access to property or key 'router' on a base object of type 'Node2D'.
+      at line 32
+[1m0/2 passed.
+[0m
+
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m[4m
+res://tests/test_era_scene.gd
+[0m- test_scene_builds_and_interacts
+[31m    [Failed]:  [0m[0] expected to equal [6]:  3 npcs + 3 objects
+          at line 11
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Parse Error: Could not find type "Settings" in the current scope.
+    [2] <engine-2>Parse Error: Identifier "Settings" not declared in the current scope.
+    [3] <engine-0>Failed to load script "res://scripts/world/era_scene.gd" with error "Parse error".
+    [4] <engine-2>Invalid access to property or key 'world' on a base object of type 'Node2D'.
+          at line 12
+[4m
+res://tests/test_ui.gd
+[0m- test_dialogue_thinking_and_typewriter
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Invalid access to property or key 'dialogue' on a base object of type 'Node2D'.
+          at line 15
+- test_full_case_via_ui
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Invalid access to property or key 'router' on a base object of type 'Node2D'.
+          at line 32
+
+Totals
+------
+Scripts               7
+Tests                26
+Passing Tests        23
+Failing Tests         3
+Asserts           72/76
+Time              0.86s
+
+
+[31m---- 3 failing tests ----
+[0mGUT 9.7.1:  https://github.com/bitwes/Gut/releases/tag/v9.7.1 is now available!
+

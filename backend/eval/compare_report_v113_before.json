@@ -1,0 +1,66 @@
+{
+  "eras": [
+    "pharaonic",
+    "prehistoric",
+    "fatimid"
+  ],
+  "reps": 1,
+  "layers": {
+    "offline_bank": {
+      "n": 451,
+      "schema_valid_pct": 100.0,
+      "guard_pass_pct": 99.8,
+      "era_leak_pct": 0.2,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 0,
+      "latency_ms_p95": 0,
+      "judge_mean": null,
+      "failure_reasons": {
+        "anachronism:ذهب": 1
+      }
+    },
+    "gemini": {
+      "n": 100,
+      "schema_valid_pct": 95.0,
+      "guard_pass_pct": 90.0,
+      "era_leak_pct": 4.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 1.0,
+      "latency_ms_p50": 3375,
+      "latency_ms_p95": 18181,
+      "judge_mean": 4.47,
+      "failure_reasons": {
+        "error": 5,
+        "anachronism_sem:مسجد": 2,
+        "anachronism:ذهب": 2,
+        "prompt_leak": 1
+      },
+      "models_used": {
+        "gemini-3.1-flash-lite": 266,
+        "gemini-3.5-flash": 1
+      },
+      "finish_reasons": {
+        "STOP": 267
+      }
+    },
+    "pipeline": {
+      "n": 100,
+      "schema_valid_pct": 85.0,
+      "guard_pass_pct": 85.0,
+      "era_leak_pct": 0.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 3081,
+      "latency_ms_p95": 7108,
+      "judge_mean": null,
+      "failure_reasons": {
+        "no_llm_answer": 15
+      },
+      "served_by": {
+        "gemini": 85,
+        "bank": 15
+      }
+    }
+  }
+}

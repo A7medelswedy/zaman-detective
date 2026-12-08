@@ -1,0 +1,42 @@
+era: fatimid
+currency: {id: dirham, name_ar: "درهم"}
+items:
+  - {id: it_deed_original, name_ar: "الحجة الأصلية", name_en: "Original deed", rarity: relic, type: clue, value: 9,
+     desc_ar: "الورق الأصلي بيتكلم أحسن من ألف شاهد.", grants_clue: c_original_deed,
+     admissibility: legit, sources: [{kind: npc, where: umm_hamdan, min_trust: 3}, {kind: hidden, where: o_original_deed, needs_tool: tool_astrolabe}]}
+  - {id: it_ink_sample, name_ar: "عينة حبر", name_en: "Ink sample", rarity: rare, type: clue, value: 5,
+     desc_ar: "حبر أحدث من التاريخ المكتوب. الزمن مابيكدبش.", grants_clue: c_ink_modern,
+     admissibility: legit, sources: [{kind: npc, where: nassim, min_trust: 2}, {kind: trade, where: hasan, price: 5}]}
+  - {id: it_manifest_page, name_ar: "ورقة بيان الشحن", name_en: "Manifest page", rarity: uncommon, type: clue, value: 3,
+     desc_ar: "ورقة التجار. فيها اسم ماكانش المفروض يبقى فيها.", grants_clue: c_manifest_paper,
+     admissibility: legit, sources: [{kind: npc, where: hasan, min_trust: 1}, {kind: trade, where: ayyub, price: 3}]}
+  - {id: it_deed_copy, name_ar: "نسخة الحجة", name_en: "Deed copy", rarity: uncommon, type: forged, value: 1,
+     desc_ar: "نسخة شكلها محترم. بس الحبر والختم بيحكوا غير كده.", admissibility: forged,
+     sources: [{kind: npc, where: ayyub, min_trust: 0}]}
+  - {id: tool_astrolabe, name_ar: "أسطرلاب", name_en: "Astrolabe", rarity: relic, type: tool, value: 12,
+     desc_ar: "بيكشف مين فين وإمتى. ٣ مرات.", uses: 3, sources: [{kind: trade, where: nassim, price: 8}]}
+  - {id: tool_fanous, name_ar: "فانوس", name_en: "Fanous lantern", rarity: uncommon, type: tool, value: 4,
+     desc_ar: "بيكشف الأثر بالليل. ٣ مرات.", uses: 3, sources: [{kind: trade, where: hasan, price: 3}]}
+  - {id: it_spice_sample, name_ar: "عينة بهارات", name_en: "Spice sample", rarity: common, type: trade, value: 2,
+     desc_ar: "الريحة بتفضح المصدر.", sources: [{kind: trade, where: hasan, price: 2}]}
+  - {id: it_coin_clip_pouch, name_ar: "كيس قصاصات فضة", name_en: "Clipped silver", rarity: uncommon, type: clue, value: 3,
+     desc_ar: "العملة اتقصّت من أطرافها. مين بيسرق من الدرهم؟", grants_clue: c_coin_clip,
+     admissibility: legit, sources: [{kind: trade, where: hasan, price: 3}, {kind: npc, where: ayyub, min_trust: 3}]}
+  - {id: it_deed_copy_note, name_ar: "ملاحظة نص النسخة", name_en: "Copy text note", rarity: common, type: clue, value: 2,
+     desc_ar: "اللي كتب النسخة نسي سطر.", grants_clue: c_deed_copy_text,
+     admissibility: legit, sources: [{kind: npc, where: nassim, min_trust: 1}, {kind: trade, where: umm_hamdan, price: 2}]}
+  - {id: it_ledger_gap_page, name_ar: "صفحة دفتر ناقصة", name_en: "Ledger page", rarity: uncommon, type: clue, value: 3,
+     desc_ar: "فيه فجوة في الحساب بحجم لقمة كبيرة.", grants_clue: c_ledger_gap,
+     admissibility: legit, sources: [{kind: npc, where: hasan, min_trust: 2}, {kind: trade, where: nassim, price: 3}]}
+  - {id: it_calligraphy_scrap, name_ar: "قصاصة خط كوفي", name_en: "Calligraphy scrap", rarity: uncommon, type: clue, value: 3,
+     desc_ar: "الخط حلو، والقلم قلم واحد معروف.", grants_clue: c_scroll_names,
+     admissibility: legit, sources: [{kind: npc, where: nassim, min_trust: 2}, {kind: trade, where: ayyub, price: 3}]}
+  - {id: it_spice_stamp_bag, name_ar: "كيس بختم تاجر", name_en: "Stamped spice bag", rarity: common, type: clue, value: 2,
+     desc_ar: "الختم عليه بيحكي مين اشترى.", grants_clue: c_spice_stamp,
+     admissibility: legit, sources: [{kind: trade, where: hasan, price: 2}, {kind: npc, where: umm_hamdan, min_trust: 1}]}
+  - {id: it_watermark_sheet, name_ar: "ورقة بعلامة مائية", name_en: "Watermarked sheet", rarity: rare, type: clue, value: 5,
+     desc_ar: "اتصنعت بعد التاريخ المكتوب. الورقة اتفضحت.", grants_clue: c_watermark,
+     admissibility: legit, sources: [{kind: npc, where: nassim, min_trust: 3}, {kind: trade, where: hasan, price: 5}]}
+  - {id: it_witness_roll, name_ar: "قايمة الشهود", name_en: "Witness roll", rarity: uncommon, type: clue, value: 3,
+     desc_ar: "اسم واحد مكتوب بحبر مختلف.", grants_clue: c_witness_names,
+     admissibility: legit, sources: [{kind: npc, where: umm_hamdan, min_trust: 2}, {kind: trade, where: ayyub, price: 3}]}

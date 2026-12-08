@@ -1,0 +1,62 @@
+node_modules/
+.env
+__pycache__/
+backend/logs/
+eval/runs/
+dist/
+.venv/
+data/dialogues/*.tmp
+training/outputs/
+*.gguf
+
+# Godot
+.godot/
+game/.godot/
+build/
+*.tpz
+backend/.env
+*.translation
+
+tools/autopilot_logs/
+AUTOPILOT_STOP
+tools/providers.local.json
+AUTOPILOT_NO_CLAUDE
+tools/notify.local.json
+
+# V5.1 generated dataset (regenerate: python tools/gen_dataset.py)
+data/dialogues/dataset/*.jsonl
+
+# V5.2 models and training outputs (never commit weights)
+models/*.gguf
+training/outputs/
+docs/trailer/raw/
+
+# raw third-party packs (never commit; processed copies + CREDITS only)
+tools/assets/_raw/
+tools/assets/_raw_audio/
+training/logs/
+models/*.gguf
+models/*.safetensors
+training/llama.cpp/
+
+# local/build debris (keep the repo clean for judges)
+unsloth_compiled_cache/
+tmp_review/
+test_output*.txt
+doc_structure.txt
+*.docx
+.pytest_cache/
+*.log
+.dl_v125/
+
+# automated playthrough output (hundreds of screenshots per run)
+docs/screens/playtest*/
+# raw captures behind the V14.6 montages (the .jpg montages are committed)
+docs/screens/v12/montage/now/
+
+# V12.7 decoded audio (tools/audio/decode_audio.gd output)
+tools/audio/_decoded/
+
+# V17.3 live TTS disk cache
+backend/cache/
+docs/voice_samples/v22_tashkeel_plus/_takes/

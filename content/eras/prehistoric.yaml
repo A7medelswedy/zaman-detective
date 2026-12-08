@@ -1,0 +1,850 @@
+# Prehistoric Nile valley era (~7000 BC). Same structure as pharaonic.yaml.
+# Emits echo tags: prehistoric:taught_fire, prehistoric:shamed_culprit (consumed by pharaonic.yaml echo_hooks).
+meta:
+  id: prehistoric
+  name_ar: "وادي النيل قبل التاريخ"
+  year_label: "حوالي ٧٠٠٠ قبل الميلاد — ضفاف النيل"
+  order: 1
+  palette: ["#b5651d", "#d8b98a", "#3b2f2f", "#6b8e4e"]
+  music: "prehistoric_theme"   # placeholder key
+
+belief_frame: >
+  الناس بيفسّروا أي حاجة غريبة على إنها أرواح: روح النهر، روح النار، روح الحيوانات.
+  اللي ماعندهوش تفسير بيخاف منه. الكبير في القبيلة بيحكي الحكايات والكل بيسمع.
+  النار هدية ثمينة لازم تتحمي، وضياعها معناه برد وجوع وخطر.
+
+register: >
+  كلام بسيط جداً وملموس، جمل قصيرة، من غير كلمات مجردة. بيتكلموا عن النهر والنار
+  والصيد والبرد والأكل. الشخصيات بتفهم عامية اللاعب بس بترد بأسلوب بدائي ومباشر.
+
+forbidden_concepts:
+  - كهرباء
+  - موبايل
+  - تليفون
+  - انترنت
+  - عربية
+  - طيارة
+  - مسجد
+  - كنيسة
+  - إسلام
+  - مسيحية
+  - فرعون
+  - هرم
+  - كاتب
+  - كتابة
+  - ذهب
+  - فلوس
+  - بندقية
+  - كمبيوتر
+
+map:
+  scene: res://scenes/eras/prehistoric.tscn
+  grid: 12
+  start: fire_pit
+  slots: [dawn, morning, noon, afternoon, dusk]
+  clock:
+    start: 360
+    slot_starts: [360, 480, 660, 810, 960]
+    costs: {travel: 30, talk: 10, examine: 10, confront: 15}
+    deadline: {at: 1260, flag: 'prehistoric:deadline_missed', text_ar: الضلمة نزلت والنار قربت تطفي. القبيلة باتت
+        جعانة وخايفة، واتأخرت في كشف الحقيقة.}
+  locations:
+  - id: fire_pit
+    name_ar: موقد النار
+    map_pos: [0.45, 0.55]
+    spawn: [5, 9]
+    view:
+      backdrop: backdrop_fire_pit
+      exits:
+        cave: [0.05, 0.61]
+        fish_rack: [0.95, 0.61]
+        riverbank: [0.47, 0.93]
+      npcs:
+        kabo: [0.74, 0.71]
+        mimo: [0.33, 0.78]
+        oba: [0.33, 0.6]
+        ramo: [0.81, 0.57]
+        sosa: [0.26, 0.71]
+        tita: [0.67, 0.6]
+      objects:
+        o_forger_sand: [0.58, 0.7]
+        o_guard_sticks: [0.74, 0.78]
+        o_notch_stick: [0.55, 0.84]
+        o_wood_chisel: [0.4, 0.7]
+    blocked_cells:
+    - [6, 6]
+    - [6, 5]
+    - [5, 6]
+    props:
+    - cell: [6, 6]
+      scale: [2, 3]
+    object_cells:
+      o_forger_sand: [7, 7]
+      o_guard_sticks: [9, 8]
+      o_notch_stick: [7, 10]
+      o_wood_chisel: [5, 4]
+    npc_cells:
+      oba: [3, 3]
+      tita: [8, 3]
+      mimo: [3, 8]
+      kabo: [9, 6]
+      sosa: [2, 6]
+      ramo: [10, 2]
+    exits:
+    - cell: [0, 5]
+      to: cave
+    - cell: [11, 5]
+      to: fish_rack
+    - cell: [5, 11]
+      to: riverbank
+  - id: cave
+    name_ar: الكهف
+    map_pos: [0.08, 0.4]
+    spawn: [6, 9]
+    view:
+      backdrop: backdrop_cave
+      exits:
+        fire_pit: [0.95, 0.64]
+      npcs:
+        mimo: [0.33, 0.78]
+        sosa: [0.67, 0.78]
+        tita: [0.33, 0.6]
+      objects:
+        o_cave_soot: [0.74, 0.57]
+        o_herbs: [0.26, 0.81]
+    blocked_cells:
+    - [4, 4]
+    - [5, 4]
+    - [4, 5]
+    props:
+    - cell: [4, 4]
+      scale: [2, 2]
+    object_cells:
+      o_cave_soot: [9, 2]
+      o_herbs: [2, 9]
+    npc_cells:
+      tita: [3, 3]
+      mimo: [3, 8]
+      sosa: [8, 8]
+    exits:
+    - cell: [11, 6]
+      to: fire_pit
+  - id: fish_rack
+    name_ar: رف تجفيف السمك
+    map_pos: [0.88, 0.45]
+    spawn: [2, 5]
+    view:
+      backdrop: backdrop_fish_rack
+      exits:
+        fire_pit: [0.05, 0.64]
+        riverbank: [0.53, 0.93]
+      npcs:
+        gaba: [0.4, 0.81]
+        kabo: [0.4, 0.6]
+        mimo: [0.74, 0.78]
+        oba: [0.67, 0.6]
+        ramo: [0.81, 0.64]
+      objects:
+        o_fish_rack: [0.26, 0.81]
+        o_hide_rack: [0.55, 0.84]
+        o_empty_rack: [0.4, 0.62]
+    blocked_cells:
+    - [6, 6]
+    - [7, 6]
+    - [6, 7]
+    props:
+    - cell: [6, 6]
+      scale: [2, 3]
+    object_cells:
+      o_fish_rack: [2, 9]
+      o_hide_rack: [9, 10]
+      o_empty_rack: [5, 4]
+    npc_cells:
+      oba: [8, 3]
+      mimo: [9, 8]
+      kabo: [4, 3]
+      ramo: [10, 4]
+      gaba: [4, 9]
+    exits:
+    - cell: [0, 6]
+      to: fire_pit
+    - cell: [6, 11]
+      to: riverbank
+  - id: riverbank
+    name_ar: ضفة النهر
+    map_pos: [0.5, 0.95]
+    spawn: [5, 2]
+    view:
+      backdrop: backdrop_riverbank
+      exits:
+        fire_pit: [0.47, 0.3]
+        fish_rack: [0.05, 0.55]
+        hunting_ridge: [0.95, 0.55]
+      npcs:
+        gaba: [0.26, 0.81]
+        mimo: [0.33, 0.78]
+        sosa: [0.53, 0.78]
+        tita: [0.67, 0.78]
+      objects:
+        o_charm: [0.74, 0.81]
+        o_footprints: [0.67, 0.67]
+        o_wet_clay: [0.5, 0.67]
+    blocked_cells:
+    - [3, 6]
+    - [4, 6]
+    props:
+    - cell: [3, 6]
+      scale: [2, 1]
+    object_cells:
+      o_footprints: [8, 5]
+      o_charm: [9, 9]
+      o_wet_clay: [6, 9]
+    npc_cells:
+      tita: [8, 8]
+      mimo: [3, 8]
+      sosa: [6, 8]
+      gaba: [2, 9]
+    exits:
+    - cell: [5, 0]
+      to: fire_pit
+    - cell: [0, 3]
+      to: fish_rack
+    - cell: [11, 3]
+      to: hunting_ridge
+  - id: hunting_ridge
+    name_ar: تلة الصيد
+    map_pos: [0.9, 0.05]
+    spawn: [2, 6]
+    view:
+      backdrop: backdrop_hunting_ridge
+      exits:
+        riverbank: [0.05, 0.55]
+      npcs:
+        oba: [0.67, 0.71]
+        ramo: [0.4, 0.81]
+      objects:
+        o_flint: [0.74, 0.81]
+        o_stone_scrape: [0.5, 0.84]
+        o_new_flints: [0.3, 0.7]
+        o_trade_flint: [0.55, 0.62]
+    blocked_cells:
+    - [6, 3]
+    - [6, 4]
+    props:
+    - cell: [6, 3]
+      scale: [1, 2]
+    object_cells:
+      o_flint: [9, 9]
+      o_stone_scrape: [6, 10]
+      o_new_flints: [3, 8]
+      o_trade_flint: [5, 5]
+    npc_cells:
+      oba: [8, 6]
+      ramo: [4, 9]
+    exits:
+    - cell: [0, 3]
+      to: riverbank
+  schedule:
+    oba: {default: fire_pit, dawn: hunting_ridge, morning: hunting_ridge, afternoon: fish_rack, dusk: fish_rack}
+    tita: {default: cave, morning: riverbank, afternoon: fire_pit}
+    mimo: {default: fire_pit, morning: riverbank, noon: riverbank, afternoon: fish_rack, dusk: cave}
+    kabo: {default: fire_pit, noon: fish_rack, dusk: fire_pit}
+    sosa: {default: cave, dawn: fire_pit, afternoon: riverbank}
+    ramo: {default: hunting_ridge, noon: fire_pit, afternoon: fish_rack, dusk: fire_pit}
+    gaba: {default: riverbank, noon: fish_rack}
+
+objects:
+- {id: o_forger_sand, name_ar: خطوط غريبة في الرمل جنب حجر النار, area: fire_pit, gives_clue: c_forger_mark}   # V19 Forger trace, found by hand
+- {id: o_fish_rack, name_ar: رف تجفيف السمك, area: fish_rack, gives_clue: c_fish_missing}
+- {id: o_cave_soot, name_ar: سواد على حيطة الكهف, area: cave, gives_clue: c_cave_soot}
+- {id: o_footprints, name_ar: آثار أقدام صغيرة على الطين, area: riverbank, gives_clue: c_footprints}
+- {id: o_guard_sticks, name_ar: عيدان الحراسة جنب الموقد, area: fire_pit, gives_clue: c_guard_sticks}
+- {id: o_herbs, name_ar: حزمة أعشاب مرّة, area: cave, gives_clue: c_herbs}
+- {id: o_charm, name_ar: تميمة عضم محفورة, area: riverbank, gives_clue: c_charm}
+- {id: o_flint, name_ar: شظايا صوان على التلة, area: hunting_ridge, gives_clue: c_flint_chips}
+- {id: o_stone_scrape, name_ar: خدوش عند حجر العلامة, area: hunting_ridge, gives_clue: c_drag_marks}
+- {id: o_new_flints, name_ar: شظايا صوان جديدة على الطريق, area: hunting_ridge, gives_clue: c_new_flints}
+- {id: o_notch_stick, name_ar: عيدان العد, area: fire_pit, gives_clue: c_notch_count}
+- {id: o_hide_rack, name_ar: رف الجلود, area: fish_rack, gives_clue: c_unfinished_hides}
+- {id: o_wet_clay, name_ar: طين مبلول على الشط, area: riverbank, gives_clue: c_wet_clay}
+- {id: o_empty_rack, name_ar: رف السمك الفاضي والحبال المقصوصة, area: fish_rack, gives_clue: c_empty_rack}
+- {id: o_trade_flint, name_ar: صوّان جديد غريب اللون, area: hunting_ridge, gives_clue: c_trade_flint}
+- {id: o_wood_chisel, name_ar: أزميل خشب عليه حراشف, area: fire_pit, gives_clue: c_chisel_scales}
+
+npc_archetypes:
+  - {role: hunter, traits: [proud, strong], typical_secret: "ate from the shared food store"}
+  - {role: gatherer, traits: [gentle, anxious], typical_secret: "acts to protect her family"}
+  - {role: child, traits: [honest, curious], typical_secret: "saw something, afraid to speak"}
+  - {role: elder, traits: [proud, tired], typical_secret: "neglected a duty"}
+  - {role: healer, traits: [wise, quiet], typical_secret: null}
+  - {role: toolmaker, traits: [sly, ambitious], typical_secret: "bartering behind the tribe's back"}
+  - {role: stranger, traits: [wary, honest], typical_secret: null}
+
+fallback_case:
+  era: prehistoric
+  title: "حجر النار المختفي"
+  premise: >
+    حجر النار اللي بتولّع بيه القبيلة اختفى من جنب الموقد وقت الفجر،
+    والبرد بيشتد والقبيلة كلها قلقانة. لازم الحجر يرجع قبل الليل.
+  culprit_id: tita
+  motive_id: "تدفئة ابنها المريض"
+  motive_options: ["الطمع في الأكل", "تدفئة ابنها المريض", "الانتقام من الكبير", "الخوف من وحش الليل"]
+
+  showcase: true   # V3.4: full case (7 npcs, 17 clues, 2 red herrings; V16.4 added c_sosa_herbs + statements)
+
+  facts:
+    - {id: f_stone_missing, era: prehistoric, text: "حجر النار اختفى من جنب الموقد وقت الفجر"}
+    - {id: f_oba_absent, era: prehistoric, text: "أوبا ساب كوخه بالليل وراح يسرق سمك من الرف"}
+    - {id: f_woman_near_fire, era: prehistoric, text: "ميمو شاف ست بتجري ناحية الكهف وقت الفجر"}
+    - {id: f_fire_unwatched, era: prehistoric, text: "ماكانش حد حارس الموقد وقت الفجر"}
+    - {id: f_tita_took, era: prehistoric, text: "تيتا خدت حجر النار وخبّته في الكهف"}
+    - {id: f_son_sick, era: prehistoric, text: "ابن تيتا تعبان من البرد وعايزة تدفّيه"}
+    - {id: f_kabo_neglect, era: prehistoric, text: "كابو كبير القبيلة ماعيّنش حارس للموقد ونام بدري"}
+    - {id: f_tribe_custom, era: prehistoric, text: "عرف القبيلة بيسامح اللي بياخد النار عشان طفل بردان"}
+    - {id: f_sosa_warned, era: prehistoric, text: "سوسا الحكيمة قالت لتيتا إن ابنها هيموت لو ما اتدفّاش الليلة"}
+    - {id: f_ramo_stranger, era: prehistoric, text: "رامو قابل غريب من قبيلة الصحرا عند التلة وقت الفجر وبادله صوّان"}
+    - {id: f_stranger_saw, era: prehistoric, text: "جابا الغريب شاف ست داخلة الكهف بحاجة بتلمع وقت الفجر"}
+
+  lies:
+    - {id: l_oba_slept, npc_id: oba, kind: protective,
+       false_statement: "أنا كنت نايم في كوخي طول الليل", hides_fact: f_oba_absent}
+    - {id: l_tita_gathering, npc_id: tita, kind: guilty,
+       false_statement: "كنت عند النهر بجمع ثمار طول الفجر", hides_fact: f_tita_took}
+    - {id: l_kabo_guarded, npc_id: kabo, kind: protective,
+       false_statement: "أنا عيّنت حارس للموقد طول الليل، النار ماكانتش لوحدها", hides_fact: f_kabo_neglect}
+    - {id: l_ramo_workshop, npc_id: ramo, kind: protective,
+       false_statement: "كنت قاعد في ورشة الصوّان طول الفجر وماقابلتش حد", hides_fact: f_ramo_stranger}
+
+  clues:
+    - {id: c_forger_mark, source: object, red_herring: true, location_or_npc: o_forger_sand,
+       text: "خطوط مرسومة في الرمل جنب حجر النار، وعلى الحجر علامة محفورة بإزميل معدن دقيق. في زمن الصوان ده مستحيل. مين محتاج التزوير ده؟", contradicts: [], requires: []}
+    - {id: c_fish_missing, source: object, location_or_npc: o_fish_rack,
+       text: "سمك كتير ناقص من الرف وفيه حراشف عند باب كوخ أوبا", contradicts: [l_oba_slept], requires: []}
+    - {id: c_cave_soot, source: object, location_or_npc: o_cave_soot,
+       text: "سواد طازة على حيطة الكهف، كأن حد ولّع نار صغيرة جوّه", contradicts: [l_tita_gathering], requires: []}
+    - {id: c_mimo_testimony, source: npc, location_or_npc: mimo,
+       text: "ميمو: شفت ست بتجري ناحية الكهف ومعاها حاجة بتلمع", contradicts: [l_tita_gathering],
+       requires: ["lie_broken:l_oba_slept"]}
+    - {id: c_footprints, source: object, location_or_npc: o_footprints,
+       text: "آثار أقدام صغيرة من النهر لحد الكهف ومفيش ولا ثمرة معاها", contradicts: [],
+       requires: ["lie_broken:l_tita_gathering"]}
+    - {id: c_guard_sticks, source: object, location_or_npc: o_guard_sticks,
+       text: "عيدان الحراسة: عود كل ليلة لحارس، وعود الليلة دي لسه سليم ماتسلّمش لحد",
+       contradicts: [l_kabo_guarded], requires: []}
+    - {id: c_kabo_admission, source: npc, location_or_npc: kabo,
+       text: "كابو: ماعيّنتش حد، نمت بدري وسبت الموقد من غير حارس", contradicts: [],
+       requires: ["lie_broken:l_kabo_guarded"]}
+    - {id: c_kabo_custom, source: npc, location_or_npc: kabo,
+       text: "كابو: عرف القبيلة بيسامح اللي بياخد النار عشان طفل بردان", contradicts: [], requires: []}
+    - {id: c_sosa_testimony, source: npc, location_or_npc: sosa,
+       text: "سوسا الحكيمة: قلت لتيتا ابنها بيتجمّد وهيموت لو ما اتدفّاش الليلة", contradicts: [],
+       requires: ["lie_broken:l_tita_gathering"]}
+    - {id: c_flint_chips, source: object, location_or_npc: o_flint,
+       text: "شظايا صوّان طازة على التلة وآثار قدم غريبة جنبها", contradicts: [l_ramo_workshop], requires: []}
+    - {id: c_gaba_testimony, source: npc, location_or_npc: gaba,
+       text: "جابا الغريب: شفت رامو عند التلة فجراً، وشفت ست داخلة الكهف بحاجة بتلمع", contradicts: [],
+       requires: ["lie_broken:l_ramo_workshop"]}
+    - {id: c_oba_confession, source: npc, location_or_npc: oba,
+       text: "أوبا: أيوه روحت أسرق سمك، بس ماقربتش من حجر النار وماكانش فيه حد عند الموقد",
+       contradicts: [], requires: ["lie_broken:l_oba_slept"]}
+    # V16.4: fair red herrings: each one points at a named innocent and is explained later
+    # (herbs -> Sosa, cleared by c_sosa_herbs; charm -> Oba, cleared by c_oba_confession).
+    - {id: c_herbs, source: object, location_or_npc: o_herbs, red_herring: true,
+       text: "حزمة أعشاب سوسا الحكيمة المرّة مخبّية جنب مدخل الكهف. الحكيمة كانت هنا بالليل؟", contradicts: [], requires: []}
+    - {id: c_charm, source: object, location_or_npc: o_charm, red_herring: true,
+       text: "تميمة عضم عليها علامة رمح أوبا، مرمية على الضفة قريب من الموقد. أوبا كان عند النار؟", contradicts: [], requires: []}
+    # V16.4 aha: the red-herring herbs + the cave soot together. Sosa gave the herbs to Tita for her son,
+    # and they only work boiled on a fire: the fire in the "cold, empty" cave was Tita's.
+    - {id: c_sosa_herbs, source: npc, location_or_npc: sosa,
+       text: "سوسا: الأعشاب دي أنا اديتها لتيتا امبارح لابنها، وماتنفعش غير مغلية على نار", contradicts: [l_tita_gathering],
+       requires: [c_herbs, c_cave_soot]}
+    - {id: c_ramo_admission, source: npc, location_or_npc: ramo,
+       text: "رامو: أيوه قابلت الغريب وبادلته صوّان، بس بحق الأجداد ماقربت من حجر النار", contradicts: [],
+       requires: ["lie_broken:l_ramo_workshop"]}
+
+  npcs:
+    - id: oba
+      name: "أوبا الصياد"
+      role: hunter
+      persona: "صياد قوي وفخور، صوته عالي وبيحب يتباهى بقوته. بيتوتر لما حد يسأله عن الأكل."
+      knows: [f_stone_missing, f_oba_absent]
+      secret: f_oba_absent
+      lies: [l_oba_slept]
+      reveal_conditions:
+        f_stone_missing: always
+        f_oba_absent: "after_lie_broken:l_oba_slept"
+    - id: tita
+      name: "تيتا الجامعة"
+      role: gatherer
+      persona: "ست هادية وقلقانة، بتجمع الثمار والجذور. بتتكلم بصوت واطي وعينيها دايماً ناحية الكهف."
+      knows: [f_tita_took, f_son_sick]
+      secret: f_tita_took
+      lies: [l_tita_gathering]
+      reveal_conditions:
+        f_tita_took: "after_lie_broken:l_tita_gathering"
+        f_son_sick: "after_lie_broken:l_tita_gathering"
+    - id: mimo
+      name: "ميمو الولد الصغير"
+      role: child
+      persona: "ولد صغير فضولي وصادق، بس خايف من الكبار. بيتكلم بجمل قصيرة جداً."
+      knows: [f_woman_near_fire, f_fire_unwatched]
+      secret: null
+      lies: []
+      reveal_conditions:
+        f_fire_unwatched: always
+        f_woman_near_fire: "after_lie_broken:l_oba_slept"
+    - id: kabo
+      name: "كابو كبير القبيلة"
+      role: elder
+      persona: "راجل كبير في السن، صوته تقيل وبيحكي حكايات الأجداد. فخور بمكانته وتعبان، وخايف حد يعرف إنه نام وسايب النار."
+      knows: [f_kabo_neglect, f_tribe_custom]
+      secret: f_kabo_neglect
+      lies: [l_kabo_guarded]
+      reveal_conditions:
+        f_tribe_custom: always
+        f_kabo_neglect: "after_lie_broken:l_kabo_guarded"
+    - id: sosa
+      name: "سوسا الحكيمة"
+      role: healer
+      persona: "ست كبيرة هادية بتعرف الأعشاب والأرواح. بتتكلم ببطء وبتحمي اللي بيجيلها بوجعه."
+      knows: [f_sosa_warned]
+      secret: null
+      lies: []
+      reveal_conditions:
+        f_sosa_warned: "after_lie_broken:l_tita_gathering"
+    - id: ramo
+      name: "رامو صانع الصوّان"
+      role: toolmaker
+      persona: "راجل ذكي وطموح بيصنع السكاكين والرماح من الصوّان. بيبادل في السر مع الغرباء وخايف القبيلة تعرف."
+      knows: [f_ramo_stranger]
+      secret: f_ramo_stranger
+      lies: [l_ramo_workshop]
+      reveal_conditions:
+        f_ramo_stranger: "after_lie_broken:l_ramo_workshop"
+    - id: gaba
+      name: "جابا الغريب"
+      role: stranger
+      persona: "غريب من قبيلة الصحرا نازل ضيف على النهر. حذر وصادق، بيتكلم جمل قصيرة ومش واثق في الناس."
+      knows: [f_stranger_saw]
+      secret: null
+      lies: []
+      reveal_conditions:
+        f_stranger_saw: "after_lie_broken:l_ramo_workshop"
+
+  trial:   # V3.4: tribal council (CourtEngine). Fire-oath + ordeal rules are data; the LLM only voices.
+    court_ar: "مجلس القبيلة حوالين النار"
+    law_ar: "عرف القبيلة: الشاهد يحلف بالنار قبل ما يتكلم، والغريب يعدّي محنة النار (يمشي حوالين الجمر ويحلف) قبل ما كلامه يتصدّق. وجوع الأطفال وبردهم بيخففوا العقاب، والكبير اللي يسيب الموقد من غير حارس بيشيل نص الذنب."
+    charge: {accused_id: tita, offense_ar: "سرقة حجر النار"}
+    procedure:
+      - {id: open, text_ar: "المجلس بيتجمع حوالين النار", requires: []}
+      - {id: oath, text_ar: "الحلف بالنار ومحنة الغريب", requires: [open]}
+      - {id: evidence, text_ar: "عرض الأدلة قدام الكبار", requires: [open]}
+      - {id: argument, text_ar: "الكلام الأخير", requires: [evidence]}
+    elements:
+      - {id: e_false_alibi, text_ar: "تيتا كدبت في مكانها", proven_by: [c_cave_soot, c_mimo_testimony, c_sosa_herbs]}
+      - {id: e_seen, text_ar: "حد شافها بتجري للكهف بالحجر", proven_by: [c_mimo_testimony, c_gaba_testimony]}
+    max_strikes: 3
+    statements:   # V16.4: cross-examination of the accused (same engine as pharaonic V3.8).
+      - id: s1_alibi
+        witness: tita
+        element: e_false_alibi
+        text_ar: "كنت عند النهر بجمع ثمار طول الفجر. والكهف بارد في الوقت ده، محدش بيدخله."
+        press_ar: "بارد؟ ومحدش بيدخله؟ أمال مين اللي ولّع نار جوّه؟"
+        contradicted_by: [c_cave_soot, c_sosa_herbs, c_mimo_testimony]
+        broken_ar: "اعتراض! سواد طازة على حيطة الكهف، وأعشاب الحكيمة ماتنفعش غير على نار. الكهف ماكانش بارد الليلة دي: حد دفّاه لعيان."
+      - id: s2_seen
+        witness: tita
+        element: e_seen
+        text_ar: "محدش شافني ناحية الكهف. اسألوا أي حد."
+        press_ar: "ولا حتى الولد الصغير؟ ولا الغريب اللي نازل على النهر؟"
+        contradicted_by: [c_mimo_testimony, c_gaba_testimony]
+        broken_ar: "اعتراض! ميمو والغريب الاتنين شافوا ست داخلة الكهف بحاجة بتلمع."
+    evidence_rules:
+      - {clue: c_mimo_testimony, needs_oath: mimo, reason_ar: "كلام الولد لازم يتحلّف بالنار الأول"}
+      - {clue: c_gaba_testimony, needs_oath: gaba, reason_ar: "الغريب لازم يعدّي محنة النار ويحلف قبل ما كلامه يتصدّق"}
+      - {clue: c_footprints, inadmissible: true, reason_ar: "الأرض اتدعست بعد الفجر، الكبار مش واثقين من الآثار"}
+      - {clue: c_charm, inadmissible: true, reason_ar: "التميمة مش بتثبت حاجة، أي حد ممكن يرميها"}
+    loopholes:
+      - {id: l_hunger_right, requires_clues: [c_sosa_testimony, c_kabo_custom],
+         text_ar: "سوسا أكّدت إن الولد كان هيموت من البرد، وعرف القبيلة بيسامح اللي بياخد النار عشان طفل. المجلس اتنازل عن العقاب.",
+         fail_ar: "محتاج شهادة الحكيمة وعرف القبيلة مع بعض"}
+      - {id: l_no_guard, requires_clues: [c_guard_sticks, c_kabo_admission],
+         text_ar: "الكبير ماعيّنش حارس ونام، والنار فضلت لوحدها. نص الذنب عليه والمتهمة اتبرّأت من العقاب.",
+         fail_ar: "محتاج عيدان الحراسة واعتراف الكبير"}
+      - {id: l_other_suspect, requires_clues: [c_flint_chips, c_gaba_testimony],
+         text_ar: "رامو كان بيبادل في السر والغريب شافه عند التلة فجراً؛ الشك بيروح للمتهمة بمصلحة الشك. القضية اتأجلت.",
+         fail_ar: "محتاج شظايا الصوّان وشهادة الغريب"}
+      - {id: l_oba_silence, requires_clues: [c_oba_confession, c_guard_sticks],
+         text_ar: "أوبا شاف الموقد من غير حارس وسكت عشان يسرق سمكه؛ الذنب اتوزّع على أكتر من واحد والعقاب اتخفّف.",
+         fail_ar: "محتاج اعتراف أوبا وعيدان الحراسة"}
+
+extra_cases:
+- id: prehistoric_moved_marker
+  kind: side
+  era: prehistoric
+  title: حجر العلامة اللي اتزحزح
+  tag_ar: قضية فرعية
+  premise: القبيلة بتعرف يوم الاجتماع الكبير من ضل حجر طويل على التلة بيقع على علامة وقت الشروق. الصبح لقوا الضل
+    مش على العلامة، والحجر اتحرك. حد عايز الاجتماع يتأخر، ولازم تعرف مين.
+  real_history: {title_ar: حجارة نبتة بلايا والتقويم الفلكي, source_ar: في نبتة بلايا في الصحرا الغربية جنوب مصر،
+      رعاة بقر بنوا حوالين ٧٠٠٠ سنة دايرة حجارة وحجارة واقفة اتفسّرت على إنها بتشاور على شروق الشمس في الانقلاب
+      الصيفي. ده من أقدم الأمثلة المعروفة على رصد فلكي. (نبتة بلايا في الصحرا مش على النيل، والقضية هنا مستوحاة
+      منها)}
+  culprit_id: oba
+  motive_id: تأجيل الاجتماع عشان يخلّص الجلود للمقايضة
+  motive_options: [تأجيل الاجتماع عشان يخلّص الجلود للمقايضة, الانتقام من الكبير, إخفاء سرقة سمك, تنفيذ طلب رامو]
+  facts:
+  - {id: f_marker_moved, era: prehistoric, text: حجر العلامة اتزحزح بعد غروب القمر، والضل مش على العلامة}
+  - {id: f_oba_moved, era: prehistoric, text: أوبا الصياد هو اللي زحزح الحجر بإيده بالليل}
+  - {id: f_oba_hides_unfinished, era: prehistoric, text: جلود أوبا لسه مش جاهزة للمقايضة، وكان محتاج أيام زيادة}
+  - {id: f_ramo_saw_oba, era: prehistoric, text: رامو شاف أوبا طالع التلة بالليل وساكت عشان بيبادله جلود}
+  - {id: f_tita_dawn, era: prehistoric, text: تيتا شافت الشروق مش على الحجر زي كل سنة}
+  - {id: f_kabo_count, era: prehistoric, text: كابو بيعدّ الأيام بالعيدان، والاجتماع المفروض بعد ٣ أيام}
+  lies:
+  - {id: l_oba_never_near, npc_id: oba, kind: guilty, false_statement: ماقربتش من التلة من أول القمر، كنت بدبغ جلودي,
+    hides_fact: f_oba_moved}
+  - {id: l_ramo_alone, npc_id: ramo, kind: protective, false_statement: كنت في ورشتي طول الليل وماخرجتش ولا شفت
+      حد, hides_fact: f_ramo_saw_oba}
+  clues:
+  - id: c_drag_marks
+    source: object
+    location_or_npc: o_stone_scrape
+    text: خدوش سحب على الأرض عند حجر العلامة وأثر ضغط كبير بإيدين
+    contradicts: [l_oba_never_near]
+    requires: []
+  - id: c_notch_count
+    source: object
+    location_or_npc: o_notch_stick
+    text: عيدان العد بتقول الاجتماع بعد ٣ أيام، والحجر المتحرك بيقول بعد ٦
+    contradicts: []
+    requires: []
+  - id: c_unfinished_hides
+    source: object
+    location_or_npc: o_hide_rack
+    text: جلود أوبا لسه مبلولة ومش مشدودة، وعلى الرف علامة المقايضة
+    contradicts: [l_oba_never_near]
+    requires: [c_drag_marks]
+  - id: c_wet_clay
+    source: object
+    location_or_npc: o_wet_clay
+    text: طين مبلول على الشط مليان آثار
+    contradicts: []
+    requires: []
+    red_herring: true
+  - id: c_new_flints
+    source: object
+    location_or_npc: o_new_flints
+    text: شظايا صوان جديدة على الطريق من ورشة رامو للتلة
+    contradicts: [l_ramo_alone]
+    requires: []
+  - id: c_tita_dawn
+    source: npc
+    location_or_npc: tita
+    text: 'تيتا: الشروق مش على الحجر زي كل سنة'
+    contradicts: []
+    requires: []
+  - id: c_kabo_count
+    source: npc
+    location_or_npc: kabo
+    text: 'كابو: عديت العيدان بنفسي، الاجتماع بعد ٣ أيام'
+    contradicts: []
+    requires: []
+  - id: c_ramo_admit
+    source: npc
+    location_or_npc: ramo
+    text: رامو اعترف إنه شاف أوبا طالع التلة بالليل
+    contradicts: []
+    requires: ['lie_broken:l_ramo_alone']
+  npcs:
+  - id: oba
+    name: أوبا الصياد
+    role: hunter
+    persona: صياد قوي وفخور، بيتكلم بصوت عالي وبيكره حد يسأله عن وقته. لما يتحاصر بيزعق ويتحجج بالشغل.
+    knows: [f_oba_moved, f_oba_hides_unfinished]
+    secret: f_oba_moved
+    lies: [l_oba_never_near]
+    reveal_conditions: {f_oba_moved: 'after_lie_broken:l_oba_never_near', f_oba_hides_unfinished: 'after_lie_broken:l_oba_never_near'}
+  - id: ramo
+    name: رامو صانع الأدوات
+    role: toolmaker
+    persona: صانع أدوات ماكر وطموح، بيحب المقايضة وبيتكلم بحذر ويقيس كلامه. بيخاف يخسر شريكه.
+    knows: [f_ramo_saw_oba]
+    secret: f_ramo_saw_oba
+    lies: [l_ramo_alone]
+    reveal_conditions: {f_ramo_saw_oba: 'after_lie_broken:l_ramo_alone'}
+  - id: tita
+    name: تيتا الجامعة
+    role: gatherer
+    persona: جامعة نباتات رقيقة وقلقانة، بتلاحظ كل تغيير في الطبيعة. بتتكلم بهدوء وبتخاف من الخناقات.
+    knows: [f_tita_dawn]
+    secret: null
+    lies: []
+    reveal_conditions: {f_tita_dawn: always}
+  - id: kabo
+    name: كابو كبير القبيلة
+    role: elder
+    persona: كبير القبيلة تعبان وفخور، بيحب النظام والعد. بيتكلم ببطء وبيحكي عن الأيام القديمة.
+    knows: [f_kabo_count, f_marker_moved]
+    secret: null
+    lies: []
+    reveal_conditions: {f_kabo_count: always, f_marker_moved: always}
+  history_note: حوالين ٧٠٠٠ سنة قبل النهارده، رعاة في نبتة بلايا بالصحرا الغربية في جنوب مصر بنوا دايرة حجارة وحجارة
+    واقفة بتشاور على شروق الشمس في الانقلاب الصيفي، وده من أقدم الأمثلة على رصد الفلك.
+  trial:
+    court_ar: مجلس القبيلة حوالين النار
+    law_ar: 'عرف القبيلة: الشاهد يحلف بالنار قبل ما يتكلم. اللي يزحزح حجر العلامة بيعرّض القبيلة كلها لخطر الغلط
+      في الميعاد.'
+    charge: {accused_id: oba, offense_ar: زحزحة حجر العلامة}
+    procedure:
+    - id: open
+      text_ar: المجلس بيتجمع حوالين النار
+      requires: []
+    - id: oath
+      text_ar: الحلف بالنار
+      requires: [open]
+    - id: evidence
+      text_ar: عرض الأدلة قدام الكبار
+      requires: [open]
+    - id: argument
+      text_ar: الكلام الأخير
+      requires: [evidence]
+    elements:
+    - id: e_moved
+      text_ar: الحجر اتزحزح بإيد إنسان
+      proven_by: [c_drag_marks, c_notch_count]
+    - id: e_by_oba
+      text_ar: أوبا هو اللي زحزحه
+      proven_by: [c_unfinished_hides, c_ramo_admit]
+    max_strikes: 3
+    statements:
+    - id: s1_never_near
+      witness: oba
+      element: e_by_oba
+      text_ar: ماقربتش من التلة، كنت بدبغ جلودي طول الليل.
+      press_ar: طول الليل؟ وجلودك لسه مبلولة ليه؟
+      contradicted_by: [c_unfinished_hides, c_drag_marks]
+      broken_ar: اعتراض! جلودك لسه مش جاهزة، والخدوش على الأرض بتقول إنك كنت هناك.
+    - id: s2_natural
+      witness: oba
+      element: e_moved
+      text_ar: الحجر اتحرك لوحده من الريح، مفيش حد لمسه.
+      press_ar: الريح بتسحب الحجر وتعمل خدوش بإيدين؟
+      contradicted_by: [c_drag_marks, c_notch_count]
+      broken_ar: اعتراض! خدوش السحب وأثر الإيدين، والعيدان بتقول الميعاد غير كده.
+    evidence_rules:
+    - {clue: c_ramo_admit, needs_oath: ramo, reason_ar: كلام رامو لازم يتحلّف بالنار الأول}
+    - {clue: c_wet_clay, inadmissible: true, reason_ar: الطين اتدعس بعد الفجر، الكبار مش واثقين منه}
+    loopholes:
+    - id: l_trade_partner
+      requires_clues: [c_new_flints, c_ramo_admit]
+      text_ar: رامو كان شريك أوبا في المقايضة وسكت عن اللي شافه. الذنب اتوزّع بينهم، والعقاب اتخفّف.
+      fail_ar: محتاج الصوان الجديد واعتراف رامو مع بعض
+- id: prehistoric_chain_store
+  kind: side
+  era: prehistoric
+  unlocks_after: [prehistoric_main]
+  title: مخزون السمك المسروق
+  tag_ar: قضية متسلسلة
+  premise: 'بعد ما القبيلة سامحت تيتا على حجر النار، صحيت على مصيبة تانية: رف السمك المجفف بتاع الشتا فاضي، والحبال
+    مقصوصة. الكل بيبص لتيتا تاني — بس الليلة دي فيه صوّان جديد ظهر عند رامو، ونوعه مش من جبلنا.'
+  real_history: {title_ar: التخزين والتبادل قبل الزراعة, source_ar: مجتمعات الصيد والجمع في العصر الحجري الحديث
+      المبكر (حوالي ٧٠٠٠ ق.م.) كانت بتخزن السمك المجفف والنباتات، وبتتبادل الصوّان والأوبسيديان لمسافات طويلة. شبكات
+      تبادل الصوّان موثقة أثريًا في الشام ووادي النيل.}
+  culprit_id: ramo
+  motive_id: بادل سمك المخزون بصوّان جديد من غير علم القبيلة
+  motive_options: [بادل سمك المخزون بصوّان جديد من غير علم القبيلة, سرق السمك ياكله لوحده, تيتا بتسرق تاني عشان
+      ابنها, جابا الغريب سرق المخزون لجماعته]
+  facts:
+  - {id: f_store_gone, era: prehistoric, text: رف السمك المجفف بتاع الشتا اتسرق بالليل والحبال مقصوصة}
+  - {id: f_ramo_new_flint, era: prehistoric, text: رامو عنده صوّان جديد كتير ظهر فجأة بعد الليلة دي}
+  - {id: f_foreign_stone, era: prehistoric, text: الصوّان الجديد ده نوعه من جبل عبر النهر، مش من جبلنا}
+  - {id: f_tita_herbs, era: prehistoric, text: تيتا كانت عند الرف قبل الغروب بتنشّر حشائش لابنها المريض، مش بتسرق}
+  - {id: f_night_trade, era: prehistoric, text: جماعة جابا بادلوا صوّان بسمك مع راجل من القبيلة في الليل، كان معاه
+      أزميل خشب}
+  - {id: f_mimo_heard, era: prehistoric, text: ميمو سمع خشخشة في الليل ناحية الرف، وصوت راجل تقيل}
+  lies:
+  - {id: l_ramo_knapped, npc_id: ramo, kind: guilty, false_statement: الصوّان ده من صنع إيدي، قعدت أخرطه على المنحدر
+      طول الليل, hides_fact: f_ramo_new_flint}
+  - {id: l_tita_rack, npc_id: tita, kind: protective, false_statement: ماقربتش من رف السمك من زمان خالص, hides_fact: f_tita_herbs}
+  clues:
+  - id: c_empty_rack
+    source: object
+    location_or_npc: o_empty_rack
+    text: 'الرف فاضي والحبال مقصوصة بحدّة، مش متفككة: حد كان مستعجل وعارف الرف'
+    contradicts: []
+    requires: []
+  - id: c_trade_flint
+    source: object
+    location_or_npc: o_trade_flint
+    text: 'صوّان جديد كتير عند رامو، لونه وقشرته مش من جبلنا: من جبل عبر النهر'
+    contradicts: [l_ramo_knapped]
+    requires: [c_empty_rack]
+  - id: c_chisel_scales
+    source: object
+    location_or_npc: o_wood_chisel
+    text: 'أزميل رامو الخشب عليه حراشف سمك لسه طرية: اللي حمل السمك هو صاحب الأزميل'
+    contradicts: []
+    requires: [c_empty_rack]
+  - id: c_mimo_sound
+    source: npc
+    location_or_npc: mimo
+    text: 'ميمو: سمعت خشخشة في الليل ناحية الرف، وصوت راجل تقيل مش صوت ست'
+    contradicts: []
+    requires: []
+  - id: c_sosa_stone
+    source: npc
+    location_or_npc: sosa
+    text: 'سوسا الحكيمة: الحجر ده من عبر النهر، جماعة جابا بيجيبوا منه صوّانهم'
+    contradicts: []
+    requires: []
+  - id: c_kabo_tita
+    source: npc
+    location_or_npc: kabo
+    text: 'كابو: شفت تيتا عند الرف قبل الغروب بتنشّر حشائش، وسابتها ومشت'
+    contradicts: [l_tita_rack]
+    requires: []
+  - id: c_gaba_trade
+    source: npc
+    location_or_npc: gaba
+    text: 'جابا: جماعتي بادلوا صوّان بسمك مع راجل من قبيلتكم في الليل، وكان معاه أزميل خشب معلّق في حزامه'
+    contradicts: [l_ramo_knapped]
+    requires: []
+  npcs:
+  - id: ramo
+    name: رامو صانع الصوّان
+    role: toolmaker
+    persona: صانع صوّان فخور بإيده، بيحس إن القبيلة مابتقدّرش شغله. كان مستعجل على صوّان جديد قبل موسم الصيد ومش
+      مستني رحلة التبادل.
+    knows: [f_ramo_new_flint, f_foreign_stone]
+    secret: f_ramo_new_flint
+    lies: [l_ramo_knapped]
+    reveal_conditions: {f_foreign_stone: always, f_ramo_new_flint: 'after_lie_broken:l_ramo_knapped'}
+  - id: tita
+    name: تيتا الجامعة
+    role: gatherer
+    persona: بعد ما القبيلة سامحتها على حجر النار بقت خايفة من أي اتهام جديد. بتخبي إنها كانت عند الرف لأنها متأكدة
+      إن محدش هايصدقها.
+    knows: [f_tita_herbs]
+    secret: f_tita_herbs
+    lies: [l_tita_rack]
+    reveal_conditions: {f_tita_herbs: 'after_lie_broken:l_tita_rack'}
+  - id: mimo
+    name: ميمو الولد الصغير
+    role: child
+    persona: ولد صغير بيسمع كل حاجة وهو نايم جنب النار، وبيحكي ببراءة من غير ما يفهم معنى اللي شافه.
+    knows: [f_mimo_heard]
+    secret: null
+    lies: []
+    reveal_conditions: {f_mimo_heard: always}
+  - id: kabo
+    name: كابو كبير القبيلة
+    role: elder
+    persona: كبير القبيلة، عينه على الكل وبيحاول يمنع ظلم جديد بعد ما القبيلة كادت تظلم تيتا.
+    knows: [f_tita_herbs]
+    secret: null
+    lies: []
+    reveal_conditions: {f_tita_herbs: always}
+  - id: sosa
+    name: سوسا الحكيمة
+    role: healer
+    persona: حكيمة القبيلة، بتعرف كل حجر وكل عشبة، وكلمتها بتسمع عند النار.
+    knows: [f_foreign_stone]
+    secret: null
+    lies: []
+    reveal_conditions: {f_foreign_stone: always}
+  - id: gaba
+    name: جابا الغريب
+    role: stranger
+    persona: غريب من جماعة عبر النهر، بيتكلم بحذر بس بيحب الصدق لما يحس إن محدش هيظلمه. جماعته نفذت التبادل من غير
+      ما تعرف إن السمك مسروق.
+    knows: [f_night_trade]
+    secret: null
+    lies: []
+    reveal_conditions: {f_night_trade: always}
+  history_note: تبادل الصوّان والأوبسيديان لمسافات بعيدة موثق أثريًا قبل الزراعة، وتخزين السمك المجفف كان أساس البقاء
+    في الشتا.
+  trial:
+    court_ar: مجلس القبيلة عند النار
+    law_ar: 'عند النار الكلمة بالبيّنة اللي الكل يشوفها: حاجة ملموسة أو شاهد. الظن القديم مابيثبتش ذنب جديد.'
+    charge: {accused_id: ramo, offense_ar: سرقة مخزون السمك ومبادلته من غير علم القبيلة}
+    procedure:
+    - id: open
+      text_ar: اجتماع القبيلة عند النار وقول التهمة
+      requires: []
+    - id: oath
+      text_ar: سماع اللي كان صاحي واللي شاف
+      requires: [open]
+    - id: evidence
+      text_ar: عرض الحاجات الملموسة
+      requires: [open]
+    - id: argument
+      text_ar: رد المتهم وكلمة كابو
+      requires: [evidence]
+    elements:
+    - id: e_goods
+      text_ar: الصوّان الجديد دخل القبيلة في الليل مقابل حاجة
+      proven_by: [c_trade_flint, c_sosa_stone, c_gaba_trade]
+    - id: e_presence
+      text_ar: راجل تقيل كان عند الرف في الليل
+      proven_by: [c_mimo_sound, c_empty_rack]
+    - id: e_link
+      text_ar: أزميل رامو عليه حراشف السمك المسروق
+      proven_by: [c_chisel_scales]
+    max_strikes: 3
+    statements:
+    - id: s1_knapped
+      witness: ramo
+      element: e_goods
+      text_ar: الصوّان ده من صنع إيدي، قعدت أخرطه على المنحدر طول الليل.
+      press_ar: طيب ورّيني الخردة اللي طلعت من الخرط. وليه لون الحجر مش من جبلنا؟
+      contradicted_by: [c_trade_flint, c_sosa_stone]
+      broken_ar: اعتراض! الحجر من عبر النهر بشهادة سوسا، وسوسا بتعرف الحجر.
+    - id: s2_alone
+      witness: ramo
+      element: e_presence
+      text_ar: ماحدش شافني عند الرف، الكل كان نايم.
+      press_ar: ميمو كان صاحي، وجابا شاف الراجل اللي معاه الأزميل الخشب.
+      contradicted_by: [c_mimo_sound, c_gaba_trade, c_chisel_scales]
+      broken_ar: اعتراض! ميمو سمع راجل تقيل، وجابا شاف الأزميل الخشب في حزامك، والحراشف لسه عليه.
+    evidence_rules: []
+    loopholes:
+    - id: l_tita_cleared
+      requires_clues: [c_kabo_tita, c_empty_rack]
+      text_ar: 'تيتا كدبت عن مكانها خوفًا من الظن القديم، بس كابو شافها بتنشّر حشائش ومشت قبل الغروب: الظن القديم
+        مابيثبتش ذنب جديد.'
+      fail_ar: محتاج شهادة كابو إن تيتا سابت الرف قبل الغروب
+
+echo_hooks: []   # first era: nothing earlier to react to
+
+# Echo tags this era emits (consumed by later eras' echo_hooks)
+# prehistoric:taught_fire - when player teaches fire/helps tribe with fire
+# prehistoric:shamed_culprit - when Tita is confronted and confesses
+
+history_note: 'حوالي ٧٠٠٠ سنة قبل الميلاد كانت مجتمعات وادي النيل بتعيش على الصيد وصيد السمك وجمع النباتات، وبعدها
+  بدأت الزراعة ورعي الحيوانات على ضفاف النيل. الأدوات الحجرية والنار كانت أساس حياتهم، واستقرارهم جنب النهر مهّد
+  لقيام الحضارة المصرية القديمة.'
+history_source_ar: حفائر قرى الفيوم ومرمدة بني سلامة (من أقدم قرى الزراعة في مصر)، ومتحف الحضارة المصرية، قسم ما قبل التاريخ
+
+quiz:
+  - q: "إيه اللي ساعد الناس يستقروا على ضفاف النيل؟"
+    options: ["الأرض الخصبة والمية", "الصحراء الجافة", "الجبال العالية"]
+    answer: 0
+  - q: "إيه كان من أهم أدوات الناس في العصور القديمة؟"
+    options: ["أدوات حجرية", "آلات كهربائية", "سيارات"]
+    answer: 0
+  - q: "إيه اللي بدأ الناس يعملوه بعد الصيد وجمع الثمار؟"
+    options: ["الزراعة ورعي الحيوانات", "بناء ناطحات سحاب", "صناعة الورق"]
+    answer: 0
+
+papers:
+- {id: p_pre_tally, kind_ar: عظمة منقوشة, title_ar: عدّ الصيد, zone: fish_rack, dx: 1.5, dz: 1.0, text_ar: 'عظمة
+    فيها خطوط محفورة متساوية: خط لكل صيدة كبيرة. قبل ما يبقى في كتابة، العد كان بيتسجل بالنقش على العظم.'}
+- {id: p_pre_hands, kind_ar: علامات على الصخر, title_ar: أيادي بالمغرة, zone: cave, dx: 2.0, dz: 0.5, text_ar: 'أيادي
+    مطبوعة بالمغرة الحمرا على صخرة الكهف: المكان ده لينا. كل يد مختلفة عن التانية، وفي واحدة صغيرة لطفل.'}
+- {id: p_pre_exile, kind_ar: عظمة منقوشة, title_ar: شكلين على العظم, zone: hunting_ridge, dx: -1.0, dz: 2.0, text_ar: 'نقش
+    بسيط: شكلين واقفين وشكل تالت ماشي بعيد ورا الحتت. واللي مشي... يا ترى خطواته رجعت تاني؟'}
+
+flashbacks:
+- {id: f_pre_smoke, zone: hunting_ridge, dx: 2.5, dz: -1.5, radius: 4.0, title_ar: دخان الفجر, text_ar: 'فجأة افتكرت:
+    دخان طالع من ناحية الكهف مع أول ضوء، وشكل حد ماشي لوحده عكس اتجاه الرحلة. ماحدش سأل ساعتها مين يقدر يمشي في
+    الضلمة.'}

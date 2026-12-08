@@ -1,0 +1,323 @@
+﻿Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+---  GUT  ---
+[1m[INFO]:  [0musing [C:/Users/amras/AppData/Roaming/Godot/app_userdata/Zaman Detective] for temporary output.
+Godot version:  4.7.2
+GUT version:  9.6.1
+[4m
+
+res://tests/test_case_engine.gd
+[0m* test_era_loaded
+* test_gated_fact_hidden_until_lie_broken
+* test_confront_without_clue_fails_and_raises_suspicion
+* test_confront_wrong_clue_fails
+* test_gated_clue_needs_requirement
+* test_wrong_accusation
+* test_replay_solution_path_solves_case
+[1m7/7 passed.
+[0m[4m
+
+res://tests/test_era_scene.gd
+[0m* test_scene_builds_and_interacts
+C:/Users/amras/bin/Godot_v4.7.2-stable_win64.exe : SCRIPT ERROR: Parse Error: The function signature doesn't match the 
+parent. Parent signature is "show() -> void".
+At line:1 char:72
++ ... tive/game'; C:/Users/amras/bin/Godot_v4.7.2-stable_win64.exe --headle ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (SCRIPT ERROR: P...how() -> void".:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   at: GDScript::reload (res://scripts/ui/settings.gd:93)
+   GDScript backtrace (most recent call first):
+       [0] test_scene_builds_and_interacts (res://tests/test_era_scene.gd:7)
+       [1] _run_test (res://addons/gut/gut.gd:622)
+       [2] _test_the_scripts (res://addons/gut/gut.gd:835)
+       [3] test_scripts (res://addons/gut/gut.gd:1047)
+       [4] run_tests (res://addons/gut/gui/GutRunner.gd:198)
+       [5] _run_tests (res://addons/gut/cli/gut_cli.gd:239)
+       [6] main (res://addons/gut/cli/gut_cli.gd:297)
+       [7] _init (res://addons/gut/gut_cmdln.gd:39)
+SCRIPT ERROR: Parse Error: The method "show()" overrides a method from native class "CanvasItem". This won't be called 
+by the engine and may not work as expected. (Warning treated as error.)
+   at: GDScript::reload (res://scripts/ui/settings.gd:93)
+   GDScript backtrace (most recent call first):
+       [0] test_scene_builds_and_interacts (res://tests/test_era_scene.gd:7)
+       [1] _run_test (res://addons/gut/gut.gd:622)
+       [2] _test_the_scripts (res://addons/gut/gut.gd:835)
+       [3] test_scripts (res://addons/gut/gut.gd:1047)
+       [4] run_tests (res://addons/gut/gui/GutRunner.gd:198)
+       [5] _run_tests (res://addons/gut/cli/gut_cli.gd:239)
+       [6] main (res://addons/gut/cli/gut_cli.gd:297)
+       [7] _init (res://addons/gut/gut_cmdln.gd:39)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/world/era_scene.gd:0)
+   GDScript backtrace (most recent call first):
+       [0] test_scene_builds_and_interacts (res://tests/test_era_scene.gd:7)
+       [1] _run_test (res://addons/gut/gut.gd:622)
+       [2] _test_the_scripts (res://addons/gut/gut.gd:835)
+       [3] test_scripts (res://addons/gut/gut.gd:1047)
+       [4] run_tests (res://addons/gut/gui/GutRunner.gd:198)
+       [5] _run_tests (res://addons/gut/cli/gut_cli.gd:239)
+       [6] main (res://addons/gut/cli/gut_cli.gd:297)
+       [7] _init (res://addons/gut/gut_cmdln.gd:39)
+ERROR: Failed to load script "res://scripts/world/era_scene.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+   GDScript backtrace (most recent call first):
+       [0] test_scene_builds_and_interacts (res://tests/test_era_scene.gd:7)
+       [1] _run_test (res://addons/gut/gut.gd:622)
+       [2] _test_the_scripts (res://addons/gut/gut.gd:835)
+       [3] test_scripts (res://addons/gut/gut.gd:1047)
+       [4] run_tests (res://addons/gut/gui/GutRunner.gd:198)
+       [5] _run_tests (res://addons/gut/cli/gut_cli.gd:239)
+       [6] main (res://addons/gut/cli/gut_cli.gd:297)
+       [7] _init (res://addons/gut/gut_cmdln.gd:39)
+SCRIPT ERROR: Invalid call. Nonexistent function 'new' in base 'GDScript'.
+   at: _build_ui (res://scripts/world/era_scene.gd:229)
+   GDScript backtrace (most recent call first):
+       [0] _build_ui (res://scripts/world/era_scene.gd:229)
+       [1] _ready (res://scripts/world/era_scene.gd:51)
+       [2] add_child_autofree (res://addons/gut/test.gd:2784)
+       [3] test_scene_builds_and_interacts (res://tests/test_era_scene.gd:8)
+       [4] _run_test (res://addons/gut/gut.gd:622)
+       [5] _test_the_scripts (res://addons/gut/gut.gd:835)
+       [6] test_scripts (res://addons/gut/gut.gd:1047)
+       [7] run_tests (res://addons/gut/gui/GutRunner.gd:198)
+       [8] _run_tests (res://addons/gut/cli/gut_cli.gd:239)
+       [9] main (res://addons/gut/cli/gut_cli.gd:297)
+       [10] _init (res://addons/gut/gut_cmdln.gd:39)
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Parse Error: The function signature doesn't match the parent. Parent signature is "show() -> void".
+    [2] <engine-2>Parse Error: The method "show()" overrides a method from native class "CanvasItem". This won't be called by the engine and may not work as expected. (Warning treated as error.)
+    [3] <engine-2>Compile Error: Failed to compile depended scripts.
+    [4] <engine-0>Failed to load script "res://scripts/world/era_scene.gd" with error "Compilation failed".
+    [5] <engine-2>Invalid call. Nonexistent function 'new' in base 'GDScript'.
+      at line 21
+[33m    42 Orphans[0m
+[33m        * [<PanelContainer#83114330123>(dialogue_panel.gd)] + 9
+        * [<PanelContainer#83600869415>(notebook.gd)] + 5
+        * [<PanelContainer#83919636537>(pick_modal.gd)] + 7
+        * [<PanelContainer#84221626443>(pick_modal.gd)] + 7
+        * [<PanelContainer#84523616349>(end_card.gd)] + 3[0m
+[33m42 orphans[0m
+[1m0/1 passed.
+[0m[4m
+
+res://tests/test_offline.gd
+[0m* test_normalize
+* test_intent_accuracy_at_least_80
+    intent accuracy 1.00 (38/38)
+* test_unknown_gets_in_character_deflection
+* test_offline_never_reveals_locked_facts
+* test_router_falls_back_offline_on_bad_remote
+* test_router_rejects_remote_leaking_locked_fact
+* test_router_accepts_valid_remote
+* test_full_case_playable_with_no_backend
+[1m8/8 passed.
+[0m[4m
+
+res://tests/test_prehistoric.gd
+[0m* test_intent_basics
+* test_full_case_playable_with_no_backend
+[1m2/2 passed.
+[0m[4m
+
+res://tests/test_remote.gd
+[0m* test_valid_online_reply_records_lie
+* test_locked_fact_rejected_goes_offline
+* test_foreign_lie_rejected
+* test_empty_remote_goes_offline
+[1m4/4 passed.
+[0m[4m
+
+res://tests/test_sanity.gd
+[0m* test_sanity
+* test_viewport_is_pixel_perfect
+[1m2/2 passed.
+[0m[4m
+
+res://tests/test_ui.gd
+[0m* test_dialogue_thinking_and_typewriter
+SCRIPT ERROR: Invalid call. Nonexistent function 'new' in base 'GDScript'.
+   at: _build_ui (res://scripts/world/era_scene.gd:229)
+   GDScript backtrace (most recent call first):
+       [0] _build_ui (res://scripts/world/era_scene.gd:229)
+       [1] _ready (res://scripts/world/era_scene.gd:51)
+       [2] add_child_autofree (res://addons/gut/test.gd:2784)
+       [3] _scene (res://tests/test_ui.gd:8)
+       [4] test_dialogue_thinking_and_typewriter (res://tests/test_ui.gd:14)
+       [5] _run_test (res://addons/gut/gut.gd:622)
+       [6] _test_the_scripts (res://addons/gut/gut.gd:835)
+ERROR: Condition "!is_inside_tree()" is true.
+   at: grab_focus (scene/gui/control.cpp:3001)
+   GDScript backtrace (most recent call first):
+       [0] open_for (res://scripts/ui/dialogue_panel.gd:75)
+       [1] test_dialogue_thinking_and_typewriter (res://tests/test_ui.gd:15)
+       [2] _scene (res://tests/test_ui.gd:10)
+ERROR: Condition "!is_inside_tree()" is true.
+   at: grab_focus (scene/gui/control.cpp:3001)
+   GDScript backtrace (most recent call first):
+       [0] show_reply (res://scripts/ui/dialogue_panel.gd:112)
+       [1] test_dialogue_thinking_and_typewriter (res://tests/test_ui.gd:20)
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Invalid call. Nonexistent function 'new' in base 'GDScript'.
+    [2] <engine-0>Condition "!is_inside_tree()" is true.
+    [3] <engine-0>Condition "!is_inside_tree()" is true.
+      at line 23
+       [2] _scene (res://tests/test_ui.gd:10)
+[33m    42 Orphans[0m
+[33m        * [<PanelContainer#90815072413>(dialogue_panel.gd)] + 9
+        * [<PanelContainer#91301611705>(notebook.gd)] + 5
+        * [<PanelContainer#91620378827>(pick_modal.gd)] + 7
+        * [<PanelContainer#91922368733>(pick_modal.gd)] + 7
+        * [<PanelContainer#92224358639>(end_card.gd)] + 3[0m
+* test_full_case_via_ui
+SCRIPT ERROR: Invalid call. Nonexistent function 'new' in base 'GDScript'.
+   at: _build_ui (res://scripts/world/era_scene.gd:229)
+   GDScript backtrace (most recent call first):
+       [0] _build_ui (res://scripts/world/era_scene.gd:229)
+       [1] _ready (res://scripts/world/era_scene.gd:51)
+       [2] add_child_autofree (res://addons/gut/test.gd:2784)
+       [3] _scene (res://tests/test_ui.gd:8)
+       [4] test_full_case_via_ui (res://tests/test_ui.gd:27)
+       [5] _run_test (res://addons/gut/gut.gd:622)
+       [6] _test_the_scripts (res://addons/gut/gut.gd:835)
+       [7] _run_test (res://addons/gut/gut.gd:650)
+       [8] test_dialogue_thinking_and_typewriter (res://tests/test_ui.gd:23)
+       [9] _scene (res://tests/test_ui.gd:10)
+[31m    [Failed]:  [0m[0] expected to equal [1]:  
+      at line 38
+[31m    [Failed] [0m
+      at line 41
+[31m    [Failed]:  [0mExpected '≡ƒô£ ╪º┘ä╪¿╪▒╪»┘è╪⌐ ╪º┘ä┘à╪│╪▒┘ê┘é╪⌐
+    
+    ╪º┘ä╪ú╪»┘ä╪⌐:
+    ΓÇó ╪╣╪╕╪º┘à ┘å╪▒╪» ╪╣┘ä┘è┘ç╪º ╪¿┘é╪╣ ╪¡╪¿╪▒ ╪º┘ä┘â╪¬╪¿╪⌐ ╪º┘ä╪ú╪│┘ê╪»
+    ΓÇó ╪▓┘è╪¬ ╪º┘ä┘à╪╡╪º╪¿┘è╪¡ ┘â╪º┘à┘ä ┘ê╪¿╪º┘è┘å ╪Ñ┘å┘ç╪º ┘à╪º╪¬┘ê┘ä┘æ╪╣╪¬╪┤ ╪º┘à╪¿╪º╪▒╪¡
+    
+    ╪ú┘é┘ê╪º┘ä ┘à╪│╪¼┘æ┘ä╪⌐:
+    ΓÇó ╪│┘å┘å┘à┘ê╪¬ ╪º┘ä┘â╪º╪¬╪¿: ┬½╪ú┘å╪º ┘à╪º╪│╪¿╪¬╪┤ ╪«┘è┘à╪¬┘è ┘ä╪¡╪╕╪⌐ ┘ê╪º╪¡╪»╪⌐ ╪╖┘ê┘ä ╪º┘ä┘à╪│╪º┬╗
+    ΓÇó ┘å┘ü╪▒╪¬ ╪«╪º╪»┘à╪⌐ ╪º┘ä┘à╪╣╪¿╪»: ┬½┘â┘å╪¬ ┘ü┘è ╪º┘ä┘à╪╣╪¿╪» ╪¿┘ê┘ä┘æ╪╣ ╪º┘ä┘à╪╡╪º╪¿┘è╪¡ ┘ê┘é╪¬ ╪º┘ä╪║╪▒┘ê╪¿ ┘â┘ä┘ç┬╗
+    
+    ┘à╪╣┘ä┘ê┘à╪º╪¬:' to contain '┘â╪░╪¿ ┘à┘â╪┤┘ê┘ü', match_case=true
+      at line 48
+[31m    [Failed] [0m
+      at line 56
+[31m    [Failed] [0m
+      at line 57
+[31m    [Failed] [0m
+      at line 58
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Invalid call. Nonexistent function 'new' in base 'GDScript'.
+      at line 58
+[33m    138 Orphans[0m
+[33m        * [<PanelContainer#95076485130>(notebook.gd)] + 5
+        * [<PanelContainer#94589946112>(dialogue_panel.gd)] + 9
+        * [<PanelContainer#95395252527>(pick_modal.gd)] + 19
+        * [<PanelContainer#95697242433>(pick_modal.gd)] + 13
+        * [<PanelContainer#95999232339>(end_card.gd)] + 3[0m
+[33m180 orphans[0m
+[1m0/2 passed.
+[0m
+
+
+
+[33m==============================================[0m
+[33m= 190 Orphans[0m
+[33m==============================================[0m
+test_era_scene.gd
+    - test_scene_builds_and_interacts
+[33m        * [<PanelContainer#83114330123>(dialogue_panel.gd)] + 9
+        * [<PanelContainer#83600869415>(notebook.gd)] + 5
+        * [<PanelContainer#83919636537>(pick_modal.gd)] + 7
+        * [<PanelContainer#84221626443>(pick_modal.gd)] + 7
+        * [<PanelContainer#84523616349>(end_card.gd)] + 3[0m
+test_ui.gd
+    - test_dialogue_thinking_and_typewriter
+[33m        * [<PanelContainer#90815072413>(dialogue_panel.gd)] + 9
+        * [<PanelContainer#91301611705>(notebook.gd)] + 5
+        * [<PanelContainer#91620378827>(pick_modal.gd)] + 7
+        * [<PanelContainer#91922368733>(pick_modal.gd)] + 7
+        * [<PanelContainer#92224358639>(end_card.gd)] + 3[0m
+    - test_full_case_via_ui
+[33m        * [<PanelContainer#95076485130>(notebook.gd)] + 5
+        * [<PanelContainer#94589946112>(dialogue_panel.gd)] + 9
+        * [<PanelContainer#95395252527>(pick_modal.gd)] + 13
+        * [<PanelContainer#95697242433>(pick_modal.gd)] + 13
+        * [<PanelContainer#95999232339>(end_card.gd)] + 3[0m
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m[4m
+res://tests/test_era_scene.gd
+[0m- test_scene_builds_and_interacts
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Parse Error: The function signature doesn't match the parent. Parent signature is "show() -> void".
+    [2] <engine-2>Parse Error: The method "show()" overrides a method from native class "CanvasItem". This won't be called by the engine and may not work as expected. (Warning treated as error.)
+    [3] <engine-2>Compile Error: Failed to compile depended scripts.
+    [4] <engine-0>Failed to load script "res://scripts/world/era_scene.gd" with error "Compilation failed".
+    [5] <engine-2>Invalid call. Nonexistent function 'new' in base 'GDScript'.
+          at line 21
+[4m
+res://tests/test_ui.gd
+[0m- test_dialogue_thinking_and_typewriter
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Invalid call. Nonexistent function 'new' in base 'GDScript'.
+    [2] <engine-0>Condition "!is_inside_tree()" is true.
+    [3] <engine-0>Condition "!is_inside_tree()" is true.
+          at line 23
+- test_full_case_via_ui
+[31m    [Failed]:  [0m[0] expected to equal [1]:  
+          at line 38
+[31m    [Failed]:  [0m
+          at line 41
+[31m    [Failed]:  [0mExpected '≡ƒô£ ╪º┘ä╪¿╪▒╪»┘è╪⌐ ╪º┘ä┘à╪│╪▒┘ê┘é╪⌐
+    
+    ╪º┘ä╪ú╪»┘ä╪⌐:
+    ΓÇó ╪╣╪╕╪º┘à ┘å╪▒╪» ╪╣┘ä┘è┘ç╪º ╪¿┘é╪╣ ╪¡╪¿╪▒ ╪º┘ä┘â╪¬╪¿╪⌐ ╪º┘ä╪ú╪│┘ê╪»
+    ΓÇó ╪▓┘è╪¬ ╪º┘ä┘à╪╡╪º╪¿┘è╪¡ ┘â╪º┘à┘ä ┘ê╪¿╪º┘è┘å ╪Ñ┘å┘ç╪º ┘à╪º╪¬┘ê┘ä┘æ╪╣╪¬╪┤ ╪º┘à╪¿╪º╪▒╪¡
+    
+    ╪ú┘é┘ê╪º┘ä ┘à╪│╪¼┘æ┘ä╪⌐:
+    ΓÇó ╪│┘å┘å┘à┘ê╪¬ ╪º┘ä┘â╪º╪¬╪¿: ┬½╪ú┘å╪º ┘à╪º╪│╪¿╪¬╪┤ ╪«┘è┘à╪¬┘è ┘ä╪¡╪╕╪⌐ ┘ê╪º╪¡╪»╪⌐ ╪╖┘ê┘ä ╪º┘ä┘à╪│╪º┬╗
+    ΓÇó ┘å┘ü╪▒╪¬ ╪«╪º╪»┘à╪⌐ ╪º┘ä┘à╪╣╪¿╪»: ┬½┘â┘å╪¬ ┘ü┘è ╪º┘ä┘à╪╣╪¿╪» ╪¿┘ê┘ä┘æ╪╣ ╪º┘ä┘à╪╡╪º╪¿┘è╪¡ ┘ê┘é╪¬ ╪º┘ä╪║╪▒┘ê╪¿ ┘â┘ä┘ç┬╗
+    
+    ┘à╪╣┘ä┘ê┘à╪º╪¬:' to contain '┘â╪░╪¿ ┘à┘â╪┤┘ê┘ü', match_case=true
+          at line 48
+[31m    [Failed]:  [0m
+          at line 56
+[31m    [Failed]:  [0m
+          at line 57
+[31m    [Failed]:  [0m
+          at line 58
+[31m    [Failed]:  [0mUnexpected Errors:
+    [1] <engine-2>Invalid call. Nonexistent function 'new' in base 'GDScript'.
+          at line 58
+
+Totals
+------
+Scripts               7
+Tests                26
+Passing Tests        23
+Failing Tests         3
+Asserts           85/94
+Orphans             190
+Time              1.002s
+
+
+[31m---- 3 failing tests ----
+[0mGUT 9.7.1:  https://github.com/bitwes/Gut/releases/tag/v9.7.1 is now available!
+
+ERROR: 4 RID allocations of type 'N16RendererViewport8ViewportE' were leaked at exit.
+ERROR: 6 RID allocations of type 'PN13RendererDummy14TextureStorage12DummyTextureE' were leaked at exit.
+ERROR: 139 RID allocations of type 'PN18TextServerAdvanced22ShapedTextDataAdvancedE' were leaked at exit.
+ERROR: 1 RID allocations of type 'PN18TextServerAdvanced12FontAdvancedE' were leaked at exit.
+ERROR: 19 RID allocations of type 'PN13RichTextLabel4ItemE' were leaked at exit.
+WARNING: 4 RIDs of type "Canvas" were leaked.
+   at: _free_rids (servers/rendering/renderer_canvas_cull.cpp:2735)
+WARNING: 169 RIDs of type "CanvasItem" were leaked.
+   at: _free_rids (servers/rendering/renderer_canvas_cull.cpp:2735)
+WARNING: 515 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 5 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

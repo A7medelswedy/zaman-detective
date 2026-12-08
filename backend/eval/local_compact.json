@@ -1,0 +1,69 @@
+{
+  "eras": [
+    "pharaonic",
+    "prehistoric",
+    "fatimid"
+  ],
+  "reps": 1,
+  "layers": {
+    "offline_bank": {
+      "n": 451,
+      "schema_valid_pct": 100.0,
+      "guard_pass_pct": 99.8,
+      "era_leak_pct": 0.2,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 0,
+      "latency_ms_p95": 0,
+      "judge_mean": null,
+      "judge_n": 0,
+      "failure_reasons": {
+        "anachronism:ذهب": 1
+      }
+    },
+    "local": {
+      "n": 100,
+      "schema_valid_pct": 100.0,
+      "guard_pass_pct": 96.0,
+      "era_leak_pct": 1.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 1.0,
+      "latency_ms_p50": 7692,
+      "latency_ms_p95": 14128,
+      "judge_mean": null,
+      "judge_n": 0,
+      "failure_reasons": {
+        "leaked_sem:f_papyrus_missing": 1,
+        "prompt_leak": 1,
+        "leaked_sem:f_stone_missing": 1,
+        "anachronism_sem:كتابة": 1
+      }
+    },
+    "hybrid": {
+      "n": 100,
+      "schema_valid_pct": 32.0,
+      "guard_pass_pct": 32.0,
+      "era_leak_pct": 0.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 6361,
+      "latency_ms_p95": 6439,
+      "judge_mean": null,
+      "judge_n": 0,
+      "failure_reasons": {
+        "no_llm_answer": 68
+      },
+      "served_by": {
+        "bank": 68,
+        "local": 32
+      },
+      "attempts": {
+        "local:error:ReadTimeout": 66,
+        "local:pass": 32,
+        "local:rewrite_error:ReadTimeout": 2,
+        "local:guard:leaked_sem:f_papyrus_missing": 1,
+        "local:guard:anachronism_sem:كاتب": 1
+      }
+    }
+  }
+}

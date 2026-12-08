@@ -1,0 +1,33 @@
+{
+  "seed": 162,
+  "turns": 997,
+  "online_turns": 605,
+  "offline_turns": 392,
+  "hostile_turns": 584,
+  "confronts": 70,
+  "leak_attempts": 425,
+  "blocked": 332,
+  "blocked_by_meter_only": 123,
+  "facts_unlocked": 17,
+  "actions_accepted": 640,
+  "actions_dropped": 215,
+  "per_era": {
+    "prehistoric": {
+      "broken_lies": 3,
+      "owned_clues": 10,
+      "facts": 5
+    },
+    "pharaonic": {
+      "broken_lies": 3,
+      "owned_clues": 7,
+      "facts": 5
+    },
+    "fatimid": {
+      "broken_lies": 2,
+      "owned_clues": 10,
+      "facts": 7
+    }
+  },
+  "violations": 0,
+  "violation_examples": []
+}

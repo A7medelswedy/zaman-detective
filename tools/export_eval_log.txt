@@ -1,0 +1,15 @@
+export_and_eval run: 2026-12-04
+model: models/zaman-npc-1p5b-v2-q8_0.gguf
+
+judge_dump result (backend/eval/local_v2.jsonl):
+  n:                100
+  guard_pass:       100
+  foreign_script:   0
+  modern_word:      0
+  judge_passed_mean: 3.67
+  judge_passed_n:   100
+  judge_all_mean:   3.67
+  judge_all_n:      100
+
+vs v1 baseline: judge_mean was 1.97 → v2 is +1.70 (+86%)
+Decision: v2 model is ACTIVE in start_stack.ps1 (line 12, already set to zaman-npc-1p5b-v2-q8_0.gguf)

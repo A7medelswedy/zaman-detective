@@ -1,0 +1,57 @@
+{
+  "frame_max_ms": 23.6,
+  "frame_p99_ms": 8.0,
+  "frames": 8736,
+  "frames_over_50ms": 0,
+  "music_gap_worst_ms": 0.0,
+  "notes": [
+    "missing music/sfx/voice requested; voice started=false; music still playing=true"
+  ],
+  "ok": true,
+  "online_after_probe": true,
+  "playable": true,
+  "popups": [],
+  "row": "missing_audio",
+  "slot_summaries": [
+    "خانة 1: 1 من 3 شظايا",
+    "خانة 2: فاضية",
+    "خانة 3: فاضية"
+  ],
+  "sounds": [
+    "music:chaos_missing_track=playing"
+  ],
+  "total_s": 65.719,
+  "ttf_max_ms": 2091,
+  "turns": [
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "إيه اللي حصل هنا بالظبط؟",
+      "say": "يا سيدي، لا تسألني، فأنا مجرد عامل بسيط يخشى غضب الآلهة. وقت",
+      "source": "online",
+      "ttf_ms": 1547
+    },
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "إنت كنت فين ساعة ما الحاجة اختفت؟",
+      "say": "كنت أحمل الحجارة الثقيلة قرب الخيمة، يا سيدي. حين غربت الشمس",
+      "source": "online",
+      "ttf_ms": 1725
+    },
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "شفت حد غريب؟",
+      "say": "لم أرَ أحداً يا سيدي، فالخوف تملكني حين رأيت أن مصابيح المعب",
+      "source": "online",
+      "ttf_ms": 2091
+    }
+  ],
+  "visible_errors": [],
+  "voice_overlap_ms": 0.0,
+  "window_s": 60.0
+}

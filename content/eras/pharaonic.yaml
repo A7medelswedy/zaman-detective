@@ -1,0 +1,915 @@
+# Reference era file. Copy this structure for every new era (see the add-era skill).
+meta:
+  id: pharaonic
+  name_ar: "مصر الفرعونية — الدولة القديمة"
+  year_label: "حوالي ٢٥٠٠ قبل الميلاد — الجيزة"
+  order: 2
+  palette: ["#d9a441", "#c2a477", "#1f4e8c", "#f3e6c4"]
+  music: "pharaonic_theme"   # placeholder key
+
+belief_frame: >
+  الناس بيفسّروا أي حاجة غريبة على إنها من فعل الآلهة أو السحر أو اللعنات.
+  الفرعون ابن الإله، والنيل مصدر الحياة، والكهنة هم أهل العلم.
+  الكتابة الهيروغليفية مقدسة والكتبة ليهم مكانة عالية.
+
+register: >
+  عربي رسمي فيه وقار، بيذكر الآلهة (رع، ماعت، أوزير) والنيل والفرعون.
+  جمل متوسطة الطول، فيها احترام للطبقات. الشخصيات بتفهم العامية المصرية بتاعة اللاعب
+  بس بترد بأسلوب عصرها.
+
+forbidden_concepts:   # normalized-Arabic matching in guards + validator
+  - كهرباء
+  - موبايل
+  - تليفون
+  - انترنت
+  - عربية
+  - طيارة
+  - مسجد
+  - كنيسة
+  - إسلام
+  - مسيحية
+  - ورق بنكنوت
+  - بندقية
+  - كمبيوتر
+
+map:
+  scene: res://scenes/eras/pharaonic.tscn
+  grid: 12
+  start: workers_fire
+  slots: [dawn, morning, noon, afternoon, dusk]
+  clock:
+    start: 360
+    slot_starts: [360, 480, 660, 810, 960]
+    costs: {travel: 30, talk: 10, examine: 10, confront: 15}
+    deadline: {at: 1080, flag: 'pharaonic:deadline_missed', text_ar: الليل نزل والمجرم لمّ حاجته وهرب مع القافلة.
+        اتأخرت، والناس هتفتكر إن العدالة جت متأخرة.}
+  locations:
+  - id: workers_fire
+    name_ar: نار العمال
+    map_pos: [0.45, 0.62]
+    spawn: [5, 9]
+    view:
+      backdrop: backdrop_workers_fire
+      exits:
+        nile_dock: [0.47, 0.93]
+        pyramid_ramp: [0.95, 0.61]
+        scribe_tent: [0.05, 0.61]
+      npcs:
+        bata: [0.33, 0.78]
+        hori: [0.74, 0.78]
+        meryt: [0.67, 0.81]
+        senenmut: [0.67, 0.6]
+      objects:
+        o_forger_papyrus: [0.58, 0.7]
+        o_dice: [0.26, 0.81]
+    blocked_cells:
+    - [6, 6]
+    - [6, 5]
+    - [5, 6]
+    props:
+    - cell: [6, 6]
+      scale: [2, 3]
+    object_cells:
+      o_forger_papyrus: [7, 7]
+      o_dice: [2, 9]
+    npc_cells:
+      bata: [3, 8]
+      senenmut: [8, 3]
+      hori: [9, 8]
+      meryt: [8, 9]
+    exits:
+    - cell: [0, 5]
+      to: scribe_tent
+    - cell: [11, 5]
+      to: pyramid_ramp
+    - cell: [5, 11]
+      to: nile_dock
+  - id: scribe_tent
+    name_ar: خيمة الكاتب
+    map_pos: [0.1, 0.45]
+    spawn: [6, 9]
+    view:
+      backdrop: backdrop_scribe_tent
+      exits:
+        temple_corner: [0.53, 0.3]
+        workers_fire: [0.95, 0.64]
+      npcs:
+        senenmut: [0.33, 0.6]
+      objects:
+        o_footprints: [0.74, 0.6]
+        o_ledger: [0.26, 0.78]
+        o_tally_copy: [0.5, 0.82]
+    blocked_cells:
+    - [4, 4]
+    - [5, 4]
+    - [4, 5]
+    props:
+    - cell: [4, 4]
+      scale: [2, 2]
+    object_cells:
+      o_ledger: [2, 8]
+      o_footprints: [9, 3]
+      o_tally_copy: [7, 9]
+    npc_cells:
+      senenmut: [3, 3]
+    exits:
+    - cell: [11, 6]
+      to: workers_fire
+    - cell: [6, 0]
+      to: temple_corner
+  - id: pyramid_ramp
+    name_ar: منحدر الهرم
+    map_pos: [0.85, 0.55]
+    spawn: [2, 5]
+    view:
+      backdrop: backdrop_pyramid_ramp
+      exits:
+        temple_corner: [0.72, 0.3]
+        workers_fire: [0.05, 0.64]
+      npcs:
+        bata: [0.67, 0.6]
+        hori: [0.4, 0.6]
+        ptahmose: [0.74, 0.85]
+      objects:
+        o_gold: [0.33, 0.81]
+        o_quarry: [0.74, 0.81]
+        o_sledge_tracks: [0.55, 0.86]
+        o_hidden_blocks: [0.2, 0.7]
+        o_old_tools: [0.45, 0.45]
+    blocked_cells:
+    - [6, 6]
+    - [7, 6]
+    - [6, 7]
+    props:
+    - cell: [6, 6]
+      scale: [2, 3]
+    object_cells:
+      o_gold: [3, 9]
+      o_quarry: [9, 9]
+      o_sledge_tracks: [9, 6]
+      o_hidden_blocks: [1, 2]
+      o_old_tools: [5, 4]
+    npc_cells:
+      bata: [8, 3]
+      hori: [4, 3]
+      ptahmose: [9, 10]
+    exits:
+    - cell: [0, 6]
+      to: workers_fire
+    - cell: [9, 0]
+      to: temple_corner
+  - id: temple_corner
+    name_ar: ركن المعبد
+    map_pos: [0.5, 0.0]
+    spawn: [5, 9]
+    view:
+      backdrop: backdrop_temple_corner
+      exits:
+        pyramid_ramp: [0.95, 0.61]
+        scribe_tent: [0.05, 0.61]
+      npcs:
+        khenti: [0.33, 0.74]
+        neferet: [0.67, 0.6]
+      objects:
+        o_debt: [0.81, 0.78]
+        o_lamps: [0.74, 0.57]
+        o_seal: [0.26, 0.81]
+        o_west_seal: [0.5, 0.45]
+        o_rota_ledger: [0.62, 0.78]
+        o_bribe_hoard: [0.15, 0.62]
+    blocked_cells:
+    - [5, 5]
+    - [6, 5]
+    props:
+    - cell: [5, 5]
+      scale: [3, 2]
+    object_cells:
+      o_lamps: [9, 2]
+      o_seal: [2, 9]
+      o_debt: [10, 8]
+      o_west_seal: [4, 7]
+      o_rota_ledger: [7, 8]
+      o_bribe_hoard: [9, 8]
+    npc_cells:
+      neferet: [8, 3]
+      khenti: [3, 7]
+    exits:
+    - cell: [0, 5]
+      to: scribe_tent
+    - cell: [11, 5]
+      to: pyramid_ramp
+  - id: nile_dock
+    name_ar: رصيف النيل
+    map_pos: [0.45, 1.0]
+    spawn: [5, 2]
+    view:
+      backdrop: backdrop_nile_dock
+      exits:
+        workers_fire: [0.47, 0.3]
+      npcs:
+        bata: [0.33, 0.78]
+        meryt: [0.26, 0.6]
+        neferet: [0.67, 0.74]
+        ptahmose: [0.74, 0.64]
+      objects:
+        o_jar: [0.81, 0.81]
+        o_manifest: [0.26, 0.81]
+        o_boat_rope: [0.52, 0.84]
+        o_buyer_mark: [0.5, 0.62]
+    blocked_cells:
+    - [3, 6]
+    - [4, 6]
+    props:
+    - cell: [3, 6]
+      scale: [2, 1]
+    object_cells:
+      o_manifest: [2, 9]
+      o_jar: [10, 9]
+      o_boat_rope: [6, 9]
+      o_buyer_mark: [6, 3]
+    npc_cells:
+      neferet: [8, 7]
+      bata: [3, 8]
+      meryt: [2, 3]
+      ptahmose: [9, 4]
+    exits:
+    - cell: [5, 0]
+      to: workers_fire
+  schedule:
+    senenmut: {default: scribe_tent, afternoon: workers_fire, dusk: workers_fire}
+    neferet: {default: temple_corner, noon: nile_dock}
+    bata: {default: workers_fire, morning: pyramid_ramp, noon: pyramid_ramp, dusk: nile_dock}
+    hori: {default: pyramid_ramp, dawn: workers_fire, dusk: workers_fire}
+    meryt: {default: nile_dock, morning: workers_fire}
+    khenti: {default: temple_corner}
+    ptahmose: {default: nile_dock, afternoon: pyramid_ramp}
+
+objects:
+- {id: o_forger_papyrus, name_ar: بردية مرمية جنب نار العمال, area: workers_fire, gives_clue: c_forger_ink}   # V19 Forger trace, found by hand
+- {id: o_tally_copy, name_ar: لوح العدّ الأصلي, area: scribe_tent, gives_clue: c_tally_gap}
+- {id: o_boat_rope, name_ar: حبل المركب التالت, area: nile_dock, gives_clue: c_white_dust}
+- {id: o_sledge_tracks, name_ar: آثار زلاجة تقيلة, area: pyramid_ramp, gives_clue: c_sledge_tracks}
+- {id: o_hidden_blocks, name_ar: كومة حجر تحت حصير, area: pyramid_ramp, gives_clue: c_hidden_blocks}
+- {id: o_buyer_mark, name_ar: لوح خشب عليه ختم, area: nile_dock, gives_clue: c_stone_mark}
+- {id: o_dice, name_ar: عظام نرد جنب نار العمال, area: workers_fire, gives_clue: c_dice}
+- {id: o_lamps, name_ar: مصابيح المعبد, area: temple_corner, gives_clue: c_lamp_oil}
+- {id: o_seal, name_ar: ختم طين مكسور, area: temple_corner, gives_clue: c_steward_seal}
+- {id: o_ledger, name_ar: سجل الكاتب اليومي, area: scribe_tent, gives_clue: c_ledger_tally}
+- {id: o_footprints, name_ar: آثار صندل على الأرض, area: scribe_tent, gives_clue: c_tent_footprints}
+- {id: o_gold, name_ar: كيس ذهب تحت لفة حبل, area: pyramid_ramp, gives_clue: c_hori_gold}
+- {id: o_quarry, name_ar: لوح حصة المحجر, area: pyramid_ramp, gives_clue: c_quarry_tally}
+- {id: o_debt, name_ar: لوح دين من الطين, area: temple_corner, gives_clue: c_debt_tablet}
+- {id: o_manifest, name_ar: قائمة حمولة المركب, area: nile_dock, gives_clue: c_manifest}
+- {id: o_jar, name_ar: جرّة زيت مكسورة, area: nile_dock, gives_clue: c_jar}
+- {id: o_west_seal, name_ar: ختم الغرفة الغربية المكسور, area: temple_corner, gives_clue: c_seal_broken}
+- {id: o_rota_ledger, name_ar: دفتر ورديات الحراسة, area: temple_corner, gives_clue: c_rota_gap}
+- {id: o_bribe_hoard, name_ar: صرة ذهب مخبية, area: temple_corner, gives_clue: c_bribe_gold}
+- {id: o_old_tools, name_ar: عدة نحاس قديمة متربة, area: pyramid_ramp, gives_clue: c_old_tools}
+
+npc_archetypes:   # used by the CaseGenerator to build new cases
+  - {role: scribe, traits: [proud, precise], typical_secret: "minor vice or neglect of duty"}
+  - {role: temple_attendant, traits: [calm, pious], typical_secret: "secret debt or family duty"}
+  - {role: young_worker, traits: [honest, fearful], typical_secret: "saw something, afraid to speak"}
+  - {role: overseer, traits: [harsh, ambitious], typical_secret: "takes bribes"}
+
+fallback_case:
+  era: pharaonic
+  showcase: true   # V3.3: full case (6-8 npcs, 12+ clues, 2 red herrings)
+  title: "البردية المسروقة"
+  premise: >
+    بردية مقدسة فيها رسومات الهرم اختفت من خيمة الكاتب سننموت عند الغروب،
+    والمفتش الملكي جاي بكرة الصبح. لو البردية مارجعتش، الكاتب هيتعاقب.
+  culprit_id: neferet
+  motive_id: "سداد دين أخوها"
+  motive_options: ["الطمع في الذهب", "سداد دين أخوها", "الانتقام من الكاتب", "الخوف من الكهنة"]
+
+  facts:
+    - {id: f_papyrus_missing, era: pharaonic, text: "البردية اختفت من خيمة الكاتب وقت الغروب"}
+    - {id: f_scribe_absent, era: pharaonic, text: "سننموت ساب خيمته وقت الغروب وراح يلعب نرد مع العمال"}
+    - {id: f_woman_near_tent, era: pharaonic, text: "باتا شاف ست لابسة كتان المعبد جنب خيمة الكاتب وقت الغروب"}
+    - {id: f_lamps_unlit, era: pharaonic, text: "مصابيح المعبد ماتولّعتش وقت الغروب زي العادة"}
+    - {id: f_neferet_took, era: pharaonic, text: "نفرت خدت البردية عشان تبيعها لوكيل نبيل منافس"}
+    - {id: f_brother_debt, era: pharaonic, text: "أخو نفرت عليه دين كبير، والوكيل وعدها يسدّه"}
+    - {id: f_hori_bribe, era: pharaonic, text: "حوري أخد ذهب من الوكيل عشان يأخّر شحنة حجر، ومالوش علاقة بالبردية"}
+    - {id: f_ptah_hired, era: pharaonic, text: "بتاح موسى هو اللي كلّف نفرت تسرق البردية وسلّمها له على الرصيف"}
+    - {id: f_handoff_dock, era: pharaonic, text: "مريت شافت نفرت بتسلّم لفّة بردي لبحّار الوكيل على الرصيف وقت الغروب"}
+    - {id: f_khenti_neglect, era: pharaonic, text: "الكاهن الأكبر ماراجعش المصابيح الليلة دي وسابها على نفرت لوحدها"}
+    - {id: f_rota_duty, era: pharaonic, text: "جدول المعبد كان مكلّف نفرت بتولية المصابيح وقت الغروب"}
+
+  lies:
+    - {id: l_senenmut_never_left, npc_id: senenmut, kind: protective,
+       false_statement: "أنا ماسبتش خيمتي لحظة واحدة طول المسا", hides_fact: f_scribe_absent}
+    - {id: l_neferet_in_temple, npc_id: neferet, kind: guilty,
+       false_statement: "كنت في المعبد بولّع المصابيح وقت الغروب كله", hides_fact: f_neferet_took}
+    - {id: l_hori_at_quarry, npc_id: hori, kind: protective,
+       false_statement: "كنت في المحجر طول اليوم أراقب قطع الحجر، ماحدش شافني بعيد", hides_fact: f_hori_bribe}
+    - {id: l_ptah_never_here, npc_id: ptahmose, kind: protective,
+       false_statement: "مادخلتش الجيزة قبل كده، ومااعرفش خادمة المعبد دي", hides_fact: f_ptah_hired}
+    - {id: l_khenti_all_lit, npc_id: khenti, kind: protective,
+       false_statement: "كل المصابيح اتولّعت في ميعادها، أنا بنفسي راجعتها", hides_fact: f_khenti_neglect}
+
+  clues:
+    - {id: c_forger_ink, source: object, red_herring: true, location_or_npc: o_forger_papyrus,
+       text: "على حافة بردية مرمية جنب النار سطر صغير بحبر، ولقب لسه هييجي بعد ألف سنة. نفس الإيد اللي نحتت علامة الحجر. مين محتاج التزوير ده؟", contradicts: [], requires: []}
+    - {id: c_dice, source: object, location_or_npc: o_dice,
+       text: "عظام نرد عليها بقع حبر الكتبة الأسود", contradicts: [l_senenmut_never_left], requires: []}
+    - {id: c_lamp_oil, source: object, location_or_npc: o_lamps,
+       text: "زيت المصابيح كامل وباين إنها ماتولّعتش امبارح", contradicts: [l_neferet_in_temple, l_khenti_all_lit], requires: []}
+    - {id: c_bata_testimony, source: npc, location_or_npc: bata,
+       text: "باتا: شفت ست لابسة كتان المعبد خارجة من خيمة الكاتب", contradicts: [l_neferet_in_temple],
+       requires: ["lie_broken:l_senenmut_never_left"]}
+    - {id: c_steward_seal, source: object, location_or_npc: o_seal,
+       text: "ختم طين بعلامة وكيل النبيل المنافس، مرمي ورا المعبد", contradicts: [l_ptah_never_here],
+       requires: ["lie_broken:l_neferet_in_temple"]}
+    - {id: c_ledger_tally, source: object, location_or_npc: o_ledger,
+       text: "سجل الكاتب: البردية اتراجعت آخر مرة وقت الضهر، وبعدها مافيش أي تسجيل", contradicts: [], requires: []}
+    - {id: c_tent_footprints, source: object, location_or_npc: o_footprints,
+       text: "آثار صندل صغير بطين المعبد الأحمر جوه خيمة الكاتب", contradicts: [], requires: [c_dice]}
+    - {id: c_hori_gold, source: object, location_or_npc: o_gold, red_herring: true,
+       text: "كيس ذهب مخبّي تحت حبل رئيس العمال حوري", contradicts: [], requires: []}
+    - {id: c_quarry_tally, source: object, location_or_npc: o_quarry,
+       text: "لوح المحجر مافيهوش اسم حوري النهارده خالص", contradicts: [l_hori_at_quarry], requires: []}
+    - {id: c_hori_bribe_admit, source: npc, location_or_npc: hori,
+       text: "حوري: أيوه خدت ذهب عشان أأخّر شحنة حجر، بس بحق ماعت ما لمست البردية", contradicts: [],
+       requires: ["lie_broken:l_hori_at_quarry"]}
+    - {id: c_jar, source: object, location_or_npc: o_jar, red_herring: true,
+       text: "جرّة زيت مكسورة بعلامة مخزن الكهنة على الرصيف، شكلها اتكسرت من أيام", contradicts: [], requires: []}
+    # V19 evidence behind dialogue: the lock is data (trust>=2), the wording is the LLM's.
+    # Be kind to Meryt (polite turns) or arrive with the fire legend (echo: +2 trust) to hear it.
+    - {id: c_meryt_testimony, source: npc, location_or_npc: meryt,
+       text: "مريت: شفت نفرت بتسلّم لفّة بردي لبحّار غريب عند الرصيف", contradicts: [],
+       requires: ["lie_broken:l_neferet_in_temple", "trust>=2"]}
+    - {id: c_khenti_rota, source: npc, location_or_npc: khenti,
+       text: "الكاهن الأكبر: جدول المعبد مكلّف نفرت بالمصابيح، وأنا ماراجعتش وراها", contradicts: [l_neferet_in_temple],
+       requires: ["lie_broken:l_khenti_all_lit"]}
+    - {id: c_manifest, source: object, location_or_npc: o_manifest,
+       text: "قائمة حمولة مركب الوكيل المنافس: لفّة بردي واحدة اتشحنت وقت الغروب", contradicts: [l_ptah_never_here],
+       requires: [c_meryt_testimony]}
+    - {id: c_debt_tablet, source: object, location_or_npc: o_debt,
+       text: "لوح طين: دين كبير على أخو نفرت لصالح تاجر تحت حماية الوكيل", contradicts: [],
+       requires: ["lie_broken:l_neferet_in_temple"]}
+
+  npcs:
+    - id: senenmut
+      name: "سننموت الكاتب"
+      role: scribe
+      persona: "كاتب فخور ودقيق، بيتكلم ببطء وبيحب يستعرض علمه. بيتوتر لما حد يشكك في أمانته."
+      knows: [f_papyrus_missing, f_scribe_absent]
+      secret: f_scribe_absent
+      lies: [l_senenmut_never_left]
+      reveal_conditions:
+        f_papyrus_missing: always
+        f_scribe_absent: "after_lie_broken:l_senenmut_never_left"
+    - id: neferet
+      name: "نفرت خادمة المعبد"
+      role: temple_attendant
+      persona: "هادية ومتدينة، صوتها واطي، بتستشهد بماعت ربة العدل. تحت الهدوء ده خوف على أخوها."
+      knows: [f_neferet_took, f_brother_debt]
+      secret: f_neferet_took
+      lies: [l_neferet_in_temple]
+      reveal_conditions:
+        f_neferet_took: "after_lie_broken:l_neferet_in_temple"
+        f_brother_debt: "after_lie_broken:l_neferet_in_temple"
+    - id: bata
+      name: "باتا العامل الصغير"
+      role: young_worker
+      persona: "ولد صغير بيشتغل في نقل الحجارة، أمين بس خايف جداً من الكبار. بيتكلم بجمل قصيرة."
+      knows: [f_woman_near_tent, f_lamps_unlit]
+      secret: null
+      lies: []
+      reveal_conditions:
+        f_lamps_unlit: always
+        f_woman_near_tent: "after_lie_broken:l_senenmut_never_left"
+    - id: hori
+      name: "حوري رئيس العمال"
+      role: overseer
+      persona: "رجل ضخم خشن الصوت وطموح، بيحب يأمر ويكره الأسئلة. بيخبّي رشوة أخدها ومتوتر إن حد يعرف."
+      knows: [f_hori_bribe]
+      secret: f_hori_bribe
+      lies: [l_hori_at_quarry]
+      reveal_conditions:
+        f_hori_bribe: "after_lie_broken:l_hori_at_quarry"
+    - id: meryt
+      name: "مريت بائعة الخبز والجعة"
+      role: vendor
+      persona: "ست كبيرة طيبة وفضولية، بتعرف كل حاجة عن الرصيف والعمال. بتحب الكلام بس بتخاف من المشاكل مع الكبار."
+      knows: [f_handoff_dock]
+      secret: null
+      lies: []
+      reveal_conditions:
+        f_handoff_dock: "after_lie_broken:l_neferet_in_temple"
+    - id: khenti
+      name: "خنتي الكاهن الأكبر"
+      role: high_priest
+      persona: "كاهن مهيب وبطيء الكلام، شايف نفسه حارس ماعت. مغرور بسمعته ومش عايز حد يعرف إنه قصّر في واجبه."
+      knows: [f_khenti_neglect, f_rota_duty]
+      secret: f_khenti_neglect
+      lies: [l_khenti_all_lit]
+      reveal_conditions:
+        f_rota_duty: always
+        f_khenti_neglect: "after_lie_broken:l_khenti_all_lit"
+    - id: ptahmose
+      name: "بتاح موسى وكيل النبيل"
+      role: rival_steward
+      persona: "وكيل أنيق ومجامل بابتسامة باردة، بيتكلم بلباقة وبينكر أي صلة له بالجيزة. ذكي وبيستغل ضعف الناس."
+      knows: [f_ptah_hired]
+      secret: f_ptah_hired
+      lies: [l_ptah_never_here]
+      reveal_conditions:
+        f_ptah_hired: "after_lie_broken:l_ptah_never_here"
+
+  trial:   # V3.2: deterministic court (CourtEngine). Code rules; the LLM only voices.
+    court_ar: "محكمة الوزير"
+    law_ar: "قانون ماعت: الشهادة لازم تتحلّف، والدليل المأخود من أرض مقدسة بدون إذن مايتقبلش"
+    charge: {accused_id: neferet, offense_ar: "سرقة البردية المقدسة"}
+    procedure:   # an action's step may only start after its requires are done
+      - {id: open, text_ar: "افتتاح الجلسة وتلاوة التهمة", requires: []}
+      - {id: oath, text_ar: "حلف اليمين أمام ماعت", requires: [open]}
+      - {id: evidence, text_ar: "عرض الأدلة", requires: [open]}
+      - {id: argument, text_ar: "المرافعة", requires: [evidence]}
+    elements:    # conviction needs every element proven by admissible evidence (any one listed clue proves it)
+      - {id: e_false_alibi, text_ar: "المتهمة كدبت في مكانها وقت الغروب", proven_by: [c_lamp_oil, c_khenti_rota]}
+      - {id: e_at_scene, text_ar: "المتهمة كانت عند خيمة الكاتب", proven_by: [c_bata_testimony, c_meryt_testimony, c_tent_footprints]}
+    max_strikes: 3
+    statements:   # V3.8: cross-examination of the accused. Press = ask more; present a clue to break it.
+      - id: s1_alibi
+        witness: neferet
+        element: e_false_alibi
+        text_ar: "كنت في المعبد طول وقت الغروب، بجهّز المصابيح مع الخدم."
+        press_ar: "كل المصابيح؟ لوحدك؟ وإيه اللي خلّاكي تفتكري الوقت بالظبط؟"
+        contradicted_by: [c_lamp_oil, c_khenti_rota]
+        broken_ar: "اعتراض! جدول المعبد والزيت بيقولوا إنك ما كنتيش هناك."
+      - id: s2_tent
+        witness: neferet
+        element: e_at_scene
+        text_ar: "عمري ما قربت من خيمة الكاتب، ولا عرفت مكانها."
+        press_ar: "ما قربتيش ولا مرة؟ ولا حتى بالنهار؟"
+        contradicted_by: [c_tent_footprints, c_bata_testimony, c_meryt_testimony]
+        broken_ar: "اعتراض! آثار الصندل والشهود بيقولوا إنك كنتي عند الخيمة."
+    evidence_rules:
+      - {clue: c_bata_testimony, needs_oath: bata, reason_ar: "شهادة باتا لازم تتحلّف الأول قدام ماعت"}
+      - {clue: c_meryt_testimony, needs_oath: meryt, reason_ar: "شهادة مريت لازم تتحلّف الأول قدام ماعت"}
+      - {clue: c_steward_seal, inadmissible: true, reason_ar: "الختم اتلقط من أرض المعبد المقدسة بدون إذن الكاهن الأكبر"}
+      - {clue: c_manifest, inadmissible: true, reason_ar: "القائمة اتاخدت من مركب بدون أمر من الوزير"}
+    loopholes:   # legal technicalities: whoever holds the required clues can argue them for dismissal
+      - {id: l_sacred_jurisdiction, requires_clues: [c_steward_seal],
+         text_ar: "الختم بيثبت إن الوكيل المنافس هو اللي دبّر السرقة، والتحقيق في أرض المعبد من اختصاص الكهنة مش المحكمة. القضية اتحوّلت.",
+         fail_ar: "ماعندكش دليل يثبت اختصاص الكهنة"}
+      - {id: l_unsworn_complaint, requires_clues: [c_dice],
+         text_ar: "الكاتب اشتكى وهو ساب خيمته ويلعب نرد؛ شكواه باطلة لأنه خالف واجبه. القضية اتشطبت.",
+         fail_ar: "ماعندكش دليل إن الكاتب ساب مكانه"}
+      - {id: l_ledger_gap, requires_clues: [c_ledger_tally],
+         text_ar: "سجل الكاتب مافيهوش أي تسجيل للبردية بعد الضهر؛ مافيش إثبات إنها كانت لسه في الخيمة وقت الغروب. القضية اتشطبت لعدم كفاية الإثبات.",
+         fail_ar: "ماعندكش السجل اللي يثبت الفجوة"}
+      - {id: l_priest_neglect, requires_clues: [c_khenti_rota, c_lamp_oil],
+         text_ar: "الكاهن الأكبر أهمل المراجعة وسلّم المصابيح لخادمة واحدة؛ المسؤولية على الكهنة مش على الخادمة. القضية اتحوّلت للمجمع الكهنوتي.",
+         fail_ar: "محتاج جدول المعبد والزيت الكامل مع بعض"}
+
+world_changes:
+- when: prehistoric:taught_fire
+  location: workers_fire
+  kind: prop
+  cell: [5, 5]
+  scale: [1, 1]
+  color: e0782a
+- when: prehistoric:taught_fire
+  location: workers_fire
+  kind: sign
+  cell: [5, 5]
+  text: نار الأجداد — هدية الغريب
+- when: prehistoric:shamed_culprit
+  location: scribe_tent
+  kind: sign
+  cell: [8, 8]
+  text: احذر الغريب اللي بيجيب العار
+- when: solved:prehistoric
+  location: temple_corner
+  kind: prop
+  cell: [3, 3]
+  scale: [1, 2]
+  color: 9a8f78
+- when: solved:prehistoric
+  location: temple_corner
+  kind: sign
+  cell: [3, 3]
+  text: حجر قديم منقوش بنار القبيلة
+- when: solved:pharaonic
+  location: temple_corner
+  kind: sign
+  cell: [8, 6]
+  text: المصابيح اتولّعت من تاني
+- when: solved:pharaonic
+  location: scribe_tent
+  kind: prop
+  cell: [9, 9]
+  scale: [1, 1]
+  color: e8d9a0
+- when: side_pre_paint
+  location: temple_corner
+  kind: prop
+  cell: [6, 4]
+  scale: [1, 1]
+  color: b8542e
+- when: side_pre_paint
+  location: temple_corner
+  kind: sign
+  cell: [6, 4]
+  text: حجر منقوش بالمغرة — عادة من زمن الأجداد الأول
+- when: side_pre_trap
+  location: pyramid_ramp
+  kind: sign
+  cell: [7, 3]
+  text: 'عائلة الحراسة: أجدادنا علّموا الفخاخ على حدود الوادي'
+
+echo_hooks:
+- when: prehistoric:taught_fire
+  effects:
+  - {type: legend, npc: neferet, text_seed: الكهنة بيحكوا عن غريب طلع من النهر من زمان وادّى أجدادنا سر النار}
+  - {type: trust, npc: bata, delta: 1}
+  - {type: trust, npc: meryt, delta: 2}   # V19: the fire legend opens Meryt's testimony (c_meryt_testimony needs trust>=2)
+  - {type: flag, flag: 'echo:fire_legend'}
+- when: prehistoric:shamed_culprit
+  effects:
+  - {type: legend, npc: senenmut, text_seed: 'مثل قديم: احذر الغريب اللي بيجيب العار للقبيلة'}
+  - {type: trust, npc: senenmut, delta: -1}
+- when: side_pre_paint
+  effects:
+  - {type: legend, npc: senenmut, text_seed: الكهنة بيحافظوا على نقش قديم بالمغرة جه من عهد الأجداد}
+  - {type: trust, npc: neferet, delta: 1}
+- when: side_pre_trap
+  effects:
+  - {type: legend, npc: hori, text_seed: عيلة الحراسة اللي على حدود الوادي بتنسب علمها لصياد قديم}
+  - {type: trust, npc: bata, delta: 1}
+
+history_note: 'في الدولة القديمة، الكتبة كانوا من أهم الناس في مصر، وكانوا بيسجلوا كل حاجة في مشاريع البناء الكبيرة
+  زي أهرامات الجيزة. واكتشافات قرية العمال جنب الأهرامات بتقول إن اللي بنوها كانوا عمال بياخدوا أجر وأكل، مش عبيد
+  زي ما ناس كتير فاكرة.'
+history_source_ar: حفائر مدينة العمال ومقابر بناة الأهرام جنوب هضبة الجيزة (زاهي حواس ومارك لينر، من أواخر الثمانينات)
+
+quiz:
+  - q: "مين اللي بنى أهرامات الجيزة على الأرجح؟"
+    options: ["عبيد", "عمال بأجر وأكل", "جنود أجانب"]
+    answer: 1
+  - q: "إيه أهمية الكاتب في مصر القديمة؟"
+    options: ["مالوش أهمية", "بيسجّل ويحسب لمشاريع الدولة", "بيحارب في الجيش"]
+    answer: 1
+  - q: "ماعت عند المصريين القدماء كانت رمز لإيه؟"
+    options: ["الحرب", "العدل والنظام", "الزراعة"]
+    answer: 1
+
+# ---------------------------------------------------------------------------
+# V2 CASE BOARD: extra independent cases for this era. Each is a full case
+# (own facts/lies/clues/npc entries/trial). npc ids are shared with the era roster.
+extra_cases:
+- id: pharaonic_tura_short
+  kind: side
+  era: pharaonic
+  title: حمولة طرّة الناقصة
+  tag_ar: قضية فرعية
+  premise: المركب التالت وصل الجيزة بحجر جيري أبيض ناقص، والسجل بيقول رقم والتسليم رقم تاني. الكاتب لازم يرفع تقريره
+    الفجر، ولازم نعرف مين خد الحجر ومين غيّر الرقم.
+  real_history: {title_ar: سجلات مرر (بردية وادي الجرف), source_ar: مرر كان مفتش في مصر القديمة وسجّل يوميات رحلات
+      مراكب نقل الحجر الجيري الأبيض من طرّة للجيزة لبناء هرم خوفو. البرديات اتلقت سنة ٢٠١٣ في وادي الجرف على البحر
+      الأحمر.}
+  culprit_id: hori
+  motive_id: بناء مقبرة خاصة
+  motive_options: [بناء مقبرة خاصة, سداد دين, الانتقام من الكاتب, هدية للكهنة]
+  facts:
+  - {id: f_boat_short, era: pharaonic, text: المركب التالت وصل بـ٤٠ حجر أبيض والسجل مكتوب فيه ٥٢}
+  - {id: f_tally_copied, era: pharaonic, text: سننموت نسخ أرقام الطاقم من غير ما يعدّ الحجارة بنفسه}
+  - {id: f_hori_diverted, era: pharaonic, text: حوري حوّل ١٢ حجر أبيض بالليل ناحية الجنوب بعيد عن جسم الهرم}
+  - {id: f_ptah_bought, era: pharaonic, text: بتاح موسى اتفق مع حوري يشتري الحجر الأبيض لمقبرة سيده}
+  - {id: f_night_sledge, era: pharaonic, text: باتا شاف زلاجة حجر بتتسحب ناحية الجنوب بعد الغروب}
+  - {id: f_boat_late, era: pharaonic, text: مريت شافت المركب التالت بيرسى متأخر وحمولته مغطّاة بحصير}
+  lies:
+  - {id: l_hori_all_unloaded, npc_id: hori, kind: guilty, false_statement: كل حجر نزل من المراكب راح لجسم الهرم،
+      وعديتهم بنفسي حجر حجر, hides_fact: f_hori_diverted}
+  - {id: l_senenmut_counted, npc_id: senenmut, kind: protective, false_statement: عديت كل حجر بعيني قبل ما أسجّله
+      في السجل, hides_fact: f_tally_copied}
+  - {id: l_ptah_no_stone, npc_id: ptahmose, kind: protective, false_statement: عمري ما اشتريت حجر من موقع الهرم،
+      ده شغل مايخصنيش, hides_fact: f_ptah_bought}
+  clues:
+  - id: c_tally_gap
+    source: object
+    location_or_npc: o_tally_copy
+    text: لوح العدّ الأصلي مكتوب فيه ٥٢ حجر، والرقم متمسح ومتعدّل لـ٤٠ بخط مختلف
+    contradicts: [l_senenmut_counted]
+    requires: []
+  - id: c_white_dust
+    source: object
+    location_or_npc: o_boat_rope
+    text: غبار حجر جيري أبيض ناعم على حبل المركب التالت
+    contradicts: []
+    requires: []
+    red_herring: true
+  - id: c_sledge_tracks
+    source: object
+    location_or_npc: o_sledge_tracks
+    text: آثار زلاجة تقيلة بتبعد عن جسم الهرم ناحية الجنوب
+    contradicts: [l_hori_all_unloaded]
+    requires: []
+  - id: c_hidden_blocks
+    source: object
+    location_or_npc: o_hidden_blocks
+    text: كومة حجر أبيض متغطية بحصير، ومعلّمة بعلامة فرقة حوري
+    contradicts: [l_hori_all_unloaded]
+    requires: [c_sledge_tracks]
+  - id: c_stone_mark
+    source: object
+    location_or_npc: o_buyer_mark
+    text: لوح خشب عليه ختم وكيل النبيل بأمر استلام حجر أبيض
+    contradicts: [l_ptah_no_stone]
+    requires: []
+  - id: c_bata_sledge
+    source: npc
+    location_or_npc: bata
+    text: 'باتا: شفت زلاجة بتتسحب بعد الغروب ناحية الجنوب'
+    contradicts: []
+    requires: []
+  - id: c_meryt_boat
+    source: npc
+    location_or_npc: meryt
+    text: 'مريت: المركب التالت رسى متأخر وكان متغطي بحصير'
+    contradicts: []
+    requires: []
+  - id: c_ptah_receipt
+    source: npc
+    location_or_npc: ptahmose
+    text: بتاح موسى سلّم إيصال استلام ١٢ حجر أبيض بختمه
+    contradicts: []
+    requires: ['lie_broken:l_ptah_no_stone']
+  npcs:
+  - id: hori
+    name: حوري رئيس العمال
+    role: overseer
+    persona: رجل ضخم خشن الصوت وطموح، بيحب يأمر ويكره الأسئلة. بيخبّي إنه حوّل حجر لنفسه ومتوتر إن حد يعدّ.
+    knows: [f_hori_diverted]
+    secret: f_hori_diverted
+    lies: [l_hori_all_unloaded]
+    reveal_conditions: {f_hori_diverted: 'after_lie_broken:l_hori_all_unloaded'}
+  - id: senenmut
+    name: سننموت الكاتب
+    role: scribe
+    persona: كاتب فخور ودقيق، بيتكلم ببطء وبيحب يستعرض علمه. بيتوتر لما حد يشكك في أمانته.
+    knows: [f_boat_short, f_tally_copied]
+    secret: f_tally_copied
+    lies: [l_senenmut_counted]
+    reveal_conditions: {f_boat_short: always, f_tally_copied: 'after_lie_broken:l_senenmut_counted'}
+  - id: ptahmose
+    name: بتاح موسى وكيل النبيل
+    role: rival_steward
+    persona: وكيل أنيق ومجامل بابتسامة باردة، بيتكلم بلباقة وبينكر أي صلة له بالجيزة. ذكي وبيستغل ضعف الناس.
+    knows: [f_ptah_bought]
+    secret: f_ptah_bought
+    lies: [l_ptah_no_stone]
+    reveal_conditions: {f_ptah_bought: 'after_lie_broken:l_ptah_no_stone'}
+  - id: bata
+    name: باتا العامل الصغير
+    role: young_worker
+    persona: ولد صغير بيشتغل في نقل الحجارة، أمين بس خايف جداً من الكبار. بيتكلم بجمل قصيرة.
+    knows: [f_night_sledge]
+    secret: null
+    lies: []
+    reveal_conditions: {f_night_sledge: always}
+  - id: meryt
+    name: مريت بائعة الخبز والجعة
+    role: vendor
+    persona: ست كبيرة طيبة وفضولية، بتعرف كل حاجة عن الرصيف والعمال. بتحب الكلام بس بتخاف من المشاكل مع الكبار.
+    knows: [f_boat_late]
+    secret: null
+    lies: []
+    reveal_conditions: {f_boat_late: always}
+  history_note: في مصر القديمة كان الكتبة والمفتشون بيسجّلوا نقل الحجر للأهرامات يوم بيوم. برديات مرر اللي اتلقت
+    في وادي الجرف سنة ٢٠١٣ من أقدم البرديات المكتوبة المعروفة، وبتحكي عن مراكب بتنقل الحجر الجيري الأبيض لهرم خوفو.
+  trial:
+    court_ar: محكمة الوزير
+    law_ar: 'قانون ماعت: الشهادة لازم تتحلّف، والسجل المعدّل ماينفعش دليل لوحده'
+    charge: {accused_id: hori, offense_ar: تحويل حجر الهرم لمصلحته}
+    procedure:
+    - id: open
+      text_ar: افتتاح الجلسة وتلاوة التهمة
+      requires: []
+    - id: oath
+      text_ar: حلف اليمين أمام ماعت
+      requires: [open]
+    - id: evidence
+      text_ar: عرض الأدلة
+      requires: [open]
+    - id: argument
+      text_ar: المرافعة
+      requires: [evidence]
+    elements:
+    - id: e_diverted
+      text_ar: المتهم حوّل حجر من الحمولة بعيد عن الهرم
+      proven_by: [c_sledge_tracks, c_hidden_blocks]
+    - id: e_hidden
+      text_ar: المتهم خبّى الحجر المحوّل
+      proven_by: [c_hidden_blocks, c_bata_sledge]
+    max_strikes: 3
+    statements:
+    - id: s1_unloaded
+      witness: hori
+      element: e_diverted
+      text_ar: كل حجر نزل راح لجسم الهرم، وأنا عديته بنفسي.
+      press_ar: كل حجر؟ حتى اللي نزل بعد الغروب؟
+      contradicted_by: [c_sledge_tracks, c_hidden_blocks]
+      broken_ar: اعتراض! آثار الزلاجة والحجر المخبّي بيقولوا إن حجر اتحوّل بعيد.
+    - id: s2_nothing_hidden
+      witness: hori
+      element: e_hidden
+      text_ar: ماعنديش أي حجر أبيض مخبّي، وفرقتي نضيفة.
+      press_ar: ولا حجر واحد؟ وإيه علامة فرقتك دي على الكومة؟
+      contradicted_by: [c_hidden_blocks, c_bata_sledge]
+      broken_ar: اعتراض! الكومة معلّمة بعلامة فرقتك، وباتا شاف الزلاجة.
+    evidence_rules:
+    - {clue: c_bata_sledge, needs_oath: bata, reason_ar: شهادة باتا لازم تتحلّف الأول قدام ماعت}
+    loopholes:
+    - id: l_edited_tally
+      requires_clues: [c_tally_gap]
+      text_ar: السجل نفسه معدّل بخط مختلف، فالرقم الرسمي مش دليل. الحمولة الحقيقية هي اللي تتعدّ، والتحقيق يرجع
+        للكاتب والطاقم.
+      fail_ar: ماعندكش دليل إن السجل اتعدّل
+- id: pharaonic_chain_west
+  kind: side
+  era: pharaonic
+  unlocks_after: [pharaonic_main]
+  title: الغرفة الغربية المنهوبة
+  tag_ar: قضية متسلسلة
+  premise: بعد ما اتحلّت قضية البردي، اتفتحت الغرفة الغربية في المقبرة واتنهب اللي فيها، والختم المقدس متكسر. نذير
+    الكاهن كان بيحذّر منها بالاسم — وعلامة المشتري اللي على الغنيمة هي نفسها اللي شفناها في قضية البردي. السرقتين
+    مربوطين، واللي فتح الباب عارف الأختام والورديات.
+  real_history: {title_ar: نهب المقابر في مصر القديمة, source_ar: برديات محاكمات نهب المقابر من عهد الرعامسة (بردية
+      أبهيرست وبردية ماير) بتوثّق كسر الأختام وتواطؤ حراس وموظفين اتقاضوا رشوة. الغرفة الغربية في تخطيط المقبرة
+      الملكية كانت بتخص القرابين.}
+  culprit_id: khenti
+  motive_id: رشوة من المشتري مقابل رفع الحراسة عن الغرفة الغربية
+  motive_options: [رشوة من المشتري مقابل رفع الحراسة عن الغرفة الغربية, الانتقام من نفرت بعد فضيحة البردي, نقل القرابين
+      لمعبد تاني لأسباب دينية, تغطية على قمار حوري]
+  facts:
+  - {id: f_west_robbed, era: pharaonic, text: الغرفة الغربية اتنهبت ليلة أمس والختم المقدس اتكسر}
+  - {id: f_rota_gap, era: pharaonic, text: وردية الحراسة على الغرفة الغربية اتقصّرت الليلة دي بأمر مكتوب من خنتي
+      بحجة صلاة خاصة}
+  - {id: f_khenti_paid, era: pharaonic, text: خنتي وصلته صرة ذهب بعد الليلة دي، عليها علامة المشتري}
+  - {id: f_hori_gambling, era: pharaonic, text: حوري كان بيلعب سنت عند نار العمال من الغروب للفجر}
+  - {id: f_omen_ignored, era: pharaonic, text: نذير الكاهن حذّر من الغرفة الغربية بالاسم، والتحذير اتجاهل}
+  - {id: f_buyer_same, era: pharaonic, text: علامة المشتري على الذهب هي نفس علامة تسليم البردي في القضية الأولى}
+  lies:
+  - {id: l_khenti_praying, npc_id: khenti, kind: guilty, false_statement: كنت بطول الليل في المعبد بأدي الصلوات
+      وماطلعتش, hides_fact: f_rota_gap}
+  - {id: l_hori_slept, npc_id: hori, kind: protective, false_statement: كنت نايم في خيام العمال من بعد الغروب, hides_fact: f_hori_gambling}
+  clues:
+  - id: c_seal_broken
+    source: object
+    location_or_npc: o_west_seal
+    text: 'الختم اتكسر بأداة دقيقة من غير ما الباب يتخبط: اللي فتح عارف شغل الأختام'
+    contradicts: []
+    requires: []
+  - id: c_rota_gap
+    source: object
+    location_or_npc: o_rota_ledger
+    text: 'دفتر الورديات: وردية ليلة النهب اتقصّرت بأمر مكتوب من خنتي بحجة صلاة خاصة'
+    contradicts: []
+    requires: [c_seal_broken]
+  - id: c_bribe_gold
+    source: object
+    location_or_npc: o_bribe_hoard
+    text: صرة ذهب مخبية ورا جرار القرابين، عليها نفس علامة المشتري بتاعة قضية البردي
+    contradicts: []
+    requires: [c_seal_broken]
+  - id: c_old_tools
+    source: object
+    location_or_npc: o_old_tools
+    text: 'عدة نحاس بتاعة حوري مرمية جنب مدخل المقبرة، بس التراب عليها متراكم من أيام: ما اتستخدمتش الليلة دي'
+    contradicts: []
+    requires: []
+    red_herring: true
+  - id: c_buyer_same
+    source: npc
+    location_or_npc: senenmut
+    text: 'سننموت: العلامة اللي على الصرة هي نفسها اللي سجّلها في تسليم البردي'
+    contradicts: []
+    requires: []
+  - id: c_bata_hori
+    source: npc
+    location_or_npc: bata
+    text: 'باتا: حوري كان قاعد معانا على رقعة السنت عند النار من الغروب للفجر'
+    contradicts: [l_hori_slept]
+    requires: []
+  - id: c_meryt_saw
+    source: npc
+    location_or_npc: meryt
+    text: 'مريت: شفت خنتي خارج من ناحية المقبرة قبل الفجر ومعاه شوال صغير'
+    contradicts: [l_khenti_praying]
+    requires: []
+  npcs:
+  - id: khenti
+    name: خنتي الكاهن الأكبر
+    role: high_priest
+    persona: كاهن مهيب وبطيء الكلام، شايف نفسه حارس ماعت. بعد ما اتكشف تقصيره في قضية البردي بيحاول يمسك سمعته بأي
+      ثمن — واللي محدش يعرفه إن التقصير ده كان مدفوع الأجر.
+    knows: [f_omen_ignored, f_rota_gap, f_khenti_paid]
+    secret: f_khenti_paid
+    lies: [l_khenti_praying]
+    reveal_conditions: {f_omen_ignored: always, f_rota_gap: 'after_lie_broken:l_khenti_praying', f_khenti_paid: 'after_lie_broken:l_khenti_praying'}
+  - id: hori
+    name: حوري رئيس العمال
+    role: overseer
+    persona: رجل ضخم خشن الصوت، اتبرّأ في قضية طرة بس لسه خايف على سمعته. كدبته الجديدة بتحمي قماره مش النهب، ومتوتر
+      إن حد يقرّب من الموضوعين.
+    knows: [f_hori_gambling]
+    secret: f_hori_gambling
+    lies: [l_hori_slept]
+    reveal_conditions: {f_hori_gambling: 'after_lie_broken:l_hori_slept'}
+  - id: bata
+    name: باتا العامل
+    role: worker
+    persona: عامل بسيط وصريح، بيحب لعبة السنت والحكايات عند النار، وبيتكلم من غير حساب لما يتسأل باحترام.
+    knows: [f_hori_gambling]
+    secret: null
+    lies: []
+    reveal_conditions: {f_hori_gambling: always}
+  - id: meryt
+    name: مريت بياعة الخبز
+    role: vendor
+    persona: بياعة خبز بتصحى قبل الفجر تجهّز فرنها، عينها على الطريق اللي بيودّي المعبد. خايفة تتورط في كلام على
+      كاهن كبير.
+    knows: [f_west_robbed]
+    secret: null
+    lies: []
+    reveal_conditions: {f_west_robbed: always}
+  - id: senenmut
+    name: سننموت الكاتب
+    role: scribe
+    persona: كاتب دقيق بيسجّل كل علامة وكل تسليم، وفاكر علامة المشتري من قضية البردي كويس.
+    knows: [f_buyer_same]
+    secret: null
+    lies: []
+    reveal_conditions: {f_buyer_same: always}
+  history_note: برديات محاكمات نهب المقابر من عهد الرعامسة (بردية أبهيرست وبردية ماير) بتوثّق كسر الأختام وتواطؤ
+    حراس وموظفين اتقاضوا رشوة.
+  trial:
+    court_ar: مجلس المعبد عند ركن المعبد
+    law_ar: في نهب الأماكن المقدسة لازم بيّنة تربط المتهم بالأمر والمكان والغنيمة. السابقة القديمة أو العدة المرمية
+      لوحدها مابتحكمش.
+    charge: {accused_id: khenti, offense_ar: نهب الغرفة الغربية وكسر الختم المقدس}
+    procedure:
+    - id: open
+      text_ar: فتح مجلس المعبد وقراءة التهمة
+      requires: []
+    - id: oath
+      text_ar: سماع الكهنة والحراس والشهود
+      requires: [open]
+    - id: evidence
+      text_ar: عرض الأدلة المادية
+      requires: [open]
+    - id: argument
+      text_ar: رد المتهم والحكم
+      requires: [evidence]
+    elements:
+    - id: e_order
+      text_ar: وردية الحراسة اتقصّرت بأمر مكتوب من خنتي
+      proven_by: [c_rota_gap]
+    - id: e_presence
+      text_ar: خنتي كان برة المعبد ناحية المقبرة قبل الفجر
+      proven_by: [c_meryt_saw]
+    - id: e_gain
+      text_ar: الذهب اللي وصل خنتي عليه علامة المشتري
+      proven_by: [c_bribe_gold, c_buyer_same]
+    max_strikes: 3
+    statements:
+    - id: s1_praying
+      witness: khenti
+      element: e_presence
+      text_ar: كنت بطول الليل في المعبد بأدي الصلوات وماطلعتش.
+      press_ar: ولا حد شافك خارج من ناحية المقبرة قبل الفجر؟
+      contradicted_by: [c_meryt_saw]
+      broken_ar: اعتراض! مريت شافتك خارج من ناحية المقبرة قبل الفجر ومعاك شوال صغير.
+    - id: s2_order
+      witness: khenti
+      element: e_order
+      text_ar: تقصير الوردية كان لصلاة خاصة، وأي مسؤول ممكن ياخد القرار ده.
+      press_ar: بس الأمر المكتوب في الدفتر باسمك انت، والصلاة الخاصة دي ماحدش حضرها غيرك.
+      contradicted_by: [c_rota_gap, c_bribe_gold]
+      broken_ar: اعتراض! دفتر الورديات بيسجّل الأمر باسمك، والذهب المخبي عليه علامة المشتري.
+    evidence_rules:
+    - {clue: c_old_tools, inadmissible: true, reason_ar: عدة قديمة عليها تراب أيام ماتثبتش استخدام ليلة النهب}
+    loopholes:
+    - id: l_hori_cleared
+      requires_clues: [c_bata_hori, c_old_tools]
+      text_ar: 'حوري كان بيكدب عن مكانه، بس كدبته بتخبي القمار مش النهب: شهود النار شافوه على رقعة السنت، وعدته متربة
+        من أيام.'
+      fail_ar: محتاج شهادة باتا عن لعبة السنت وفحص العدة المتربة
+
+papers:
+- {id: p_phar_tura, kind_ar: بردية, title_ar: أمر توريد من طرّة, zone: pyramid_ramp, dx: 2.0, dz: 1.0, text_ar: أمر
+    رسمي بتوريد كتل حجر جيري مصقول من محاجر طرّة للواجهة، والعدد متسجل بالظبط. لو وصل ناقص، يبقى في حد بياخد نصيبه
+    قبل الوصول.}
+- {id: p_phar_letter, kind_ar: بردية, title_ar: خطاب لأهل البيت, zone: workers_fire, dx: -1.5, dz: 2.0, text_ar: 'عامل
+    كاتب لأهله: الرغيف قليل الأيام دي، والمخزن فاضي على قول رئيس العمال. سلامتكم يا بيتي، والشغل شاق في موقع الملك.'}
+- {id: p_phar_omen, kind_ar: بردية, title_ar: تسجيل فأل, zone: temple_corner, dx: 1.0, dz: 1.5, text_ar: 'الكاهن
+    سجل: غراب وقف على جدار المقبرة قبل الغروب، وده فأل مش طيب. الحراسة لازم تتشدد على الغرفة الغربية.'}
+
+flashbacks:
+- {id: f_phar_basket, zone: scribe_tent, dx: 3.0, dz: 2.0, radius: 4.0, title_ar: السلة الفاضية, text_ar: 'فجأة
+    افتكرت: باتا واقف جنب مخزن المؤن، والسلة اللي دايمًا مليانة رغيف كانت فاضية إلا رغيف واحد مكسر. عين الولد كانت
+    على الرغيف مش على اللعب.'}

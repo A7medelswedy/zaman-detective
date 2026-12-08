@@ -1,0 +1,325 @@
+{
+  "era": "pharaonic",
+  "currency": {
+    "id": "deben",
+    "name_ar": "دِبن"
+  },
+  "items": [
+    {
+      "id": "it_ink_dice",
+      "name_ar": "نرد بحبر الكتبة",
+      "name_en": "Scribe's dice",
+      "rarity": "uncommon",
+      "type": "clue",
+      "value": 3,
+      "desc_ar": "الكاتب الشاطر بيلعب في وقت الشغل برضه.",
+      "grants_clue": "c_dice",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "bata",
+          "min_trust": 1
+        },
+        {
+          "kind": "trade",
+          "where": "hori",
+          "price": 3
+        }
+      ]
+    },
+    {
+      "id": "it_lamp_oil_jar",
+      "name_ar": "جرة زيت كاملة",
+      "name_en": "Full oil jar",
+      "rarity": "common",
+      "type": "clue",
+      "value": 2,
+      "desc_ar": "لو المصابيح اتولّعت كان نقص منها.",
+      "grants_clue": "c_lamp_oil",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "meryt",
+          "min_trust": 1
+        },
+        {
+          "kind": "hidden",
+          "where": "o_lamps",
+          "needs_tool": "tool_wedjat"
+        }
+      ]
+    },
+    {
+      "id": "it_ledger_page",
+      "name_ar": "ورقة سجل ممزقة",
+      "name_en": "Torn ledger page",
+      "rarity": "rare",
+      "type": "clue",
+      "value": 4,
+      "desc_ar": "نص بردية. النص التاني عند حد تاني.",
+      "grants_clue": "c_ledger_tally",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "bata",
+          "min_trust": 2
+        },
+        {
+          "kind": "trade",
+          "where": "khenti",
+          "price": 4
+        }
+      ],
+      "combine": {
+        "with": "it_ledger_page_b",
+        "makes": "it_ledger_whole"
+      }
+    },
+    {
+      "id": "it_ledger_page_b",
+      "name_ar": "النص التاني من البردية",
+      "name_en": "Other half of papyrus",
+      "rarity": "rare",
+      "type": "lore",
+      "value": 4,
+      "desc_ar": "لما الاتنين يتقابلوا بيحكوا كل حاجة.",
+      "sources": [
+        {
+          "kind": "hidden",
+          "where": "o_ledger",
+          "needs_tool": "tool_wedjat"
+        }
+      ]
+    },
+    {
+      "id": "it_ledger_whole",
+      "name_ar": "البردية كاملة",
+      "name_en": "Joined papyrus",
+      "rarity": "relic",
+      "type": "clue",
+      "value": 8,
+      "desc_ar": "اتلزقت صح. الكاتب مش هيعجبه ده.",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "combine",
+          "where": "it_ledger_page"
+        }
+      ]
+    },
+    {
+      "id": "it_sand_cast",
+      "name_ar": "قالب أثر خيمة",
+      "name_en": "Tent footprint cast",
+      "rarity": "uncommon",
+      "type": "clue",
+      "value": 3,
+      "desc_ar": "أثر صندل صغير عليه طين المعبد الأحمر. حد خرج متخفّي.",
+      "grants_clue": "c_tent_footprints",
+      "admissibility": "hearsay",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "bata",
+          "min_trust": 2
+        },
+        {
+          "kind": "trade",
+          "where": "meryt",
+          "price": 2
+        }
+      ]
+    },
+    {
+      "id": "it_gold_ring_bit",
+      "name_ar": "قطعة ذهب مقطوعة",
+      "name_en": "Gold scrap",
+      "rarity": "rare",
+      "type": "clue",
+      "value": 6,
+      "desc_ar": "الذهب ده ماجاش من أجر رئيس عمال.",
+      "grants_clue": "c_hori_gold",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "trade",
+          "where": "hori",
+          "price": 6
+        },
+        {
+          "kind": "npc",
+          "where": "meryt",
+          "min_trust": 3
+        }
+      ]
+    },
+    {
+      "id": "it_quarry_ostracon",
+      "name_ar": "شقفة حساب المحجر",
+      "name_en": "Quarry ostracon",
+      "rarity": "uncommon",
+      "type": "clue",
+      "value": 3,
+      "desc_ar": "شقفة فخار فيها الحقيقة مكتوبة بالحبر.",
+      "grants_clue": "c_quarry_tally",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "khenti",
+          "min_trust": 1
+        },
+        {
+          "kind": "trade",
+          "where": "bata",
+          "price": 2
+        }
+      ]
+    },
+    {
+      "id": "it_sealed_jar",
+      "name_ar": "جرّة بعلامة الكهنة",
+      "name_en": "Priests' jar",
+      "rarity": "uncommon",
+      "type": "clue",
+      "value": 3,
+      "desc_ar": "العلامة بتقول مين صاحبها، والكسر بيقول إمتى.",
+      "grants_clue": "c_jar",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "meryt",
+          "min_trust": 2
+        },
+        {
+          "kind": "hidden",
+          "where": "o_jar",
+          "needs_tool": "tool_wedjat"
+        }
+      ]
+    },
+    {
+      "id": "it_clay_seal",
+      "name_ar": "ختم طين",
+      "name_en": "Clay seal",
+      "rarity": "rare",
+      "type": "clue",
+      "value": 5,
+      "desc_ar": "علامة وكيل النبيل المنافس. ختم قديم... أو مقلّد؟",
+      "grants_clue": "c_steward_seal",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "khenti",
+          "min_trust": 3
+        },
+        {
+          "kind": "trade",
+          "where": "hori",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "id": "it_manifest_copy",
+      "name_ar": "نسخة قايمة الشحن",
+      "name_en": "Manifest copy",
+      "rarity": "uncommon",
+      "type": "clue",
+      "value": 3,
+      "desc_ar": "قايمة اتاخدت من غير إذن. استخدمها بحذر.",
+      "grants_clue": "c_manifest",
+      "admissibility": "coerced",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "bata",
+          "min_trust": 2
+        },
+        {
+          "kind": "trade",
+          "where": "khenti",
+          "price": 3
+        }
+      ]
+    },
+    {
+      "id": "it_debt_shard",
+      "name_ar": "شقفة دين",
+      "name_en": "Debt shard",
+      "rarity": "uncommon",
+      "type": "clue",
+      "value": 3,
+      "desc_ar": "اللي بيدين بيبقى عنده سبب.",
+      "grants_clue": "c_debt_tablet",
+      "admissibility": "legit",
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "hori",
+          "min_trust": 2
+        },
+        {
+          "kind": "trade",
+          "where": "meryt",
+          "price": 3
+        }
+      ]
+    },
+    {
+      "id": "tool_wedjat",
+      "name_ar": "عين وجات",
+      "name_en": "Wedjat Eye",
+      "rarity": "relic",
+      "type": "tool",
+      "value": 10,
+      "desc_ar": "تكشف العلامات المخفية. ٣ مرات وبس، فاستعملها بذكاء.",
+      "uses": 3,
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "khenti",
+          "min_trust": 2
+        }
+      ]
+    },
+    {
+      "id": "tool_feather_maat",
+      "name_ar": "ريشة ماعت",
+      "name_en": "Feather of Maat",
+      "rarity": "relic",
+      "type": "tool",
+      "value": 10,
+      "desc_ar": "اليمين عليها مش بيتنقض بسهولة. مرتين.",
+      "uses": 2,
+      "sources": [
+        {
+          "kind": "npc",
+          "where": "meryt",
+          "min_trust": 2
+        }
+      ]
+    },
+    {
+      "id": "it_deben_weight",
+      "name_ar": "ثقل دِبن",
+      "name_en": "Deben weight",
+      "rarity": "common",
+      "type": "trade",
+      "value": 3,
+      "desc_ar": "وحدة الحساب في السوق. كل حاجة بتتوزن.",
+      "sources": [
+        {
+          "kind": "trade",
+          "where": "bata",
+          "price": 3
+        }
+      ]
+    }
+  ]
+}

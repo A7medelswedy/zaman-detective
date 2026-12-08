@@ -1,0 +1,38 @@
+{
+ "total_unique": 4606,
+ "gold_unique": 1070,
+ "template_unique": 3536,
+ "duplicates_removed": 0,
+ "rejected_by_guards": {},
+ "gold_weight_in_train": 3,
+ "train": 5590,
+ "train_unique": 3840,
+ "val": 202,
+ "test": 564,
+ "train_by_source": {
+  "template": 2965,
+  "gold": 2625
+ },
+ "val_by_source": {
+  "gold": 51,
+  "template": 151
+ },
+ "test_by_source": {
+  "gold": 144,
+  "template": 420
+ },
+ "held_out_npcs": [
+  "fatimid/umm_hamdan",
+  "pharaonic/bata",
+  "prehistoric/oba"
+ ],
+ "by_era": {
+  "prehistoric": 1420,
+  "pharaonic": 1526,
+  "fatimid": 1540,
+  "hub": 120
+ },
+ "adversarial_unique": 1498,
+ "adversarial_pct_unique": 32.5,
+ "adversarial_pct_train": 31.9
+}

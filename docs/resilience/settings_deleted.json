@@ -1,0 +1,57 @@
+{
+  "frame_max_ms": 24.1,
+  "frame_p99_ms": 8.0,
+  "frames": 8699,
+  "frames_over_50ms": 0,
+  "music_gap_worst_ms": 0.0,
+  "notes": [
+    "prefs.json, audio.json, quality.cfg deleted"
+  ],
+  "ok": true,
+  "online_after_probe": true,
+  "playable": true,
+  "popups": [],
+  "row": "settings_deleted",
+  "slot_summaries": [
+    "خانة 1: 1 من 3 شظايا",
+    "خانة 2: فاضية",
+    "خانة 3: فاضية"
+  ],
+  "sounds": [
+    "music:pharaonic=playing"
+  ],
+  "total_s": 65.462,
+  "ttf_max_ms": 2425,
+  "turns": [
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "إيه اللي حصل هنا بالظبط؟",
+      "say": "يا سيدي، لا تسألني، فأنا مجرد خادم صغير. كل ما أعلمه أن مصاب",
+      "source": "online",
+      "ttf_ms": 2425
+    },
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "إنت كنت فين ساعة ما الحاجة اختفت؟",
+      "say": "كنت أحمل الحجارة الثقيلة قرب النيل، يا سيدي. حين حل الغروب، ",
+      "source": "online",
+      "ttf_ms": 2001
+    },
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "شفت حد غريب؟",
+      "say": "لم أرَ أحداً يا سيدي، فأنا أطأطئ رأسي خوفاً من الكبار. لكن ا",
+      "source": "online",
+      "ttf_ms": 1691
+    }
+  ],
+  "visible_errors": [],
+  "voice_overlap_ms": 0.0,
+  "window_s": 60.0
+}

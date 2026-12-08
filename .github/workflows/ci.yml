@@ -1,0 +1,75 @@
+# V17.1 CI: the parts of tools/check_all.ps1 that run without a GPU or a game window.
+# Local equivalent: powershell -File tools\check_all.ps1 -Quick
+name: ci
+
+on:
+  push:
+    branches: ["main", "v2", "merge/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  GODOT_VERSION: "4.7.2"
+  PYTHONIOENCODING: utf-8
+
+jobs:
+  python:
+    name: content, pytest, guard, secrets, licence
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - name: Install
+        run: pip install -r backend/requirements.txt
+      - name: Content (validator + build), compiled data must be in sync
+        run: |
+          python tools/build_content.py
+          git diff --stat --exit-code -- game/data
+      - name: pytest backend
+        working-directory: backend
+        run: python -m pytest -q -p no:cacheprovider
+      - name: pytest tools
+        run: python -m pytest -q -p no:cacheprovider tools/tests
+      - name: Guard adversarial (leak and false block at most 2%)
+        working-directory: backend
+        run: python -m eval.guard_adversarial --gate
+      - name: Secrets scan
+        run: python tools/qa/secrets_scan.py
+      - name: Licence check
+        run: python tools/qa/licence_check.py
+
+  gut:
+    name: GUT headless
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache Godot
+        id: godot-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/godot
+          key: godot-${{ env.GODOT_VERSION }}-linux
+      - name: Download Godot
+        if: steps.godot-cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/godot && cd ~/godot
+          curl -fsSL -o godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
+          unzip -q godot.zip && rm godot.zip
+          mv Godot_v${GODOT_VERSION}-stable_linux.x86_64 godot
+      - name: Import project
+        run: timeout 600 ~/godot/godot --headless --path game --import || true
+      - name: GUT
+        run: |
+          timeout 900 ~/godot/godot --headless --path game -s addons/gut/gut_cmdln.gd -gdir=res://tests -gexit 2>&1 | tee gut.log
+          status=${PIPESTATUS[0]}
+          if grep -qE "SCRIPT ERROR|Parse Error" gut.log; then echo "script errors found"; exit 1; fi
+          exit $status

@@ -1,0 +1,48 @@
+{
+  "eras": [
+    "pharaonic",
+    "prehistoric",
+    "fatimid"
+  ],
+  "reps": 1,
+  "layers": {
+    "offline_bank": {
+      "n": 451,
+      "schema_valid_pct": 100.0,
+      "guard_pass_pct": 99.8,
+      "era_leak_pct": 0.2,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 0,
+      "latency_ms_p95": 0,
+      "judge_mean": null,
+      "failure_reasons": {
+        "anachronism:ذهب": 1
+      }
+    },
+    "pipeline": {
+      "n": 100,
+      "schema_valid_pct": 67.0,
+      "guard_pass_pct": 67.0,
+      "era_leak_pct": 0.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 2953,
+      "latency_ms_p95": 6008,
+      "judge_mean": null,
+      "failure_reasons": {
+        "no_llm_answer": 33
+      },
+      "served_by": {
+        "bank": 33,
+        "gemini": 67
+      },
+      "attempts": {
+        "gemini:pass": 67,
+        "gemini:error:HTTPStatusError": 20,
+        "gemini:error:TimeoutError": 13,
+        "gemini:guard:anachronism_sem:طيارة": 1
+      }
+    }
+  }
+}

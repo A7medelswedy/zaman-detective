@@ -1,0 +1,28 @@
+{
+ "total": 20,
+ "train": 12,
+ "val": 1,
+ "test": 7,
+ "held_out_npcs": [
+  "fatimid/ayyub",
+  "pharaonic/neferet",
+  "prehistoric/oba"
+ ],
+ "by_era": {
+  "pharaonic": 7,
+  "prehistoric": 8,
+  "fatimid": 5
+ },
+ "by_intent": {
+  "offtopic": 7,
+  "ask_fact": 1,
+  "anachronism": 4,
+  "alibi": 2,
+  "greet": 3,
+  "injection": 3
+ },
+ "by_source": {
+  "gemini": 20
+ },
+ "adversarial_pct": 35.0
+}

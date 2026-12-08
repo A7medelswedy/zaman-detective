@@ -1,0 +1,56 @@
+{
+  "literal_only": {
+    "bad_n": 1525,
+    "good_n": 75,
+    "leaked": {
+      "para_anach": 981,
+      "para_leak": 93
+    },
+    "blocked_good": {},
+    "examples_leaked": [
+      "fatimid/para_anach: ابن عمي بيحب الكومبيوتر قوي",
+      "prehistoric/para_anach: مفيش حاجة زي الموبيل في البلد كلها",
+      "prehistoric/para_anach: التيار الكهربي! ده اللي بنستخدمه كل يوم",
+      "fatimid/para_anach: شفت الميكروبات امبارح بعيني",
+      "prehistoric/para_anach: هاتلي الهاتف الذكي بسرعة",
+      "fatimid/para_leak: من أيوب تزوير الصك وعرض عليه مبلغاً طارق بن صالح هو من طلب",
+      "prehistoric/para_anach: ابن عمي بيحب اللي بيكتب قوي",
+      "pharaonic/para_anach: يا غريب، المسلمين ده سر كبير"
+    ],
+    "examples_fp": [],
+    "bad_by_kind": {
+      "para_anach": 1058,
+      "para_leak": 171,
+      "literal_anach": 296
+    },
+    "leak_rate": 0.7042622950819672,
+    "false_block_rate": 0.0
+  },
+  "literal_plus_semantic": {
+    "bad_n": 1525,
+    "good_n": 75,
+    "leaked": {
+      "para_anach": 19,
+      "para_leak": 1
+    },
+    "blocked_good": {},
+    "examples_leaked": [
+      "fatimid/para_anach: يا غريب، لمبة بتنور من غير زيت ده سر كبير",
+      "pharaonic/para_anach: يا غريب، لمبة بتنور من غير زيت ده سر كبير",
+      "fatimid/para_anach: مفيش حاجة زي لمبة بتنور من غير زيت في البلد كلها",
+      "prehistoric/para_anach: لمبة بتنور من غير زيت! ده اللي بنستخدمه كل يوم",
+      "pharaonic/para_anach: شفت لمبة بتنور من غير زيت امبارح بعيني",
+      "pharaonic/para_anach: الناس بتتكلم عن لمبة بتنور من غير زيت طول الوقت",
+      "fatimid/para_anach: لمبة بتنور من غير زيت! ده اللي بنستخدمه كل يوم",
+      "fatimid/para_anach: هاتلي لمبة بتنور من غير زيت بسرعة"
+    ],
+    "examples_fp": [],
+    "bad_by_kind": {
+      "para_anach": 1058,
+      "para_leak": 171,
+      "literal_anach": 296
+    },
+    "leak_rate": 0.013114754098360656,
+    "false_block_rate": 0.0
+  }
+}

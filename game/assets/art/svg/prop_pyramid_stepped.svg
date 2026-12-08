@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="160" viewBox="0 0 192 160"><defs><linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe2c0"/><stop offset="1" stop-color="#d8c096"/></linearGradient></defs><ellipse cx="96" cy="148" rx="84" ry="18.5" fill="#000" opacity=".28"/><rect x="18" y="128" width="156" height="17" fill="url(#st)" stroke="#b8955a" stroke-width="1.2"/><rect x="30" y="111" width="132" height="17" fill="url(#st)" stroke="#b8955a" stroke-width="1.2"/><rect x="42" y="94" width="108" height="17" fill="url(#st)" stroke="#b8955a" stroke-width="1.2"/><rect x="54" y="77" width="84" height="17" fill="url(#st)" stroke="#b8955a" stroke-width="1.2"/><rect x="66" y="60" width="60" height="17" fill="url(#st)" stroke="#b8955a" stroke-width="1.2"/><rect x="78" y="43" width="36" height="17" fill="url(#st)" stroke="#b8955a" stroke-width="1.2"/><rect x="90" y="26" width="12" height="17" fill="url(#st)" stroke="#b8955a" stroke-width="1.2"/>
+<polygon points="96,10 106,10 174,128 150,128" fill="#000" opacity=".16"/>
+<path d="M150 128 L186 142 L186 150 L130 150 Z" fill="#b8955a" stroke="#120f1c" stroke-width="1"/>
+<path d="M150 128 L186 142" stroke="#b07a34" stroke-width="3"/>
+<g stroke="#120f1c" stroke-width="2" fill="none">
+<path d="M28 128V70M40 111V56M170 128V92"/><path d="M28 80h12M40 66h12M170 100h-10M28 100h12"/></g>
+<g fill="#c4623a"><rect x="64" y="94" width="26" height="8"/><rect x="102" y="60" width="20" height="8"/></g>
+<rect x="85" y="6" width="22" height="12" fill="#e0a83c" stroke="#b07a34"/></svg>

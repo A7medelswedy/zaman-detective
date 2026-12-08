@@ -1,0 +1,37 @@
+# Deploys the FastAPI AI service to Render (free plan). Create a Blueprint from this repo, then set
+# GEMINI_API_KEY in the dashboard (it is NOT stored in the repo).
+services:
+  - type: web
+    name: zaman-detective-ai
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.10
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_API_KEYS
+        sync: false
+      - key: OPENAI_COMPAT_PROVIDERS
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: CEREBRAS_API_KEY
+        sync: false
+      - key: MISTRAL_API_KEY
+        sync: false
+      - key: CLOUDFLARE_API_TOKEN
+        sync: false
+      - key: GEMINI_MODELS
+        value: gemini-3.1-flash-lite,gemini-3.5-flash-lite,gemini-3-flash-preview
+      - key: PRIMARY_PROVIDER
+        value: gemini
+      - key: PRIMARY_TIMEOUT
+        value: "8"
+      - key: CORS_ORIGINS
+        value: "*"

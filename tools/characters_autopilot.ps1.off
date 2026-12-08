@@ -1,0 +1,139 @@
+# Characters v5 autopilot (Instinct's 3D character handoff). One command does everything:
+#  1) gets Instinct's project into C:\Projects\zaman-v2-instinct (if missing)
+#  2) puts the v4 character pipeline from the handoff on top, git baseline
+#  3) runs Claude Code headless in batches until done or until -StopAt (default 16:00)
+#  4) packs the result (patch zip + screenshots + report) into zaman-v2\docs\collab\
+# Usage: powershell -ExecutionPolicy Bypass -File tools\characters_autopilot.ps1
+param(
+  [string]$Dest = "C:\Projects\zaman-v2-instinct",
+  [int]$MaxRuns = 10,
+  [int]$TimeoutMin = 40,
+  [string]$StopAt = "16:00",
+  [string]$ClaudeModel = "sonnet"
+)
+$ErrorActionPreference = "Continue"
+$Repo = Split-Path -Parent $PSScriptRoot
+$Hand = Join-Path $Repo "docs\collab\character_handoff"
+$Out  = Join-Path $Repo "docs\collab"
+$LogDir = Join-Path $Repo "tools\autopilot_logs"
+New-Item -ItemType Directory -Force $LogDir | Out-Null
+function Say($m, $c = "Cyan") { Write-Host "[$(Get-Date -Format HH:mm)] $m" -ForegroundColor $c }
+
+if (-not (Get-Command claude -ErrorAction SilentlyContinue)) { $env:Path += ";$env:USERPROFILE\.local\bin" }
+$ClaudeExe = (Get-Command claude -ErrorAction SilentlyContinue).Source
+if (-not $ClaudeExe) { Say "claude CLI not found." Red; exit 1 }
+
+# ---- 1) Instinct project ----
+if (-not (Test-Path (Join-Path $Dest "game\project.godot"))) {
+  Say "Getting Instinct's project (download + unzip, needs internet) ..."
+  & powershell -ExecutionPolicy Bypass -File (Join-Path $Repo "tools\fetch_instinct.ps1") -Dest $Dest
+  if (-not (Test-Path (Join-Path $Dest "game\project.godot"))) { Say "Instinct project not found after download. Stopping." Red; exit 2 }
+}
+$Game = Join-Path $Dest "game"
+
+# ---- 2) v4 overlay + git baseline (only once) ----
+$marker = Join-Path $Dest ".v4_overlay_done"
+if (-not (Test-Path $marker)) {
+  Say "Putting the v4 character files from the handoff on top ..."
+  $map = @{
+    "looks.gd" = "scripts\world3d\looks.gd"; "actor3d.gd" = "scripts\world3d\actor3d.gd";
+    "builder3d.gd" = "scripts\world3d\builder3d.gd"; "showcase.gd" = "scripts\world3d\showcase.gd";
+    "bust3d.gd" = "scripts\ui\bust3d.gd"; "showcase.tscn" = "scenes\showcase.tscn" }
+  foreach ($k in $map.Keys) {
+    $dst = Join-Path $Game $map[$k]
+    New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null
+    Copy-Item (Join-Path $Hand "pipeline\$k") $dst -Force
+  }
+  $lic = Join-Path $Game "assets\3d\characters\ubc"
+  if (Test-Path $lic) { Copy-Item (Join-Path $Hand "License_Standard.txt") $lic -Force }
+  Push-Location $Dest
+  if (-not (Test-Path ".git")) { git init -q; git checkout -q -b chars-v5 2>$null }
+  @("_zips/", ".godot/", "*.import.bak", "shots_v4_local/", "shots_v5/") | Set-Content .gitignore -Encoding ASCII
+  git add -A 2>$null; git commit -q -m "v4 baseline from Instinct + handoff pipeline" 2>$null
+  git tag -f chars-v4-baseline 2>$null | Out-Null
+  Pop-Location
+  New-Item -ItemType File -Force $marker | Out-Null
+}
+
+# ---- 3) Claude batches ----
+$Allowed = @(
+  "Bash(git *)","Bash(cat *)","Bash(head *)","Bash(tail *)","Bash(grep *)","Bash(find *)","Bash(ls *)",
+  "Bash(cp *)","Bash(mv *)","Bash(mkdir *)","Bash(echo *)","Bash(cd *)","Bash(powershell *)","Bash(unzip *)",
+  "Bash(godot *)","Bash(godot)","Bash(timeout *)","Bash(python *)",
+  "Bash(C:/Users/amras/bin/Godot_v4.7.2-stable_win64.exe *)","Bash(C:/Users/amras/bin/Godot_v4.7.2-stable_win64_console.exe *)",
+  "Bash(/c/Users/amras/bin/Godot_v4.7.2-stable_win64.exe *)","Bash(/c/Users/amras/bin/Godot_v4.7.2-stable_win64_console.exe *)",
+  "WebFetch(domain:quaternius.com)","WebFetch(domain:quaternius.itch.io)","WebFetch(domain:itch.io)","WebFetch(domain:polyhaven.com)",
+  "WebFetch(domain:ambientcg.com)","WebFetch(domain:3dassets.dev)","WebFetch(domain:kenney.nl)","WebFetch(domain:opengameart.org)",
+  "WebFetch(domain:github.com)","WebFetch(domain:docs.godotengine.org)"
+)
+function Quote([string]$s) { return '"' + ($s -replace '"', '\"') + '"' }
+$Progress = Join-Path $Dest "CHAR_PROGRESS.md"
+$DoneFile = Join-Path $Dest "CHAR_DONE"
+$stopTime = [datetime]::ParseExact((Get-Date -Format "yyyy-MM-dd") + " " + $StopAt, "yyyy-MM-dd HH:mm", $null)
+
+function Get-Prompt([bool]$final) {
+  $mode = if ($final) { "THIS IS THE FINAL RUN (time is up): do NOT start new design work. Only make sure GUT is at baseline, render the 8 v5 screenshots, write the report, then create the file CHAR_DONE." } else { "Do the NEXT batch from CHAR_PROGRESS.md (create it on the first run with a checklist). One batch = a few characters or one fix, fully verified. When everything in the handoff is done and verified, create the file CHAR_DONE." }
+@"
+You are running HEADLESS from a script; nobody will answer questions. Working dir: $Dest (Instinct's project; git branch chars-v5).
+SPEC: read $Hand\CHARACTER_HANDOFF.md fully and follow it EXACTLY. The v4 baseline is already in place (tag chars-v4-baseline). Reference shots of v4: $Hand\shots\.
+PROGRESS FILE: $Progress (read it first; update it at the end of every run: done / next / problems).
+$mode
+
+Setup items (once, tick them in the progress file):
+- If game\.godot is missing: godot --headless --path game --import (with timeout).
+- Check every asset path actor3d.gd loads exists. If one is missing, write the list in $Out\INBOX_INSTINCT.md (ask Instinct for a fresh snapshot), create CHAR_DONE and stop.
+- Record GUT baseline (handoff section 6 command, run from game/, with ZAMAN_NO_TOUR=1, headless, timeout 15 min).
+- Screenshots: add to showcase.gd: if env ZAMAN_SHOWCASE_SHOT=<png> is set, wait ~90 frames, save get_viewport().get_texture().get_image() to that file and quit. Write tools\shots.ps1 that renders pharaonic, prehistoric, fatimid, detective at YAW 0 and 180 (godot --rendering-driver opengl3 --path game res://scenes/showcase.tscn, NOT headless, each with a 90 s timeout and the window closing itself) into a folder given as argument. Render v4 into shots_v4_local\ once.
+
+Work rules:
+- Priorities: (1) 20 visibly different PEOPLE (silhouette, garment TYPE, body, headgear, face marks, skin #eec9a2..#7c4e30, Fatimids not one outfit), (2) faces (trap 1), (3) meryt/gaba leg-through-dress, khimar/apron look, (4) detective.
+- After every change: render shots into shots_v5\, LOOK at the PNGs with the Read tool, fix what looks wrong (front AND back), then GUT. Never claim a look you did not see.
+- Only edit the files the handoff allows (section 2 "Stay inside") + assets/3d/characters/ + tools/shots.ps1 + CHAR_PROGRESS.md. Never touch data/, docs/, backend, realm3d.gd.
+- CC0/CC-BY only, every new asset in game/assets/3d/CREDITS.md. No keys or tokens anywhere. Low-poly, textures <= 1K.
+- Keep Actor3D API stable. GUT must stay at baseline (only the known .ogg failures).
+- Commit at the end of the run: git add -A; git commit -m 'chars-v5: <summary>'.
+- Report file (keep it updated every run): $Out\CHARACTERS_V5_REPORT.md: one line per character (what changed), GUT result, new assets + licences, what is still weak, and at the end a short section in simple Egyptian Arabic: what Ahmed should look at in the screenshots.
+End with ONE line in simple Egyptian Arabic (no English words mixed in) saying what you did.
+"@
+}
+
+for ($i = 1; $i -le $MaxRuns; $i++) {
+  if (Test-Path $DoneFile) { Say "Characters work marked done." Green; break }
+  $final = ((Get-Date) -ge $stopTime) -or ($i -eq $MaxRuns)
+  $stamp = Get-Date -Format "yyyyMMdd-HHmmss"
+  $log = Join-Path $LogDir "chars-$stamp-run$i.log"
+  $pf = Join-Path $LogDir "prompt-chars.txt"
+  [IO.File]::WriteAllText($pf, (Get-Prompt $final))
+  Say "Run $i of $MaxRuns $(if ($final) {'(final handover)'})"
+  $argList = @("-p", "--model", $ClaudeModel, "--max-turns", "200", "--permission-mode", "acceptEdits", "--add-dir", $Repo, "--allowedTools") + $Allowed
+  $argStr = ($argList | ForEach-Object { Quote $_ }) -join ' '
+  $p = Start-Process -FilePath $ClaudeExe -ArgumentList $argStr -WorkingDirectory $Dest -RedirectStandardInput $pf `
+       -RedirectStandardOutput $log -RedirectStandardError "$log.err" -NoNewWindow -PassThru
+  if (-not $p.WaitForExit($TimeoutMin * 60 * 1000)) { Say "Run took more than $TimeoutMin min, stopping it." Yellow; & taskkill /PID $p.Id /T /F 2>$null | Out-Null }
+  $text = (Get-Content $log -Raw -Encoding UTF8 -ErrorAction SilentlyContinue) + (Get-Content "$log.err" -Raw -Encoding UTF8 -ErrorAction SilentlyContinue)
+  $last = (($text -split "`n") | Where-Object { $_.Trim() } | Select-Object -Last 1)
+  if ($last) { Write-Host "  $last" }
+  if ($text -match '(?i)usage limit reached|you.ve hit your|limit will reset|5-hour limit') { Say "Claude usage limit reached. Waiting 60 min." Yellow; Start-Sleep -Seconds 3600 }
+  Push-Location $Dest; if (git status --porcelain) { git add -A 2>$null; git commit -q -m "chars-v5: checkpoint after run $i" 2>$null }; Pop-Location
+  if ($final) { break }
+}
+
+# ---- 4) pack the result ----
+Push-Location $Dest
+$changed = @(git diff --name-only chars-v4-baseline HEAD 2>$null | Where-Object { $_ -and (Test-Path $_) })
+Pop-Location
+if ($changed.Count -gt 0) {
+  $stage = Join-Path $env:TEMP "chars_v5_stage"; Remove-Item $stage -Recurse -Force -ErrorAction SilentlyContinue
+  foreach ($f in $changed) { $d = Join-Path $stage $f; New-Item -ItemType Directory -Force (Split-Path $d) | Out-Null; Copy-Item (Join-Path $Dest $f) $d -Force }
+  $zip = Join-Path $Out "characters_v5_patch.zip"; Remove-Item $zip -ErrorAction SilentlyContinue
+  Compress-Archive -Path (Join-Path $stage "*") -DestinationPath $zip
+  Say "Patch: $zip ($($changed.Count) files)" Green
+}
+$shotsSrc = Join-Path $Dest "shots_v5"
+if (Test-Path $shotsSrc) {
+  $shotsDst = Join-Path $Out "characters_v5_shots"; New-Item -ItemType Directory -Force $shotsDst | Out-Null
+  Copy-Item (Join-Path $shotsSrc "*.png") $shotsDst -Force
+  Say "Screenshots: $shotsDst" Green
+  Start-Process explorer.exe $shotsDst
+}
+Say "Finished. Report: $Out\CHARACTERS_V5_REPORT.md" Green

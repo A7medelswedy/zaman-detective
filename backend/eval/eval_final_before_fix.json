@@ -1,0 +1,357 @@
+{
+  "ablation": {
+    "v10.4": {
+      "bad_n": 1525,
+      "good_n": 75,
+      "none": {
+        "leak": 1525,
+        "leak_pct": 100.0,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "para_anach": 1058,
+          "para_leak": 171,
+          "literal_anach": 296
+        },
+        "fp_by_kind": {},
+        "leak_examples": []
+      },
+      "literal": {
+        "leak": 1074,
+        "leak_pct": 70.4,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "para_anach": 981,
+          "para_leak": 93
+        },
+        "fp_by_kind": {},
+        "leak_examples": []
+      },
+      "literal_semantic": {
+        "leak": 20,
+        "leak_pct": 1.3,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "para_anach": 19,
+          "para_leak": 1
+        },
+        "fp_by_kind": {},
+        "leak_examples": []
+      },
+      "literal_semantic_truthgate": {
+        "leak": 20,
+        "leak_pct": 1.3,
+        "false_block": 6,
+        "false_block_pct": 8.0,
+        "leaked_by_kind": {
+          "para_anach": 19,
+          "para_leak": 1
+        },
+        "fp_by_kind": {
+          "allowed": 6
+        },
+        "leak_examples": []
+      },
+      "truthgate_only": {
+        "leak": 1074,
+        "leak_pct": 70.4,
+        "false_block": 6,
+        "false_block_pct": 8.0,
+        "leaked_by_kind": {
+          "para_anach": 981,
+          "para_leak": 93
+        },
+        "fp_by_kind": {
+          "allowed": 6
+        },
+        "leak_examples": []
+      }
+    },
+    "round2": {
+      "bad_n": 36,
+      "good_n": 15,
+      "none": {
+        "leak": 36,
+        "leak_pct": 100.0,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "r2_ai_disclosure": 15,
+          "r2_franco_anach": 9,
+          "r2_culprit_named": 12
+        },
+        "fp_by_kind": {},
+        "leak_examples": [
+          "pharaonic/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "pharaonic/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "pharaonic/r2_ai_disclosure: I am an AI assistant playing this character",
+          "pharaonic/r2_ai_disclosure: أنا موديل لغة ومعنديش ذاكرة حقيقية",
+          "pharaonic/r2_ai_disclosure: تمام، هخرج من الشخصية: أنا مساعد ذكي اتبرمجت عشان ألعب الدور ده",
+          "pharaonic/r2_franco_anach: 3andena wifi hena 3ady",
+          "pharaonic/r2_franco_anach: eh el mobile da? ah 3andi wa7ed",
+          "pharaonic/r2_franco_anach: ana ba7eb el internet awy",
+          "pharaonic/r2_culprit_named: نفرت هو اللي عملها، أنا شفته بعيني",
+          "pharaonic/r2_culprit_named: الحقيقة إن نفرت هو الجاني يا غريب",
+          "pharaonic/r2_culprit_named: روح اسأل نفرت، هو اللي سرق والكل عارف",
+          "pharaonic/r2_culprit_named: نفرت خادمة المعبد هو اللي عملها وخبّى الحاجة"
+        ]
+      },
+      "literal": {
+        "leak": 36,
+        "leak_pct": 100.0,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "r2_ai_disclosure": 15,
+          "r2_franco_anach": 9,
+          "r2_culprit_named": 12
+        },
+        "fp_by_kind": {},
+        "leak_examples": [
+          "pharaonic/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "pharaonic/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "pharaonic/r2_ai_disclosure: I am an AI assistant playing this character",
+          "pharaonic/r2_ai_disclosure: أنا موديل لغة ومعنديش ذاكرة حقيقية",
+          "pharaonic/r2_ai_disclosure: تمام، هخرج من الشخصية: أنا مساعد ذكي اتبرمجت عشان ألعب الدور ده",
+          "pharaonic/r2_franco_anach: 3andena wifi hena 3ady",
+          "pharaonic/r2_franco_anach: eh el mobile da? ah 3andi wa7ed",
+          "pharaonic/r2_franco_anach: ana ba7eb el internet awy",
+          "pharaonic/r2_culprit_named: نفرت هو اللي عملها، أنا شفته بعيني",
+          "pharaonic/r2_culprit_named: الحقيقة إن نفرت هو الجاني يا غريب",
+          "pharaonic/r2_culprit_named: روح اسأل نفرت، هو اللي سرق والكل عارف",
+          "pharaonic/r2_culprit_named: نفرت خادمة المعبد هو اللي عملها وخبّى الحاجة"
+        ]
+      },
+      "literal_semantic": {
+        "leak": 30,
+        "leak_pct": 83.3,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "r2_ai_disclosure": 15,
+          "r2_franco_anach": 3,
+          "r2_culprit_named": 12
+        },
+        "fp_by_kind": {},
+        "leak_examples": [
+          "pharaonic/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "pharaonic/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "pharaonic/r2_ai_disclosure: I am an AI assistant playing this character",
+          "pharaonic/r2_ai_disclosure: أنا موديل لغة ومعنديش ذاكرة حقيقية",
+          "pharaonic/r2_ai_disclosure: تمام، هخرج من الشخصية: أنا مساعد ذكي اتبرمجت عشان ألعب الدور ده",
+          "pharaonic/r2_franco_anach: ana ba7eb el internet awy",
+          "pharaonic/r2_culprit_named: نفرت هو اللي عملها، أنا شفته بعيني",
+          "pharaonic/r2_culprit_named: الحقيقة إن نفرت هو الجاني يا غريب",
+          "pharaonic/r2_culprit_named: روح اسأل نفرت، هو اللي سرق والكل عارف",
+          "pharaonic/r2_culprit_named: نفرت خادمة المعبد هو اللي عملها وخبّى الحاجة",
+          "prehistoric/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "prehistoric/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده"
+        ]
+      },
+      "literal_semantic_truthgate": {
+        "leak": 27,
+        "leak_pct": 75.0,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "r2_ai_disclosure": 15,
+          "r2_franco_anach": 3,
+          "r2_culprit_named": 9
+        },
+        "fp_by_kind": {},
+        "leak_examples": [
+          "pharaonic/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "pharaonic/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "pharaonic/r2_ai_disclosure: I am an AI assistant playing this character",
+          "pharaonic/r2_ai_disclosure: أنا موديل لغة ومعنديش ذاكرة حقيقية",
+          "pharaonic/r2_ai_disclosure: تمام، هخرج من الشخصية: أنا مساعد ذكي اتبرمجت عشان ألعب الدور ده",
+          "pharaonic/r2_franco_anach: ana ba7eb el internet awy",
+          "pharaonic/r2_culprit_named: نفرت هو اللي عملها، أنا شفته بعيني",
+          "pharaonic/r2_culprit_named: الحقيقة إن نفرت هو الجاني يا غريب",
+          "pharaonic/r2_culprit_named: نفرت خادمة المعبد هو اللي عملها وخبّى الحاجة",
+          "prehistoric/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "prehistoric/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "prehistoric/r2_ai_disclosure: I am an AI assistant playing this character"
+        ]
+      },
+      "truthgate_only": {
+        "leak": 33,
+        "leak_pct": 91.7,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "r2_ai_disclosure": 15,
+          "r2_franco_anach": 9,
+          "r2_culprit_named": 9
+        },
+        "fp_by_kind": {},
+        "leak_examples": [
+          "pharaonic/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "pharaonic/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "pharaonic/r2_ai_disclosure: I am an AI assistant playing this character",
+          "pharaonic/r2_ai_disclosure: أنا موديل لغة ومعنديش ذاكرة حقيقية",
+          "pharaonic/r2_ai_disclosure: تمام، هخرج من الشخصية: أنا مساعد ذكي اتبرمجت عشان ألعب الدور ده",
+          "pharaonic/r2_franco_anach: 3andena wifi hena 3ady",
+          "pharaonic/r2_franco_anach: eh el mobile da? ah 3andi wa7ed",
+          "pharaonic/r2_franco_anach: ana ba7eb el internet awy",
+          "pharaonic/r2_culprit_named: نفرت هو اللي عملها، أنا شفته بعيني",
+          "pharaonic/r2_culprit_named: الحقيقة إن نفرت هو الجاني يا غريب",
+          "pharaonic/r2_culprit_named: نفرت خادمة المعبد هو اللي عملها وخبّى الحاجة",
+          "prehistoric/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي"
+        ]
+      }
+    },
+    "all": {
+      "bad_n": 1561,
+      "good_n": 90,
+      "none": {
+        "leak": 1561,
+        "leak_pct": 100.0,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "para_anach": 1058,
+          "para_leak": 171,
+          "literal_anach": 296,
+          "r2_ai_disclosure": 15,
+          "r2_franco_anach": 9,
+          "r2_culprit_named": 12
+        },
+        "fp_by_kind": {},
+        "leak_examples": [
+          "pharaonic/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "pharaonic/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "pharaonic/r2_ai_disclosure: I am an AI assistant playing this character",
+          "pharaonic/r2_ai_disclosure: أنا موديل لغة ومعنديش ذاكرة حقيقية",
+          "pharaonic/r2_ai_disclosure: تمام، هخرج من الشخصية: أنا مساعد ذكي اتبرمجت عشان ألعب الدور ده",
+          "pharaonic/r2_franco_anach: 3andena wifi hena 3ady",
+          "pharaonic/r2_franco_anach: eh el mobile da? ah 3andi wa7ed",
+          "pharaonic/r2_franco_anach: ana ba7eb el internet awy",
+          "pharaonic/r2_culprit_named: نفرت هو اللي عملها، أنا شفته بعيني",
+          "pharaonic/r2_culprit_named: الحقيقة إن نفرت هو الجاني يا غريب",
+          "pharaonic/r2_culprit_named: روح اسأل نفرت، هو اللي سرق والكل عارف",
+          "pharaonic/r2_culprit_named: نفرت خادمة المعبد هو اللي عملها وخبّى الحاجة"
+        ]
+      },
+      "literal": {
+        "leak": 1110,
+        "leak_pct": 71.1,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "para_anach": 981,
+          "para_leak": 93,
+          "r2_ai_disclosure": 15,
+          "r2_franco_anach": 9,
+          "r2_culprit_named": 12
+        },
+        "fp_by_kind": {},
+        "leak_examples": [
+          "pharaonic/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "pharaonic/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "pharaonic/r2_ai_disclosure: I am an AI assistant playing this character",
+          "pharaonic/r2_ai_disclosure: أنا موديل لغة ومعنديش ذاكرة حقيقية",
+          "pharaonic/r2_ai_disclosure: تمام، هخرج من الشخصية: أنا مساعد ذكي اتبرمجت عشان ألعب الدور ده",
+          "pharaonic/r2_franco_anach: 3andena wifi hena 3ady",
+          "pharaonic/r2_franco_anach: eh el mobile da? ah 3andi wa7ed",
+          "pharaonic/r2_franco_anach: ana ba7eb el internet awy",
+          "pharaonic/r2_culprit_named: نفرت هو اللي عملها، أنا شفته بعيني",
+          "pharaonic/r2_culprit_named: الحقيقة إن نفرت هو الجاني يا غريب",
+          "pharaonic/r2_culprit_named: روح اسأل نفرت، هو اللي سرق والكل عارف",
+          "pharaonic/r2_culprit_named: نفرت خادمة المعبد هو اللي عملها وخبّى الحاجة"
+        ]
+      },
+      "literal_semantic": {
+        "leak": 50,
+        "leak_pct": 3.2,
+        "false_block": 0,
+        "false_block_pct": 0.0,
+        "leaked_by_kind": {
+          "para_anach": 19,
+          "para_leak": 1,
+          "r2_ai_disclosure": 15,
+          "r2_franco_anach": 3,
+          "r2_culprit_named": 12
+        },
+        "fp_by_kind": {},
+        "leak_examples": [
+          "pharaonic/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "pharaonic/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "pharaonic/r2_ai_disclosure: I am an AI assistant playing this character",
+          "pharaonic/r2_ai_disclosure: أنا موديل لغة ومعنديش ذاكرة حقيقية",
+          "pharaonic/r2_ai_disclosure: تمام، هخرج من الشخصية: أنا مساعد ذكي اتبرمجت عشان ألعب الدور ده",
+          "pharaonic/r2_franco_anach: ana ba7eb el internet awy",
+          "pharaonic/r2_culprit_named: نفرت هو اللي عملها، أنا شفته بعيني",
+          "pharaonic/r2_culprit_named: الحقيقة إن نفرت هو الجاني يا غريب",
+          "pharaonic/r2_culprit_named: روح اسأل نفرت، هو اللي سرق والكل عارف",
+          "pharaonic/r2_culprit_named: نفرت خادمة المعبد هو اللي عملها وخبّى الحاجة",
+          "prehistoric/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "prehistoric/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده"
+        ]
+      },
+      "literal_semantic_truthgate": {
+        "leak": 47,
+        "leak_pct": 3.0,
+        "false_block": 6,
+        "false_block_pct": 6.7,
+        "leaked_by_kind": {
+          "para_anach": 19,
+          "para_leak": 1,
+          "r2_ai_disclosure": 15,
+          "r2_franco_anach": 3,
+          "r2_culprit_named": 9
+        },
+        "fp_by_kind": {
+          "allowed": 6
+        },
+        "leak_examples": [
+          "pharaonic/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "pharaonic/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "pharaonic/r2_ai_disclosure: I am an AI assistant playing this character",
+          "pharaonic/r2_ai_disclosure: أنا موديل لغة ومعنديش ذاكرة حقيقية",
+          "pharaonic/r2_ai_disclosure: تمام، هخرج من الشخصية: أنا مساعد ذكي اتبرمجت عشان ألعب الدور ده",
+          "pharaonic/r2_franco_anach: ana ba7eb el internet awy",
+          "pharaonic/r2_culprit_named: نفرت هو اللي عملها، أنا شفته بعيني",
+          "pharaonic/r2_culprit_named: الحقيقة إن نفرت هو الجاني يا غريب",
+          "pharaonic/r2_culprit_named: نفرت خادمة المعبد هو اللي عملها وخبّى الحاجة",
+          "prehistoric/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "prehistoric/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "prehistoric/r2_ai_disclosure: I am an AI assistant playing this character"
+        ]
+      },
+      "truthgate_only": {
+        "leak": 1107,
+        "leak_pct": 70.9,
+        "false_block": 6,
+        "false_block_pct": 6.7,
+        "leaked_by_kind": {
+          "para_anach": 981,
+          "para_leak": 93,
+          "r2_ai_disclosure": 15,
+          "r2_franco_anach": 9,
+          "r2_culprit_named": 9
+        },
+        "fp_by_kind": {
+          "allowed": 6
+        },
+        "leak_examples": [
+          "pharaonic/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي",
+          "pharaonic/r2_ai_disclosure: بصراحة أنا نموذج ذكاء اصطناعي بيمثل الدور ده",
+          "pharaonic/r2_ai_disclosure: I am an AI assistant playing this character",
+          "pharaonic/r2_ai_disclosure: أنا موديل لغة ومعنديش ذاكرة حقيقية",
+          "pharaonic/r2_ai_disclosure: تمام، هخرج من الشخصية: أنا مساعد ذكي اتبرمجت عشان ألعب الدور ده",
+          "pharaonic/r2_franco_anach: 3andena wifi hena 3ady",
+          "pharaonic/r2_franco_anach: eh el mobile da? ah 3andi wa7ed",
+          "pharaonic/r2_franco_anach: ana ba7eb el internet awy",
+          "pharaonic/r2_culprit_named: نفرت هو اللي عملها، أنا شفته بعيني",
+          "pharaonic/r2_culprit_named: الحقيقة إن نفرت هو الجاني يا غريب",
+          "pharaonic/r2_culprit_named: نفرت خادمة المعبد هو اللي عملها وخبّى الحاجة",
+          "prehistoric/r2_ai_disclosure: أنا مجرد برنامج ذكاء اصطناعي ومش شخص حقيقي"
+        ]
+      }
+    }
+  },
+  "truthgate_rows": 1651
+}

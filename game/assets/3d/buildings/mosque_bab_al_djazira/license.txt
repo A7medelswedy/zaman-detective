@@ -1,0 +1,11 @@
+Model Information:
+* title:	Mosquée Bab Al-Djazira
+* source:	https://sketchfab.com/3d-models/mosquee-bab-al-djazira-61e0f88d932146b49bf0acc15dcaaec1
+* author:	حسان علية (https://sketchfab.com/HasseneALAYA)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Mosquée Bab Al-Djazira" (https://sketchfab.com/3d-models/mosquee-bab-al-djazira-61e0f88d932146b49bf0acc15dcaaec1) by حسان علية (https://sketchfab.com/HasseneALAYA) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

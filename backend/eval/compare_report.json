@@ -1,0 +1,45 @@
+{
+  "eras": [
+    "pharaonic",
+    "prehistoric",
+    "fatimid"
+  ],
+  "reps": 2,
+  "layers": {
+    "offline_bank": {
+      "n": 451,
+      "schema_valid_pct": 100.0,
+      "guard_pass_pct": 99.8,
+      "era_leak_pct": 0.2,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 0,
+      "latency_ms_p95": 0,
+      "judge_mean": null
+    },
+    "local": {
+      "n": 200,
+      "schema_valid_pct": 91.0,
+      "guard_pass_pct": 87.0,
+      "era_leak_pct": 4.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 2061,
+      "latency_ms_p95": 2889,
+      "judge_mean": null
+    },
+    "gemini": {
+      "n": 200,
+      "schema_valid_pct": 0.0,
+      "guard_pass_pct": 0.0,
+      "era_leak_pct": 0.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 7990,
+      "latency_ms_p95": 11460,
+      "judge_mean": null,
+      "models_used": {},
+      "finish_reasons": {}
+    }
+  }
+}

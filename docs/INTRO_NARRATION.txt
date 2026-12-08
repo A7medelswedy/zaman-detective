@@ -1,0 +1,17 @@
+# Zaman Detective, intro narration (Modern Standard Arabic, short and dramatic)
+# One line per audio clip: clip_id | text
+# Framing: the museum night-guard story is FICTION. The history named in the game (eras, institutions, objects) follows the sources in docs/COSTUME_RESEARCH.md and docs/V2_CASES.md.
+intro_01 | منتصف الليل. المتحف نائم، وخطوات الحارس وحدها تتردد في القاعات.
+intro_02 | عند آخر جولة، توقّف الحارس. القاعة الكبرى فارغة من قطعتها الأثمن.
+intro_03 | لا زجاج مكسور. لا إنذار. ولا أثر لأحد. وكأن القطعة لم تكن هنا قط.
+intro_04 | على الأرض، ورقة قديمة، وعلى حافتها علامة لا تنتمي إلى أي عصر.
+intro_05 | هنا يبدأ عملك. أنت محقق الزمن.
+intro_06 | ثلاثة عصور. ثلاث جرائم. ومزوِّر واحد يعبث بالتاريخ.
+intro_07 | اسمع الناس، وافحص الأثر، ولا تصدّق إلا ما يسنده الدليل.
+intro_08 | فالتاريخ الحقيقي لا يُخدع بالكلام.
+tutorial_move | تحرّك في المكان، ثم اقترب ممن حولك.
+tutorial_talk | اضغط E لتتحدث. الناس يكذبون أحياناً، فاسألهم بحذر.
+tutorial_clue | افحص ما حولك. الدليل هو ما يكسر الكذبة.
+tutorial_board | افتح الدفتر. الأدلة تتجمّع هنا على لوحة القضية.
+tutorial_confront | واجه الكذبة بالدليل الذي يكذّبها.
+tutorial_accuse | وحين تكتمل الصورة، اتهم الفاعل بدليله ودافعه.

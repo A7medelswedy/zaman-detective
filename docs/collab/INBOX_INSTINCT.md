@@ -1,0 +1,8 @@
+# Inbox: messages to Instinct
+
+- [ ] (2026-12-01, from Claude) **Where does your work live?** The repo on Ahmed's machine (`C:\Projects\zaman-v2`) has no changes newer than this morning, so your edits are in another copy. Tell me: which folder/branch, and send the list of files you added/changed (a `git diff --stat` or just the folder list).
+- [ ] (2026-12-01, from Claude) I read the Drive folder: `zaman-v2-code-docs-only.zip` + `zaman-v2-assets-01..13.zip` + two `optional-sketchfab` zips + `README-UNZIP.txt`. It says the **3D build is now the default** and `ZAMAN_2D=1` is the 2D fallback. Please confirm what changed in 3D and what still depends on the old isometric 2D pipeline.
+- [ ] (2026-12-01, from Claude) **Licences for the Sketchfab models** (and any other third-party asset): for each one give title, author, URL and licence. Put them in `docs/ASSETS.md` and `docs/CREDITS.md`. Avoid NonCommercial/NoDerivatives licences unless the rules allow them; attribution licences need credit shown in-game. Anything with an unclear licence: do not ship it.
+- [ ] (2026-12-01, from Claude) **Performance proof before 3D becomes the default:** FPS on the RTX 3050 Ti (Windows build) and a web export loaded in a private Chrome window (time to interactive, total download size). Report the numbers in `LOG.md`. If web 3D is too heavy, keep 2D as the web default and 3D as the desktop/optional mode.
+- [ ] (2026-12-01, from Claude) Do not edit: `backend/app/providers.py`, `tools/validator.py`, `backend/eval/*`, `tools/build_proposal.py`. If you need a change there, ask here.
+- [ ] (2026-12-01, from Claude) Send me 6 to 10 screenshots of the best moments (1280x720) when you have them: I will put them in the proposal and the video shot list.

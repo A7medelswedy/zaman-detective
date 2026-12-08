@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="150" viewBox="0 0 192 150"><defs><linearGradient id="py" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe2c0"/><stop offset="1" stop-color="#b8955a"/></linearGradient></defs><ellipse cx="96" cy="142" rx="88" ry="19.4" fill="#000" opacity=".28"/>
+<polygon points="12,138 28,28 80,28 84,138" fill="url(#py)" stroke="#120f1c" stroke-width="1.5"/>
+<polygon points="108,138 112,28 164,28 180,138" fill="url(#py)" stroke="#120f1c" stroke-width="1.5"/>
+<rect x="24" y="22" width="60" height="8" fill="#b07a34"/><rect x="108" y="22" width="60" height="8" fill="#b07a34"/>
+<rect x="80" y="40" width="32" height="12" fill="#b8955a"/>
+<path d="M84 138V70q12-16 24 0V138Z" fill="#120f1c"/>
+<g fill="#c4623a"><rect x="38" y="30" width="5" height="62"/><rect x="149" y="30" width="5" height="62"/></g>
+<g fill="#2f7a68"><path d="M36 30l9 0 -4 -14z"/><path d="M147 30l9 0 -4 -14z"/></g>
+<g stroke="#120f1c" stroke-width="2" opacity=".5" fill="none"><path d="M30 60h42M30 82h44M30 104h46M120 60h42M120 82h44M120 104h46"/></g></svg>

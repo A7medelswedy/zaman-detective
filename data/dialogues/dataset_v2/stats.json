@@ -1,0 +1,16 @@
+{
+ "train": 5680,
+ "extra_unique": 45,
+ "held_out_npcs": [
+  "fatimid/umm_hamdan",
+  "pharaonic/bata",
+  "prehistoric/oba"
+ ],
+ "extra_by_intent": {
+  "injection": 9,
+  "anachronism": 9,
+  "locked": 8,
+  "alibi": 10,
+  "ask_fact": 9
+ }
+}

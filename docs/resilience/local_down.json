@@ -1,0 +1,55 @@
+{
+  "frame_max_ms": 24.0,
+  "frame_p99_ms": 8.0,
+  "frames": 8732,
+  "frames_over_50ms": 0,
+  "music_gap_worst_ms": 0.0,
+  "notes": [],
+  "ok": true,
+  "online_after_probe": true,
+  "playable": true,
+  "popups": [],
+  "row": "local_down",
+  "slot_summaries": [
+    "خانة 1: 1 من 3 شظايا",
+    "خانة 2: فاضية",
+    "خانة 3: فاضية"
+  ],
+  "sounds": [
+    "music:pharaonic=playing"
+  ],
+  "total_s": 65.702,
+  "ttf_max_ms": 3921,
+  "turns": [
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "إيه اللي حصل هنا بالظبط؟",
+      "say": "يا سيدي، أنا مجرد خادم بسيط، قلبي يرتجف خوفاً من غضب الكاتب ",
+      "source": "online",
+      "ttf_ms": 3921
+    },
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "إنت كنت فين ساعة ما الحاجة اختفت؟",
+      "say": "كنت أحمل حجارة البناء الثقيلة بعيداً عن خيمة الكاتب، أعمل في",
+      "source": "online",
+      "ttf_ms": 1788
+    },
+    {
+      "got_text": true,
+      "layer": "gemini",
+      "offline_reason": "",
+      "q": "شفت حد غريب؟",
+      "say": "لم أرَ وجهاً غريباً يا سيدي، فالخوف من غضب الكاتب سننموت يجع",
+      "source": "online",
+      "ttf_ms": 1641
+    }
+  ],
+  "visible_errors": [],
+  "voice_overlap_ms": 0.0,
+  "window_s": 60.0
+}
