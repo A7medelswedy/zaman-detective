@@ -15,6 +15,8 @@ static func ensure_limiter() -> void:
 	if _limited:
 		return
 	_limited = true
+	if OS.has_feature("web"):  # web plays samples without bus effects; adding one at run time broke web audio
+		return
 	var idx := AudioServer.get_bus_index("Master")
 	if idx < 0:
 		return
@@ -144,12 +146,12 @@ static func _duck(tree: SceneTree, on: bool, delay: float) -> void:
 		if snd != null:
 			for key in ["_music", "_music_old"]:
 				var p = snd.get(key)
-				if p is AudioStreamPlayer:
+				if p is AudioStreamPlayer and (p as AudioStreamPlayer).bus != DUCK_BUS:
 					(p as AudioStreamPlayer).bus = DUCK_BUS
 			var amb = snd.get("_amb")
 			if amb is Dictionary:
 				for p in (amb as Dictionary).values():
-					if p is AudioStreamPlayer:
+					if p is AudioStreamPlayer and (p as AudioStreamPlayer).bus != DUCK_BUS:
 						(p as AudioStreamPlayer).bus = DUCK_BUS
 		_ramp_bus(tree, idx, DUCK_DB, 0.25)
 		return

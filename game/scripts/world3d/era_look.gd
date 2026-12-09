@@ -9,6 +9,7 @@ const WEB := 1    # balanced, the default (desktop and browser): no SSAO or glow
 const LOW := 0    # weak GPUs: no shadows, shafts or particles, lower 3D resolution
 const RENDER_SCALE := [0.7, 0.85, 1.0]          # by level; the UI stays at full resolution
 const SHADOW_DISTANCE := [0.0, 45.0, 70.0]
+const WEB_LOW_SCALE := 0.6                      # browser light level: fewer 3D pixels to fill
 
 ## day_sky_* / day_fog / sun tint are blended in by daylight, so night stays night.
 const LOOKS := {
@@ -211,7 +212,7 @@ func set_level(l: int) -> void:
 		else DirectionalLight3D.SHADOW_PARALLEL_2_SPLITS)
 	sun.directional_shadow_max_distance = maxf(SHADOW_DISTANCE[l], 1.0)
 	if is_inside_tree():
-		get_viewport().scaling_3d_scale = RENDER_SCALE[l]
+		get_viewport().scaling_3d_scale = WEB_LOW_SCALE if (l == LOW and OS.has_feature("web")) else RENDER_SCALE[l]
 		RenderingServer.directional_shadow_atlas_set_size(4096 if l == HIGH else 2048, true)
 	env.fog_aerial_perspective = 0.35 if l > LOW else 0.0
 	sun.shadow_enabled = l > LOW

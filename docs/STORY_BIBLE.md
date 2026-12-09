@@ -1,7 +1,7 @@
 # STORY BIBLE — Zaman Detective (محقق الزمن)
 
 V19 (story updated 8 Dec; the case audit in section 8 is from V16.4). One page of story truth that all content (eras YAML, meta.yaml, voices, bank, video) must agree with.
-Sources: docs/DESIGN_V2.md (meta-plot, law), docs/VISION_V2.md (brief), content/eras/*.yaml (cases), content/meta/meta.yaml (acts, finale, endings).
+Sources: docs/archive/DESIGN_V2.md (meta-plot, law), docs/archive/VISION_V2.md (brief), content/eras/*.yaml (cases), content/meta/meta.yaml (acts, finale, endings).
 Rule that never bends: **code owns the truth** (who did it, what is proven, which ending); the LLM only voices it.
 
 ## 1. Premise

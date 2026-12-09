@@ -68,9 +68,9 @@ func _init() -> void:
 	portal.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(portal)
 	var box := VBoxContainer.new()
-	box.position = Vector2(200, 24)
+	box.position = Vector2(200, 14)
 	box.custom_minimum_size = Vector2(240, 280)
-	box.add_theme_constant_override("separation", 8)
+	box.add_theme_constant_override("separation", 6)
 	add_child(box)
 	var title := Label.new()
 	title.text = "محقق الزمن"
@@ -80,12 +80,14 @@ func _init() -> void:
 	title.add_theme_font_size_override("font_size", 34)
 	box.add_child(title)
 	var tag := Label.new()
-	tag.text = "إنت شاب من ٢٠٢٦ تايه في الزمن.\nاكشف الكدّاب في كل عصر."
+	tag.text = "إنت شاب من ٢٠٢٦ تايه في الزمن.\nاكشف الكدّاب في كل عصر.
+دوّر على الحقيقة يا محقق."
 	tag.text_direction = Control.TEXT_DIRECTION_RTL
 	tag.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	tag.add_theme_font_size_override("font_size", 11)
 	tag.add_theme_color_override("font_outline_color", Color.BLACK)
 	tag.add_theme_constant_override("outline_size", 4)
+	tag.add_theme_constant_override("line_spacing", -3)  # three lines + five buttons fit 360 px
 	tag.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	tag.custom_minimum_size = Vector2(240, 0)
 	box.add_child(tag)

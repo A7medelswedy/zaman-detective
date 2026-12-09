@@ -1,0 +1,24 @@
+# 5-minute video, in order. Script and voice-over text: docs/AWARDS_AND_PITCH.md section 2.
+# Record raw clips into video/raw/ (OBS or Win+G, 1280x720 or 1920x1080), name them as below, then:
+#   powershell -ExecutionPolicy Bypass -File tools/video/edit.ps1
+# Each shot: file (video or png), optional in/out (seconds into the clip), or dur for a still image;
+# caption = short on-screen line (Arabic is shaped for you); award = what the shot proves (for us, not shown).
+# Optional: voiceover: a wav/mp3 laid over the whole cut (the clips' own sound is kept at music_level).
+voiceover: null
+music_level: 0.35
+shots:
+  - {id: title,      file: video/cards/title.png, dur: 3, award: Clarity}
+  # TODO record by hand, then uncomment:
+  # {id: hook,       file: video/raw/01_hook.mp4, in: 0, out: 12, caption: "حد بيزوّر التاريخ", award: Clarity}
+  - {id: problem,    file: video/cards/problem.png, dur: 12, award: Problem}
+  - {id: stone_age,  file: video/raw/02_stone_age.mp4, in: 0, out: 35, caption: "العصر الحجري: حجر النار المختفي", award: "Arabic AI + impact as a game"}
+  - {id: pharaonic,  file: video/raw/03_pharaonic.mp4, in: 52, out: 87, caption: "الفرعوني: البردية المسروقة", award: "Best Generative AI"}
+  - {id: fatimid,    file: video/raw/04_fatimid.mp4, in: 0, out: 35, caption: "الفاطمي: صك الوقف المزور", award: "Best Social Impact"}
+  # TODO record by hand, then uncomment:
+  # {id: guard,      file: video/raw/05_guard_inspector.mp4, in: 0, out: 15, caption: "عين الحارس: اللغة للموديل، والحقيقة للكود", award: "Best Innovation"}
+  # TODO record by hand, then uncomment:
+  # {id: offline,    file: video/raw/06_network_cut.mp4, in: 0, out: 15, caption: "النت وقع... واللعبة مكمّلة على موديلنا", award: "Best Arabic AI"}
+  # V24: cut to fit 3:00
+  # - {id: finale,     file: video/raw/07_finale.mp4, in: 0, out: 30, caption: "نهاية متبنية من اختياراتك", award: Innovation}
+  - {id: numbers,    file: video/cards/numbers.png, dur: 12, award: "AI technical quality"}
+  - {id: end,        file: video/cards/end.png, dur: 6, award: Clarity}

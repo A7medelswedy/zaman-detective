@@ -254,7 +254,7 @@ map:
     gaba: {default: riverbank, noon: fish_rack}
 
 objects:
-- {id: o_forger_sand, name_ar: خطوط غريبة في الرمل جنب حجر النار, area: fire_pit, gives_clue: c_forger_mark}   # V19 Forger trace, found by hand
+- {id: o_forger_sand, name_ar: خطوط غريبة في الرمل جنب الموقد, area: fire_pit, gives_clue: c_forger_mark}   # V19 Forger trace, found by hand
 - {id: o_fish_rack, name_ar: رف تجفيف السمك, area: fish_rack, gives_clue: c_fish_missing}
 - {id: o_cave_soot, name_ar: سواد على حيطة الكهف, area: cave, gives_clue: c_cave_soot}
 - {id: o_footprints, name_ar: آثار أقدام صغيرة على الطين, area: riverbank, gives_clue: c_footprints}
@@ -269,7 +269,7 @@ objects:
 - {id: o_wet_clay, name_ar: طين مبلول على الشط, area: riverbank, gives_clue: c_wet_clay}
 - {id: o_empty_rack, name_ar: رف السمك الفاضي والحبال المقصوصة, area: fish_rack, gives_clue: c_empty_rack}
 - {id: o_trade_flint, name_ar: صوّان جديد غريب اللون, area: hunting_ridge, gives_clue: c_trade_flint}
-- {id: o_wood_chisel, name_ar: أزميل خشب عليه حراشف, area: fire_pit, gives_clue: c_chisel_scales}
+- {id: o_wood_chisel, name_ar: إزميل خشب عليه حراشف, area: fire_pit, gives_clue: c_chisel_scales}
 
 npc_archetypes:
   - {role: hunter, traits: [proud, strong], typical_secret: "ate from the shared food store"}
@@ -317,7 +317,7 @@ fallback_case:
 
   clues:
     - {id: c_forger_mark, source: object, red_herring: true, location_or_npc: o_forger_sand,
-       text: "خطوط مرسومة في الرمل جنب حجر النار، وعلى الحجر علامة محفورة بإزميل معدن دقيق. في زمن الصوان ده مستحيل. مين محتاج التزوير ده؟", contradicts: [], requires: []}
+       text: "خطوط مرسومة في الرمل جنب الموقد، وعلى حجر الموقد الكبير علامة محفورة بإزميل معدن دقيق. في زمن الصوان ده مستحيل. مين محتاج التزوير ده؟", contradicts: [], requires: []}
     - {id: c_fish_missing, source: object, location_or_npc: o_fish_rack,
        text: "سمك كتير ناقص من الرف وفيه حراشف عند باب كوخ أوبا", contradicts: [l_oba_slept], requires: []}
     - {id: c_cave_soot, source: object, location_or_npc: o_cave_soot,
@@ -433,6 +433,7 @@ fallback_case:
 
   trial:   # V3.4: tribal council (CourtEngine). Fire-oath + ordeal rules are data; the LLM only voices.
     court_ar: "مجلس القبيلة حوالين النار"
+    judge: {npc: kabo, ask_ar: "النار شاهدة. قول اللي عندك، وورّي الكبار اللي في إيدك."}   # V24: walk to this NPC to open the court
     law_ar: "عرف القبيلة: الشاهد يحلف بالنار قبل ما يتكلم، والغريب يعدّي محنة النار (يمشي حوالين الجمر ويحلف) قبل ما كلامه يتصدّق. وجوع الأطفال وبردهم بيخففوا العقاب، والكبير اللي يسيب الموقد من غير حارس بيشيل نص الذنب."
     charge: {accused_id: tita, offense_ar: "سرقة حجر النار"}
     procedure:
@@ -592,6 +593,7 @@ extra_cases:
     واقفة بتشاور على شروق الشمس في الانقلاب الصيفي، وده من أقدم الأمثلة على رصد الفلك.
   trial:
     court_ar: مجلس القبيلة حوالين النار
+    judge: {npc: kabo, ask_ar: "النار شاهدة. قول اللي عندك، وورّي الكبار اللي في إيدك."}   # V24: walk to this NPC to open the court
     law_ar: 'عرف القبيلة: الشاهد يحلف بالنار قبل ما يتكلم. اللي يزحزح حجر العلامة بيعرّض القبيلة كلها لخطر الغلط
       في الميعاد.'
     charge: {accused_id: oba, offense_ar: زحزحة حجر العلامة}
@@ -765,6 +767,7 @@ extra_cases:
     في الشتا.
   trial:
     court_ar: مجلس القبيلة عند النار
+    judge: {npc: kabo, ask_ar: "النار شاهدة. قول اللي عندك، وورّي الكبار اللي في إيدك."}   # V24: walk to this NPC to open the court
     law_ar: 'عند النار الكلمة بالبيّنة اللي الكل يشوفها: حاجة ملموسة أو شاهد. الظن القديم مابيثبتش ذنب جديد.'
     charge: {accused_id: ramo, offense_ar: سرقة مخزون السمك ومبادلته من غير علم القبيلة}
     procedure:

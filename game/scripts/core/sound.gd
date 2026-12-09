@@ -86,6 +86,11 @@ func _ready() -> void:
 	_music = AudioStreamPlayer.new()
 	_music_old = AudioStreamPlayer.new()
 	_voice = AudioStreamPlayer.new()
+	# music and ambience live on the VoiceDuck bus from the start (default_bus_layout.tres): moving a playing
+	# player to another bus, or adding a bus at run time, silenced the web build (sample playback)
+	if AudioServer.get_bus_index(VoiceGate.DUCK_BUS) >= 0:
+		_music.bus = VoiceGate.DUCK_BUS
+		_music_old.bus = VoiceGate.DUCK_BUS
 	add_child(_music)
 	add_child(_music_old)
 	add_child(_voice)
@@ -239,6 +244,8 @@ func _set_layers(layers: Array[String]) -> void:
 		if not _amb.has(id):
 			var p := AudioStreamPlayer.new()
 			add_child(p)
+			if AudioServer.get_bus_index(VoiceGate.DUCK_BUS) >= 0:
+				p.bus = VoiceGate.DUCK_BUS
 			_amb[id] = p
 		var pl: AudioStreamPlayer = _amb[id]
 		if not pl.playing:

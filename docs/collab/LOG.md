@@ -37,3 +37,37 @@
 - 2026-12-05 Claude V17.3: live reply voice. Touched Instinct areas minimally: era_scene.gd (VoiceChain wiring, cancel on close/new question, warm), settings.gd (checkbox 'صوت الشخصيات في الحوار'), voice_gate.gd (duck_for). New: scripts/ai/voice_chain.gd, backend /tts. project.godot: audio/general/text_to_speech=true.
 - 2026-12-08 Claude: P1-5 fixed (spice_market npc positions spread in content/eras/fatimid.yaml, rebuilt); cbx_samples CPU detection fixed. Laptop on battery 6% slowed v3 training, owner asked to plug in.
 - 2026-12-08 Claude V22: redesigned game/scripts/ui/end_card.gd (owner: case scenes had no design): era header + fragment, culprit portrait card, drawn stars, score pills, history well, sentence cards, footer. Same public API; GUT end-card tests pass.
+- 2026-12-08 Claude V22: court_screen.gd restyled to the end-card look (era header band, log well, primary verdict button); bug-fix level change, GUT UI tests pass.
+
+## 2026-12-08 (Claude) V23 HUD + objective card redesign (owner: "very ugly")
+- game/scripts/ui/hud_bar.gd rewritten: RTL strip in 3 groups (place name large + "slot time · left" small; era-cases chip with its own count label and progress bar, B key only in the tooltip; equal icon squares for coins / clues / hint / pause with tooltips). Numbers are separate LTR labels, so bidi order cannot jump. The old one-line `hud` label stays in the tree, hidden (tests read it).
+- game/scripts/ui/case_meter.gd: "الهدف الحالي" title + keycap chips (keys taken out of the sentence), the step (1-2 lines), case name + stage as a muted subtitle, two meters (الأدلة, الكذبات) with bars; moved to y=50 under the taller HUD; fades out while a wide inner-voice card covers it. `_label` keeps the full plain text (tests).
+- game/scripts/world/era_scene.gd `_refresh_clock`: also calls hud_bar.set_place / set_cases (bug-fix-level edit in Instinct's area, logged here).
+- tools/capture_views.ps1: new -Res parameter (e.g. 1920x1080).
+- Screens: before docs/screens/v22/c, after docs/screens/v23/hud720 and hud1080.
+
+## 2026-12-09 Claude: story fixes + feature-audit hides (V24)
+- content: forger trace moved from "حجر النار" (the stolen object itself) to "حجر الموقد" in the unvoiced texts (meta trace, o_forger_sand, c_forger_mark); the voiced hub_after and finale forger lines keep their recorded words (clips exist; changing them needs the owner); pharaonic ink line says "من الشمال لليمين"; Fatimid trace is a sealed sheet on the market bench; o_wood_chisel spelling إزميل.
+- meta mirrors: shamed_culprit now checked before taught_fire (a solve always sets taught_fire, so shaming was never mirrored). Same order fix in era_scene.gd pharaonic arrival line (Instinct area, bug fix).
+- inventory_panel.gd (Instinct area): hid the empty "لوحة الأدلة" tab and the quests tab; era_scene.gd keys map: minigames/trade show no key hint. Owner: no feature without a purpose.
+- intro_v19_02 text NOT changed: it has a recorded voice clip with the same words.
+
+## 2026-12-09 Claude: court with a judge you walk to (V24, owner ask)
+- Data: every trial (10, all eras) has `judge: {npc, ask_ar}`: Kabo (Stone Age), Khenti / Senenmut (Pharaonic, vizier's court), Qadi Ibrahim / Nassim the muhtasib (Fatimid). Validator `check_judges`: an era NPC, never the accused, has an opening line.
+- dialogue_panel.gd (Instinct area): "المحكمة" button shown only when talking to the active case's judge -> court_requested -> era_scene opens the court; court_screen.gd opens with the judge's line; a conviction goes straight to "who and why" before the judge (no detour to the notebook). C still opens the court as a shortcut.
+- Tests: tests/test_court_judge.gd (3). Captures: docs/screens/v24/court/ (tools/capture_views.ps1 court_<era>, judge_<era>).
+
+## 2026-12-09 Claude: web 3D grey screen fixed (V24)
+- realm3d.gd (bug fix): on the web with ?mode=3d the auto-quality no longer switches to 2D; it drops to the lightest 3D look.
+- era_scene.gd (bug fix): after any 2D fallback the illustrated backdrop is shown again (it stayed hidden: grey screen).
+- Measured in Chromium on our laptop: 15-18 FPS in the Stone Age camp, ~350 MB JS heap; 3D pck 233 MB (itch.io limit 200 MB per file), so itch gets the 2D build.
+
+## 2026-12-09 Claude: 3D only on the web + graphics quality in Settings (V24, owner: "leave 2D, the 3D game is the game")
+- realm3d.gd: the browser is 3D by default (?mode=2d is the only way to the flat view); on the web a slow machine drops to the lightest 3D look, never to 2D.
+- settings.gd (Instinct area): "الرسوميات" row: خفيفة / متوازنة / عالية (عالية on desktop only), applied live to the 3D world and remembered (same levels as F10).
+- Texture import limits (assets, Instinct area) so the web pck fits itch.io's 200 MB per file: 12 cast skins and the painted column at 1024 px, 21 prop normal maps at 512 px. Colour maps of props, hair, eyes untouched.
+- tools/build_web.py --3d-only -> dist/web3d/.
+
+## 2026-12-09 02:00 Claude: bug fix in era_scene (Instinct area)
+- era_scene.gd `_apply_illustrated`: the V24 line `illus.visible = true` showed the illustrated location (e.g. the cave) on top of a live 3D realm when the player walked into a new zone. Now it is visible only when no Realm3D is running (the 2D-fallback grey-screen fix still holds). 372/372 GUT.
+- demo_director.gd (recording aid, ZAMAN_DEMO only): `court:<judge>` step, ZAMAN_DEMO_Q questions, one interact key press. tools/video/record.py records the era clips.

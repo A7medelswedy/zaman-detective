@@ -31,4 +31,4 @@ Quaternius Universal Animation Library mannequins and 43 clips, CC0. See `game/a
 Face kit (nose, ears, brow, lips) is authored in Blender 4.2 headless: `tools/blender/face_kit.py` -> `assets/3d/props/face_kit.glb` (ours, no third-party license). Everything else is built in code.
 
 ## Where AI is used here
-Nowhere new. 3D is presentation. The AI table is in `docs/V2_CASES.md`.
+Nowhere new. 3D is presentation. The AI table is in `docs/archive/V2_CASES.md`.

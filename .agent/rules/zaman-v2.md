@@ -2,7 +2,7 @@
 
 أنت مطوّر على مشروع "Zaman Detective" (لعبة Godot 4.7.2 + backend FastAPI). اشتغل في هذا الفولدر فقط (C:\Projects\zaman-v2) على branch v2.
 
-ابدأ بقراءة: CLAUDE.md ثم docs/VISION_V2.md ثم docs/ITEMS_COURT_V2.md ثم docs/TASKS_V2.md ثم docs/STATUS_V2.md.
+ابدأ بقراءة: CLAUDE.md ثم docs/archive/VISION_V2.md ثم docs/archive/ITEMS_COURT_V2.md ثم docs/TASKS_V2.md ثم docs/STATUS_V2.md.
 
 نفّذ المهام المفتوحة في docs/TASKS_V2.md بالترتيب، واحدة ورا التانية، بدءًا من أول مهمة مفتوحة (V3.5 وما بعدها). كمّل بدقة وقوة وبدون توقف، ولا تسأل إلا لو فيه قرار لا رجعة فيه. حمّل أي skills أو أدوات تحتاجها.
 

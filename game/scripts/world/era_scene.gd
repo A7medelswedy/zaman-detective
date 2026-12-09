@@ -136,10 +136,10 @@ func _ensure_inputs() -> void:
 		"map": [KEY_M],
 		"cases": [KEY_B],
 		"court": [KEY_C],
-		"minigames": [KEY_G],
+		"minigames": [],  # V23 owner rule "nothing pointless": side loop off the core, no key in the demo
 		"hint": [KEY_H],
 		"skip_tutorial": [KEY_T],
-		"trade": [KEY_V],
+		"trade": [],  # V23: buying evidence weakens "find it yourself"; no key in the demo
 		"fullscreen": [KEY_F11],
 	}
 	for action: String in keys:
@@ -488,6 +488,10 @@ func _rebuild_location() -> void:
 	_build_world()
 	_apply_illustrated()
 	_build_fires()
+	if w3d != null and is_instance_valid(w3d):  # V24: a rebuilt 2D layer must stay hidden under the 3D realm
+		tile_layer.visible = false
+		world.visible = false
+		atmosphere.visible = false
 	Sound.play_location_ambience(era_id, GameState.location)
 	_refresh_clock()
 	_sync_freeze()
@@ -551,6 +555,14 @@ func _refresh_clock() -> void:
 	if hud_bar != null:
 		var clue_n: int = GameState.engine.owned_clues.size() if GameState.engine != null else 0
 		hud_bar.set_values(GameState.items.coins, clue_n, true)
+		# V23 HUD: place large, "slot time · left" small; the era cases chip has its own count and bar
+		hud_bar.set_place(wm.name_ar(GameState.location), "%s %s%s" % [wm.slot_label(GameState.slot_index), c.clock_text(), left.replace("  ", "  ·  ") if left != "" else ""])
+		var ids := GameState.case_board.case_ids()
+		var done := 0
+		for cid in ids:
+			if GameState.case_board.is_solved(cid):
+				done += 1
+		hud_bar.set_cases(done, ids.size())
 	atmosphere.set_time_of_day(c.time_of_day())
 	if w3d:
 		w3d.set_time_of_day(c.time_of_day())   # automatic day/night: sun, sky, fog and fire glow follow the clock
@@ -717,6 +729,8 @@ func _build_ui() -> void:
 		_dbg_open_in = 60  # frames, not wall clock: movie-maker captures stay deterministic
 	dialogue.player_said.connect(_on_player_said)
 	dialogue.confront_requested.connect(_open_confront)
+	dialogue.court_requested.connect(_on_court_requested)
+	court_screen.ruled.connect(_on_court_ruled)
 	dialogue.phone_used.connect(_on_phone)
 	dialogue.closed.connect(_sync_freeze)
 	dialogue.closed.connect(func() -> void:
@@ -1007,7 +1021,9 @@ func _sync_fx_mode() -> void:
 func _apply_illustrated() -> void:
 	var loc: Dictionary = GameState.world_map.location(GameState.location)
 	illustrated = IllustratedScene.can_show(era_id, loc)
-	player.frozen = illustrated
+	if w3d != null and is_instance_valid(w3d):
+		illustrated = false  # V24 (owner: no 2D at all): the 3D realm is the only view; never draw the painted scene over it
+	player.frozen = illustrated or (w3d != null and is_instance_valid(w3d))
 	_sync_fx_mode()
 	if illus == null:
 		illus = IllustratedScene.new()
@@ -1016,12 +1032,14 @@ func _apply_illustrated() -> void:
 		illus.focus_changed.connect(_on_illus_focus)
 	if not illustrated:
 		illus.clear()
+		illus.visible = false if w3d != null and is_instance_valid(w3d) else illus.visible
 		return
 	var items: Array = []
 	for n in get_tree().get_nodes_in_group("interactable"):
 		var it := n as Interactable
 		if it and world.is_ancestor_of(it):
 			items.append({"kind": it.kind, "id": it.target_id, "name": it.display_name})
+	illus.visible = w3d == null or not is_instance_valid(w3d)  # V24: back after a 2D fallback (grey screen); never over a live 3D realm
 	illus.show_location(era_id, loc["view"], items)
 	tile_layer.visible = false
 	world.visible = false
@@ -1332,10 +1350,10 @@ func _emit_era_arrival() -> void:
 	if current_era_idx == 0:
 		# First era (prehistoric)
 		line = "أول مرة أشوف النار كده... من ساعتين كنت في ٢٠٢٦، دلوقتي في كهف على النيل."
+	elif era_id == "pharaonic" and "prehistoric:shamed_culprit" in echo_flags:  # V24: checked first; a solve always sets taught_fire, shaming is the rarer choice
+		line = "الشرف بيحمي القبيلة من الغريب، بس الغدر بيسيب أثر... الحكايات بتتغير."
 	elif era_id == "pharaonic" and "prehistoric:taught_fire" in echo_flags:  # priest wording fits the pharaonic arrival only
 		line = "كهنة من حقب سابقة بيحكوا عن غريب نزل من النهر زمان، وسر النار بيتناقل من جيل لجيل."
-	elif era_id == "pharaonic" and "prehistoric:shamed_culprit" in echo_flags:
-		line = "الشرف بيحمي القبيلة من الغريب، بس الغدر بيسيب أثر... الحكايات بتتغير."
 	elif "prehistoric" in echo_flags:  # generic echo flag for pharaonic
 		line = "الفراعنة بيذكروا الغريب اللي كان في الزمن القديم... كأنهم عارفيني من زمان."
 	else:
@@ -1516,7 +1534,26 @@ func _on_lie_broken_milestone(_lie_id: String) -> void:
 		Juice.objection(self, "الحقيقة بتتضح! (%d أكاذيب)" % n)
 
 
-func _open_accuse() -> void:
+## V24: talking to the case's judge opens the court (the judge's line opens the session).
+func _on_court_requested(_npc_id: String) -> void:
+	dialogue.close()
+	if court_screen.open_for(GameState.engine, GameState.items):
+		_sync_freeze()
+
+
+## V24: a conviction leads straight to naming the culprit and motive before the judge (no detour to the notebook).
+func _on_court_ruled(v: Dictionary) -> void:
+	if str(v.get("outcome", "")) != "convicted" or court_screen.court == null or court_screen.court.is_defense():
+		return
+	var judge: Dictionary = court_screen.court.trial.get("judge", {})
+	await get_tree().create_timer(1.8).timeout
+	if not is_inside_tree() or not court_screen.visible:
+		return
+	court_screen.close()
+	_open_accuse("الحكم الأخير" if judge.is_empty() else "%s: مين الجاني وليه؟" % court_screen._npc_name(str(judge.get("npc", ""))))
+
+
+func _open_accuse(title: String = "اتهام نهائي") -> void:
 	var e := GameState.engine
 	var who: Array = []
 	for n: Dictionary in e.case_data.get("npcs", []):
@@ -1524,7 +1561,7 @@ func _open_accuse() -> void:
 	var why: Array = []
 	for m in e.case_data.get("motive_options", []):
 		why.append({"id": m, "text": str(m)})
-	accuse_modal.open("اتهام نهائي", [{"label": "مين؟", "items": who}, {"label": "ليه؟", "items": why}], "أتّهم «%s» — الدافع: %s")
+	accuse_modal.open(title, [{"label": "مين؟", "items": who}, {"label": "ليه؟", "items": why}], "أتّهم «%s» — الدافع: %s")
 	_sync_freeze()
 
 

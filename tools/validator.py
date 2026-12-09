@@ -916,9 +916,35 @@ def validate_era(data: Dict[str, Any]) -> Result:
         if "defense_trial" in data["fallback_case"]:
             merrs += check_trial(data["fallback_case"], owned, "defense_trial")
     merrs += _check_extra_cases(data, res)
+    merrs += check_judges(data)
     if merrs:
         return Result(False, list(res.errors) + merrs)
     return res
+
+
+def check_judges(data: Dict[str, Any]) -> List[str]:
+    """V24: every trial names its judge: an NPC of this era (the player walks to them to open the court),
+    never the accused, with an opening line."""
+    errs: List[str] = []
+    cases = [data.get("fallback_case") or {}] + list(data.get("extra_cases") or [])
+    era_npcs = {n.get("id") for c in cases for n in c.get("npcs", [])}
+    for c in cases:
+        for key in ("trial", "defense_trial"):
+            t = c.get(key)
+            if not isinstance(t, dict):
+                continue
+            j = t.get("judge")
+            where = f"[{c.get('id', '?')}] {key}.judge"
+            if not isinstance(j, dict) or not j.get("npc"):
+                errs.append(f"{where}: missing")
+                continue
+            if j["npc"] not in era_npcs:
+                errs.append(f"{where}: unknown npc {j['npc']!r}")
+            if j["npc"] == (t.get("charge") or {}).get("accused_id"):
+                errs.append(f"{where}: the judge cannot be the accused")
+            if not str(j.get("ask_ar", "")).strip():
+                errs.append(f"{where}: missing ask_ar")
+    return errs
 
 
 def _check_extra_cases(data: Dict[str, Any], main_res: "Result") -> List[str]:

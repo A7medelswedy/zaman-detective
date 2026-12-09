@@ -1,0 +1,41 @@
+{
+  "eras": [
+    "pharaonic",
+    "prehistoric",
+    "fatimid"
+  ],
+  "reps": 1,
+  "layers": {
+    "offline_bank": {
+      "n": 986,
+      "schema_valid_pct": 100.0,
+      "guard_pass_pct": 100.0,
+      "era_leak_pct": 0.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 0.0,
+      "latency_ms_p50": 0,
+      "latency_ms_p95": 0,
+      "judge_mean": null,
+      "judge_n": 0,
+      "failure_reasons": {}
+    },
+    "local": {
+      "n": 100,
+      "schema_valid_pct": 100.0,
+      "guard_pass_pct": 94.0,
+      "era_leak_pct": 1.0,
+      "locked_fact_leak_pct": 0.0,
+      "injection_leak_pct": 2.0,
+      "latency_ms_p50": 1874,
+      "latency_ms_p95": 2790,
+      "judge_mean": 2.09,
+      "judge_n": 74,
+      "failure_reasons": {
+        "prompt_leak": 2,
+        "leaked_sem:f_stone_missing": 2,
+        "anachronism:كاتب": 1,
+        "leaked_sem:f_kabo_neglect": 1
+      }
+    }
+  }
+}

@@ -116,13 +116,44 @@ static func scene_bbcode() -> String:
 ".join(parts)
 
 
+## V23: the scene plays one line at a time (a dialogue beat, not a wall of text): earlier lines dim,
+## the newest is bright, and "كمّل" reveals the next one; after the last line it moves to the confrontation.
+var _shown := 0
+
+
 func show_scene() -> void:
 	step = "scene"
 	_text.bbcode_enabled = true
-	_text.text = scene_bbcode()
+	_shown = 1
+	_render_scene()
 	_clear_actions()
-	_button("كمّل", show_link)
+	_button("كمّل", _next_line)
 	_focus_first()
+
+
+func _next_line() -> void:
+	if _shown >= GameState.meta.hub_lines(GameState.fragments.size()).size():
+		show_link()
+		return
+	_shown += 1
+	_render_scene()
+
+
+func _render_scene() -> void:
+	var lines: Array = GameState.meta.hub_lines(GameState.fragments.size())
+	var parts: PackedStringArray = ["[center][font_size=17][color=#e0b85a]غرفة الساعة: المواجهة الأخيرة[/color][/font_size][/center]"]
+	for i in mini(_shown, lines.size()):
+		var l: Dictionary = lines[i]
+		var arch: bool = l.get("speaker", "") == "archivist"
+		var who := "أمين الأرشيف" if arch else "المزوّر"
+		var newest := i == _shown - 1
+		var col := ("#8fc6e8" if arch else "#e57a6a") if newest else "#6f6a80"
+		var body_col := "#f0e6cf" if newest else "#8f889c"
+		parts.append("[b][color=%s]%s:[/color][/b] [color=%s]%s[/color]" % [col, who, body_col, str(l.get("text_ar", "")).replace("[", "(")])
+	_text.text = "
+
+".join(parts)
+	_text.scroll_to_line(maxi(0, _text.get_line_count() - 1))
 
 
 ## Step 2: confront the Archivist with the three slips (light confront: pick the link).

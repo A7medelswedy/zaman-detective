@@ -11,6 +11,7 @@ extends PanelContainer
 signal player_said(npc_id: String, text: String)
 signal confront_requested(npc_id: String)
 signal phone_used(npc_id: String)
+signal court_requested(npc_id: String)  # V24: this NPC is the case's judge
 signal closed
 
 ## V20: was the last sentence typed by the player (true) or sent by a suggestion chip (false)?
@@ -40,6 +41,7 @@ var input: LineEdit
 var send_btn: Button
 var confront_btn: Button
 var phone_btn: Button
+var court_btn: Button
 var close_btn: Button
 var portrait: Portrait
 var bust: Bust3D  # live 3D portrait, used when the 3D world is on
@@ -109,6 +111,9 @@ func _init() -> void:
 	confront_btn = _icon_btn(head, "واجهه", "واجهه بدليل عنده تناقض", func() -> void: confront_requested.emit(npc_id))
 	confront_btn.add_theme_color_override("font_color", INK)  # the core mechanic: framed in the era accent (apply_accent)
 	phone_btn = _icon_btn(head, "موبايل", "ورّيه الموبايل (اختبار المفارقة الزمنية)", func() -> void: phone_used.emit(npc_id))
+	court_btn = _icon_btn(head, "المحكمة", "اعرض قضيتك عليه: هو اللي بيحكم في القضية دي (C)", func() -> void: court_requested.emit(npc_id))
+	court_btn.add_theme_color_override("font_color", Color("e8c766"))
+	court_btn.visible = false
 	close_btn = _icon_btn(head, "قفل", "قفل المحادثة (Esc)", close)
 	# row 2: transcript
 	scroll = ScrollContainer.new()
@@ -249,9 +254,13 @@ func ask(text: String) -> void:
 
 ## Swap to the generated image for this mood; fall back to the code-drawn portrait.
 func _refresh_art(mood: String) -> void:
-	if Realm3D.enabled() and bust.show_npc(npc_id):
-		bust.visible = true
-		bust.set_talking(mood != "calm" or thinking)
+	if Realm3D.enabled():
+		# V24 (owner): no painted portraits in the 3D game: the live 3D bust of the same model, or name only.
+		var ok := bust.show_npc(npc_id)
+		bust.visible = ok
+		bust.get_parent().visible = ok
+		if ok:
+			bust.set_talking(mood != "calm" or thinking)
 		art.visible = false
 		portrait.visible = false
 		return
@@ -275,6 +284,7 @@ func open_for(id: String, display_name: String) -> void:
 	portrait.mood = "calm"
 	_refresh_art("calm")
 	apply_accent(Icons.era_flavor)
+	court_btn.visible = GameState.engine != null and CourtEngine.is_judge(GameState.engine.case_data, id)
 	visible = true
 	_dock()
 	input.editable = true

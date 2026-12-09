@@ -53,10 +53,12 @@ func _init() -> void:
 	var tab := Button.new()
 	tab.text = "لوحة الأدلة"
 	tab.pressed.connect(_toggle_board)
+	tab.visible = false  # V23: one evidence view only (the notebook's evidence web)
 	row.add_child(tab)
 	var quests := Button.new()
 	quests.text = "المهام"
 	quests.pressed.connect(_show_quests)
+	quests.visible = false  # V23: one objective list only (the notebook scroll + the HUD card)
 	row.add_child(quests)
 	var close := Button.new()
 	close.text = "قفل"

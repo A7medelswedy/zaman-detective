@@ -16,6 +16,8 @@ var hub_scene: PackedScene = preload("res://scenes/hub.tscn")
 
 
 func _ready() -> void:
+	if OS.has_feature("web"):
+		Engine.max_fps = 30  # web fix (9 Dec): half the main-thread and GPU load, the browser stays responsive
 	UIKit.apply(get_tree(), "")
 	UIKit.hook_button_sounds(get_tree())
 	# Initialize GameState if needed

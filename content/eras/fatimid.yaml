@@ -462,6 +462,7 @@ fallback_case:
 
   trial:
     court_ar: "مجلس القاضي إبراهيم"
+    judge: {npc: qadi_ibrahim, ask_ar: "البيّنة على من ادّعى. هات شهودك العدول ووثيقتك، والحكم بعد السماع."}   # V24: walk to this NPC to open the court
     law_ar: >
       قانون القاضي الفاطمي: الصك يحتاج شاهدَين عدلَين مسجَّلَين.
       الدليل المأخوذ بغير وجه شرعي لا يُقبل. الدعوى أمام القاضي لا المحتسب.
@@ -505,6 +506,7 @@ fallback_case:
   defense_trial:   # V3.8: a DEFENSE case. Tariq counter-sues the innocent Umm Hamdan; code decides, the LLM only voices.
     role: defense
     court_ar: "مجلس القاضي إبراهيم (دعوى طارق المضادة)"
+    judge: {npc: qadi_ibrahim, ask_ar: "الأصل براءة الذمّة. إن كنت تدافع عنها فهات ما ينقض الدعوى."}   # V24: walk to this NPC to open the court
     law_ar: "الأصل براءة الذمة. الشاهد المتأثر بالمصلحة لا يُقبل، والدليل من غير اختصاص القاضي يُرفض."
     charge: {accused_id: umm_hamdan, offense_ar: "تزوير الصك الأصلي للوقف (دعوى طارق)"}
     max_strikes: 3
@@ -673,6 +675,7 @@ extra_cases:
     في مخالفات السوق من غير جلسة قضاء طويلة. الشهادة بيمين والصكوك كانت من شغل القاضي.
   trial:
     court_ar: مجلس المحتسب في السوق
+    judge: {npc: nassim, ask_ar: "أنا المحتسب، وميزان السوق أمانة. هات بيّنتك على الغش، والحكم بالبيّنة."}   # V24: walk to this NPC to open the court
     law_ar: 'الحسبة: المحتسب يحكم فوراً في الغش في الوزن، بس مابياخدش شهادة بيمين. الدليل لازم يتشاف ويتوزن.'
     charge: {accused_id: hasan, offense_ar: تبديل الصنجات المختومة بصنجات أخف}
     procedure:
@@ -829,6 +832,7 @@ extra_cases:
     حوادث تعيين وعزل القضاة في القاهرة.
   trial:
     court_ar: مجلس الحكم المؤقت في قاعة القاضي
+    judge: {npc: qadi_ibrahim, ask_ar: "البيّنة على من ادّعى، ولو كان المتّهم من أهل الحسبة. هات ما عندك."}   # V24: walk to this NPC to open the court
     law_ar: 'في إتلاف سجلات القضاء لازم بيّنة: شهادة عدل أو دليل مادي يربط المتهم بالمكان والأداة. الكلام المرسل مابيثبتش تهمة.'
     charge: {accused_id: nassim, offense_ar: قطع صفحة الحكم من ديوان القاضي إبراهيم}
     procedure:

@@ -6,6 +6,7 @@ signal closed
 signal offline_mode_changed(enabled: bool)
 
 var _diff_buttons: Dictionary = {}
+var _quality_buttons := {}  # level -> Button (V24)
 
 
 func _init() -> void:
@@ -126,6 +127,24 @@ func _init() -> void:
 		b.pressed.connect(_set_text_scale.bind(sc))
 		size_row.add_child(b)
 	v.add_child(size_row)
+	# V24 (owner: quality inside the 3D game): one graphics row, the same levels as F10, remembered
+	var q_row := HBoxContainer.new()
+	q_row.layout_direction = Control.LAYOUT_DIRECTION_RTL
+	var q_label := Label.new()
+	q_label.text = "الرسوميات"
+	q_row.add_child(q_label)
+	var q := QualityAuto.new()
+	q.load_saved()
+	var levels := [EraLook.LOW, EraLook.WEB] if OS.has_feature("web") else [EraLook.LOW, EraLook.WEB, EraLook.HIGH]
+	for l: int in levels:
+		var b := Button.new()
+		b.text = ["خفيفة", "متوازنة", "عالية"][l]
+		b.toggle_mode = true
+		b.button_pressed = q.level == l
+		b.pressed.connect(_set_quality.bind(l))
+		q_row.add_child(b)
+		_quality_buttons[l] = b
+	v.add_child(q_row)
 
 	# Online status indicator
 	var status_label = Label.new()
@@ -166,6 +185,28 @@ func _add_slider(parent: Control, label_text: String, value: float, cb: Callable
 	s.value_changed.connect(cb)
 	row.add_child(s)
 	parent.add_child(row)
+
+
+## V24: the player's graphics choice; applied to the running 3D world now and never overridden by the auto pick.
+func _set_quality(l: int) -> void:
+	for k: int in _quality_buttons:
+		(_quality_buttons[k] as Button).button_pressed = k == l
+	var r: Realm3D = null
+	if is_inside_tree():
+		for n in get_tree().root.find_children("*", "Node3D", true, false):
+			if n is Realm3D:
+				r = n
+				break
+	if r != null:
+		r._auto_quality = false
+		r.quality.by_user = true
+		r.apply_level(l, true)
+		return
+	var q := QualityAuto.new()
+	q.load_saved()
+	q.level = l
+	q.by_user = true
+	q.save()
 
 
 func _set_difficulty(d: String) -> void:

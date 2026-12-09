@@ -107,6 +107,7 @@ var _tod_lock := false             # ZAMAN_DEBUG_TOD pins the sky for QA screens
 var _current_zone := ""
 var _actor_root: Node3D
 var _looks: Dictionary = Looks3D.LOOKS
+var _warming := false            # web: the era's shaders are being compiled a few per frame
 
 
 ## Set when the frame rate stayed too low even in light 3D: 2D for the rest of this session.
@@ -122,12 +123,12 @@ static func enabled() -> bool:
 	return wants_3d(OS.has_feature("web"), web_mode(), OS.has_feature("zaman2d"), OS.has_environment("ZAMAN_2D"))
 
 
-## Desktop is 3D unless ZAMAN_2D is set. The browser is the light 2D mode unless the URL says
-## ?mode=3d (V10.2). The Web2D preset ships no 3D assets, so nothing can switch it on.
+## V24 (owner: "the game is the 3D game"): 3D everywhere, the browser included. Only the old Web2D preset
+## (no 3D assets), ZAMAN_2D, or an explicit ?mode=2d give the flat view.
 static func wants_3d(is_web: bool, mode: String, flat_build: bool, flat_env: bool) -> bool:
 	if flat_build or flat_env:
 		return false
-	return not is_web or mode == "3d"
+	return true  # V24 (owner): no 2D for players: ?mode=2d is ignored; only the dev env ZAMAN_2D / the old Web2D preset
 
 
 static func web_mode() -> String:
@@ -220,9 +221,144 @@ func build(p_era: String) -> void:
 		_apply_tod(fposmod(float(OS.get_environment("ZAMAN_DEBUG_TOD")), 1.0))
 	elif GameState.clock != null:
 		set_time_of_day(GameState.clock.time_of_day())
+	if OS.has_feature("web") or OS.get_environment("ZAMAN_WARM_SHADERS") != "":
+		_warm_shaders()  # not awaited: it hides the era now and shows it back over the next frames
 	if OS.get_environment("ZAMAN_DEBUG_STATS") != "":  # dev/QA only: render-load snapshot for the FPS gate
 		await get_tree().create_timer(3.0).timeout
 		print("[STATS] era=", era_id, " draw_calls=", RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME), " objects=", RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_OBJECTS_IN_FRAME), " primitives=", RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_PRIMITIVES_IN_FRAME), " video_mem=", RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_VIDEO_MEM_USED))
+
+
+## Web fix (9 Dec): the first frame of an era used to draw every mesh at once, and WebGL compiles a shader
+## program on its first draw (about 100 programs per era, each a blocking link through ANGLE), so Chrome saw
+## one task of more than a minute and flagged the page unresponsive. Here every mesh starts hidden from the
+## camera (render layers, so gameplay visibility is untouched) and comes back in batches, one batch per
+## frame, behind a loading card. Culling is lifted for the batch's first frame so meshes outside the view
+## compile too. The batch grows while frames stay short and shrinks when a frame gets long.
+func _warm_shaders() -> void:
+	var todo: Array[GeometryInstance3D] = []
+	_collect_drawables(self, todo)
+	if todo.is_empty():
+		return
+	if OS.has_feature("web"):
+		for g: GeometryInstance3D in todo:
+			_lite_materials_of(g)
+	var saved_layers: Dictionary = {}
+	for g: GeometryInstance3D in todo:
+		saved_layers[g] = g.layers
+		g.layers = 0
+	_warming = true
+	var card := ScreenFX.loading_card(self)
+	var label: Label = card.get_child(0).get_child(0) as Label
+	var base_text := label.text
+	var seen: Dictionary = {}
+	var keys: Dictionary = {}   # material -> shader key (cached)
+	var batch := 1   # new shaders per frame
+	var i := 0
+	while i < todo.size():
+		if not is_inside_tree():
+			return
+		var t0 := Time.get_ticks_msec()
+		var shown: Array = []   # [node, visibility_range_end, extra_cull_margin]
+		var fresh := 0
+		while i < todo.size() and fresh < batch:
+			var g: GeometryInstance3D = todo[i]
+			i += 1
+			if not is_instance_valid(g):
+				continue
+			for m in _materials_of(g):
+				if not keys.has(m):
+					keys[m] = _shader_key(m)
+				if not seen.has(keys[m]):
+					seen[keys[m]] = true
+					fresh += 1
+			shown.append([g, g.visibility_range_end, g.extra_cull_margin])
+			g.layers = saved_layers[g]
+			g.visibility_range_end = 0.0
+			g.extra_cull_margin = 16384.0
+		label.text = "%s  %d%%" % [base_text, int(100.0 * i / todo.size())]
+		await RenderingServer.frame_post_draw
+		for e: Array in shown:
+			var g: GeometryInstance3D = e[0]
+			if is_instance_valid(g):
+				g.visibility_range_end = e[1]
+				g.extra_cull_margin = e[2]
+		var ms := Time.get_ticks_msec() - t0
+		if ms < 300:
+			batch = mini(batch * 2, 16)
+		elif ms > 1000:
+			batch = 1
+	_warming = false
+	if is_instance_valid(card):
+		card.queue_free()
+
+
+func _collect_drawables(n: Node, out: Array[GeometryInstance3D]) -> void:
+	if n is GeometryInstance3D and (n as GeometryInstance3D).layers != 0:
+		out.append(n as GeometryInstance3D)
+	for ch in n.get_children():
+		_collect_drawables(ch, out)
+
+
+## Materials that would compile to the same shader share a key, so a batch counts real compiles: the
+## shader of a BaseMaterial3D follows its modes, flags and which texture slots are filled.
+static func _shader_key(m: Variant) -> String:
+	if m is ShaderMaterial:
+		var sh: Shader = (m as ShaderMaterial).shader
+		return "S%d" % (sh.get_instance_id() if sh != null else 0)
+	if m is BaseMaterial3D:
+		var parts := PackedStringArray([(m as Object).get_class()])
+		for prop: Dictionary in (m as Object).get_property_list():
+			if int(prop["usage"]) & PROPERTY_USAGE_STORAGE == 0:
+				continue
+			var v: Variant = (m as Object).get(str(prop["name"]))
+			match typeof(v):
+				TYPE_BOOL, TYPE_INT:
+					parts.append(str(v))
+				TYPE_OBJECT:
+					parts.append("1" if v != null else "0")
+		return ",".join(parts)
+	return str(m)
+
+
+## Browser: a lit material with a normal map cost about 15 s of blocking WebGL compiles per shader on an
+## Intel laptop GPU (six program variants, the lit ones near 2.5 s each), against a fraction of a second
+## without. The browser build drops the costly extras; the desktop build keeps them.
+static func _lite_materials_of(g: GeometryInstance3D) -> void:
+	for m in _materials_of(g):
+		if m is BaseMaterial3D:
+			var b := m as BaseMaterial3D
+			b.normal_enabled = false
+			b.heightmap_enabled = false
+			b.clearcoat_enabled = false
+			b.anisotropy_enabled = false
+			b.rim_enabled = false
+			b.subsurf_scatter_enabled = false
+			b.backlight_enabled = false
+
+
+static func _materials_of(g: GeometryInstance3D) -> Array:
+	var out: Array = []
+	if g.material_override != null:
+		out.append(g.material_override)
+	if g.material_overlay != null:
+		out.append(g.material_overlay)
+	if out.is_empty() and g is MeshInstance3D:
+		var mi := g as MeshInstance3D
+		if mi.mesh != null:
+			for s in mi.mesh.get_surface_count():
+				var m := mi.get_active_material(s)
+				if m != null:
+					out.append(m)
+	elif out.is_empty() and g is MultiMeshInstance3D:
+		var mm := (g as MultiMeshInstance3D).multimesh
+		if mm != null and mm.mesh != null:
+			for s in mm.mesh.get_surface_count():
+				var m := mm.mesh.surface_get_material(s)
+				if m != null:
+					out.append(m)
+	if out.is_empty():
+		out.append(g.get_class())
+	return out
 
 
 ## FPS gate work: collapse every static primitive that shares a cached Builder3D flat material
@@ -325,7 +461,12 @@ func _make_environment() -> void:
 		look.level = EraLook.LOW
 	else:
 		quality.load_saved()
-		look.level = mini(quality.level, EraLook.WEB) if OS.has_feature("web") else quality.level
+		# Web fix (9 Dec): the browser starts on the light level (Chrome flagged the page unresponsive on
+		# weaker machines); a level the player picked in Settings or with F10 is kept.
+		if OS.has_feature("web"):
+			look.level = mini(quality.level, EraLook.WEB) if quality.by_user else EraLook.LOW
+		else:
+			look.level = quality.level
 	look.setup(era_id, env, sun)
 
 
@@ -686,6 +827,11 @@ func rebuild_actors() -> Array[String]:
 		if is_instance_valid(a0) and Vector2(_pos.x - a0.position.x, _pos.z - a0.position.z).length() < 16.0:
 			seen[id] = true
 	place_actors()
+	if OS.has_feature("web"):
+		var people: Array[GeometryInstance3D] = []
+		_collect_drawables(_actor_root, people)
+		for g: GeometryInstance3D in people:
+			_lite_materials_of(g)
 	var left: Array[String] = []
 	var wm: WorldMap = GameState.world_map
 	for npc: Dictionary in GameState.engine.case_data.get("npcs", []):
@@ -935,12 +1081,14 @@ func toggle_quality() -> void:
 
 
 func _process(delta: float) -> void:
-	if not _auto_quality or frozen or look == null or not get_window().has_focus():
+	if not _auto_quality or frozen or _warming or look == null or not get_window().has_focus():
 		return
 	if quality.tick(delta):
 		if quality.wants_2d:
 			_auto_quality = false
-			slow_fallback_requested.emit()
+			# V24 (owner: "no 2D at all"): too slow even in light 3D drops to the lightest 3D look, never to 2D
+			apply_level(EraLook.LOW, false)
+			_notice("خففنا الرسوميات عشان اللعب يبقى أنعم (F10 للتغيير)")
 			return
 		apply_level(quality.level, false)
 		_notice("خففنا الرسوميات عشان اللعب يبقى أنعم (F10 للتغيير)")
@@ -999,7 +1147,7 @@ static func cull_distance(size: float) -> float:
 
 
 func _physics_process(delta: float) -> void:
-	if player == null:
+	if player == null or _warming:
 		return
 	_t += delta
 	if not frozen:

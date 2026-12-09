@@ -34,24 +34,51 @@ func _init() -> void:
 	position = Vector2(40, 8)
 	custom_minimum_size = Vector2(560, 340)
 	theme = UIKit.compact_theme()
+	# V22 design: the same card as the end card (dark well, gold frame, era-coloured header band)
 	var bg := StyleBoxFlat.new()
-	bg.bg_color = Color(0.07, 0.05, 0.04, 1.0)
+	bg.bg_color = Color("17120d")
 	bg.set_border_width_all(2)
-	bg.border_color = Color("b8860b")
-	bg.set_content_margin_all(6)
+	bg.border_color = UIKit.GOLD
+	bg.set_corner_radius_all(10)
+	bg.set_content_margin_all(0)
+	bg.shadow_color = Color(0, 0, 0, 0.6)
+	bg.shadow_size = 10
 	add_theme_stylebox_override("panel", bg)
+	var outer := VBoxContainer.new()
+	outer.add_theme_constant_override("separation", 4)
+	add_child(outer)
+	_header = PanelContainer.new()
+	outer.add_child(_header)
+	var hrow := HBoxContainer.new()  # LTR row + right-aligned title = the title sits on the right
+	_header.add_child(hrow)
+	var heading := UIKit.title_label("ساحة المحكمة")
+	heading.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	heading.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	heading.add_theme_font_size_override("font_size", 17)
+	heading.add_theme_color_override("font_color", Color("fff3d6"))
+	hrow.add_child(heading)
+	var pad := MarginContainer.new()
+	for side in ["left", "right", "bottom"]:
+		pad.add_theme_constant_override("margin_" + side, 8)
+	pad.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	outer.add_child(pad)
 	var v := VBoxContainer.new()
-	add_child(v)
+	pad.add_child(v)
 	switch_btn = Button.new()
 	switch_btn.text = "بدّل القضية"
 	switch_btn.pressed.connect(_on_switch)
-	var heading := UIKit.title_label("ساحة المحكمة")
-	heading.add_theme_font_size_override("font_size", 17)
-	v.add_child(heading)
+	_apply_header("")
 	var log_scroll := ScrollContainer.new()
-	log_scroll.custom_minimum_size = Vector2(540, 78)
+	log_scroll.custom_minimum_size = Vector2(540, 72)
 	log_scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	log_scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	var well := StyleBoxFlat.new()
+	well.bg_color = Color("0f0c09")
+	well.border_color = Color(UIKit.GOLD, 0.25)
+	well.set_border_width_all(1)
+	well.set_corner_radius_all(6)
+	well.set_content_margin_all(6)
+	log_scroll.add_theme_stylebox_override("panel", well)
 	log_label = Label.new()
 	log_label.text_direction = Control.TEXT_DIRECTION_RTL
 	log_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
@@ -69,6 +96,18 @@ func _init() -> void:
 	v.add_child(bottom)
 	var verdict_btn := Button.new()
 	verdict_btn.text = "اطلب الحكم"
+	verdict_btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var vb := StyleBoxFlat.new()
+	vb.bg_color = Color("5a3d12")
+	vb.border_color = UIKit.GOLD
+	vb.set_border_width_all(2)
+	vb.set_corner_radius_all(8)
+	vb.set_content_margin_all(5)
+	verdict_btn.add_theme_stylebox_override("normal", vb)
+	var vh := vb.duplicate() as StyleBoxFlat
+	vh.bg_color = Color("7a5418")
+	verdict_btn.add_theme_stylebox_override("hover", vh)
+	verdict_btn.add_theme_stylebox_override("focus", vh)
 	verdict_btn.pressed.connect(_on_verdict)
 	bottom.add_child(verdict_btn)
 	var close_btn := Button.new()
@@ -76,6 +115,24 @@ func _init() -> void:
 	close_btn.pressed.connect(close)
 	bottom.add_child(close_btn)
 	bottom.add_child(switch_btn)
+
+
+var _header: PanelContainer
+
+
+func _apply_header(era_id: String) -> void:
+	var sk: Dictionary = UIKit.skin(era_id if era_id != "" else Icons.era_flavor)
+	var hs := StyleBoxFlat.new()
+	hs.bg_color = Color(sk["accent"])
+	hs.border_color = Color(sk["edge"])
+	hs.border_width_bottom = 2
+	hs.corner_radius_top_left = 9
+	hs.corner_radius_top_right = 9
+	hs.content_margin_left = 12
+	hs.content_margin_right = 12
+	hs.content_margin_top = 4
+	hs.content_margin_bottom = 4
+	_header.add_theme_stylebox_override("panel", hs)
 
 
 func _row(parent: Control, row_name: String, label: String, cb: Callable) -> OptionButton:
@@ -112,6 +169,7 @@ func open_for(engine: CaseEngine, items: ItemEngine = null) -> bool:
 	if _keys.is_empty():
 		return false
 	_key_idx = 0
+	_apply_header("")
 	_start()
 	visible = true
 	return true
@@ -151,7 +209,11 @@ func _start() -> void:
 	court.open_session()
 	var side := "أنت الدفاع عن: %s" % _npc_name(str(court.trial.get("charge", {}).get("accused_id", ""))) \
 		if court.is_defense() else "أنت الادّعاء"
-	log_label.text = "%s — %s\nالتهمة: %s | الأخطاء المسموحة: %d\nالمطلوب: قدّم أدلتك، وبعدين اطلب الحكم.\n\n%s" % [
+	var opening := ""
+	var judge: Dictionary = court.trial.get("judge", {})
+	if not judge.is_empty():  # V24: the judge opens the session in their own words
+		opening = "%s: «%s»\n\n" % [_npc_name(str(judge.get("npc", ""))), str(judge.get("ask_ar", ""))]
+	log_label.text = opening + "%s — %s\nالتهمة: %s | الأخطاء المسموحة: %d\nالمطلوب: قدّم أدلتك، وبعدين اطلب الحكم.\n\n%s" % [
 		court.trial.get("court_ar", ""), side, court.trial.get("charge", {}).get("offense_ar", ""),
 		court.max_strikes(), court.trial.get("law_ar", "")
 	]
@@ -166,7 +228,8 @@ func _npc_name(id: String) -> String:
 	for n: Dictionary in _case.get("npcs", []):
 		if n["id"] == id:
 			return str(n.get("name", id))
-	return id
+	var t := PortraitArt.role_title(id)  # V24: a judge from another case of the era (e.g. the qadi)
+	return {"qadi_ibrahim": "القاضي إبراهيم", "kabo": "كابو", "khenti": "خنتي", "senenmut": "سننموت", "nassim": "نسيم"}.get(id, t if t != "" else id)
 
 
 func _witnesses() -> Array:
@@ -307,7 +370,7 @@ func _on_verdict() -> void:
 		if str(element.get("id", "")) in v["missing"] and element.has("text_ar"):
 			shown += "\n• %s" % element["text_ar"]
 	if v["outcome"] == "convicted" and not court.is_defense():
-		shown += "\nدلوقتي اقفل المحكمة، وافتح الدفتر (N) واضغط «اتهم»."
+		shown += "\nالمحكمة اقتنعت بالأدلة. دلوقتي سمّي الجاني ودافعه."  # V24: era_scene opens the accusation next
 	_say(shown)
 	# V12.7: the gavel lands first, then the verdict is read (they started together and the hit masked the
 	# first word)

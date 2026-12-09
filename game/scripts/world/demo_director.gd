@@ -27,6 +27,9 @@ func _run() -> void:
 		if step == "accuse":
 			await _accuse()
 			continue
+		if step.begins_with("court:"):  # V24: walk to the judge, talk, and open the court from the dialogue
+			await _court(w3d, step.substr(6))
+			continue
 		await _visit(w3d, step)
 		await _wait(0.8)
 	_release_all()
@@ -117,7 +120,7 @@ func _press_interact() -> void:
 			k = k.duplicate() as InputEventKey
 			k.pressed = false
 			Input.parse_input_event(k)
-			return
+			return  # V24: one key only; pressing every bound key interacted twice (the second press took an exit)
 
 
 func _visit(w3d: Realm3D, id: String) -> void:
@@ -144,8 +147,17 @@ func _visit(w3d: Realm3D, id: String) -> void:
 		await _wait(3.2)  # the toast with the new clue
 
 
-func _questions(_id: String) -> Array[String]:
-	return ["ماذا حدث ليلة الحادثة؟", "أين كنت وقت الواقعة؟"]
+## V24: the player speaks Egyptian Arabic. ZAMAN_DEMO_Q = "npc=q1|q2;npc2=q3" overrides per NPC.
+func _questions(id: String) -> Array[String]:
+	for part in OS.get_environment("ZAMAN_DEMO_Q").split(";"):
+		var kv := part.split("=", true, 1)
+		if kv.size() == 2 and kv[0].strip_edges() == id:
+			var out: Array[String] = []
+			for q in kv[1].split("|"):
+				if q.strip_edges() != "":
+					out.append(q.strip_edges())
+			return out
+	return ["إنت كنت فين الفجر؟", "شفت حد غريب هنا امبارح بالليل؟"]
 
 
 func _accuse() -> void:
@@ -155,6 +167,22 @@ func _accuse() -> void:
 	if scene.has_method("_debug_end"):
 		scene.call("_debug_end")
 	await _wait(6.0)
+
+
+func _court(w3d: Realm3D, judge_id: String) -> void:
+	if not await _walk_to(w3d, judge_id):
+		return
+	await _wait(0.6)
+	await _press_interact()
+	await _wait(4.0)
+	var dlg: DialoguePanel = scene.get("dialogue")
+	if dlg != null and dlg.visible and dlg.court_btn.visible:
+		dlg.court_btn.pressed.emit()
+		await _wait(7.0)  # the judge's opening line and the era's law are read
+	var cs: Node = scene.get("court_screen")
+	if cs != null and cs.visible:
+		cs.call("close")
+	await _wait(0.5)
 
 
 func _tour_active() -> bool:

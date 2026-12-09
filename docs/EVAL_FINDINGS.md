@@ -1,6 +1,6 @@
 # Why we built a local model and an offline bank (eval findings)
 
-**Current local layer (2026-12-05): `models/zaman-npc-1p5b-v2-q8_0.gguf`** (judge 3.67, guard pass 100%, era leak 0%, n=100; section V15.1 below; Gemini 4.35 in the latest run, docs/EVAL_FINAL.md). The first table and the text under it describe the earlier v1 model and are kept as history. The 0.5B run had no judge and no injection test.
+**Current local layer (2026-12-09): `models/zaman-npc-1p5b-v3-q8_0.gguf`** (paired run with v2 and the untuned base: guard pass 99% / 98% / 94%, judge 3.57 / 3.51 / 2.09, n=100, `docs/EVAL_V3_COMPARE.md`). The v2 figures below (judge 3.67, 100% guard pass) come from an older run on older guards and content and are kept as history; Gemini 4.35 is from docs/EVAL_FINAL.md. The first table and the text under it describe the earlier v1 model and are kept as history. The 0.5B run had no judge and no injection test.
 
 Source files: docs/EVAL_LOCAL_1P5B.md (200 prompts per LLM layer, 451 for the bank), docs/EVAL_LOCAL_VS_CLOUD.md (older 0.5B run, no judge).
 

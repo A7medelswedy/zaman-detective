@@ -69,3 +69,14 @@ func test_end_card_rank_comes_from_the_score() -> void:
 	assert_true(EndCard.rank_text(3, 3, 1, 2).contains("محقق شاطر"))
 	assert_true(EndCard.rank_text(3, 3, 2, 2).contains("3/3"))
 	assert_true(EndCard.rank_text(3, 3, 2, 2).contains("محقق الزمن"))
+
+
+func test_end_card_verification_skills_come_from_play() -> void:
+	GameState.load_era("fatimid")
+	var e := GameState.engine
+	assert_eq(EndCard.verify_skills(e, "fatimid").size(), 0, "nothing done, nothing claimed")
+	e.mark_lie_broken(str((e.case_data["lies"] as Array)[0]["id"]))
+	assert_true(EndCard.verify_skills(e, "fatimid").has("قارنت شهادة بدليل وكشفت كدبة"))
+	GameState.traces.append("fatimid")
+	assert_eq(EndCard.verify_skills(e, "fatimid")[0], "لقيت حاجة مش من عصرها")
+	GameState.traces.erase("fatimid")

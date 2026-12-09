@@ -310,7 +310,7 @@ fallback_case:
 
   clues:
     - {id: c_forger_ink, source: object, red_herring: true, location_or_npc: o_forger_papyrus,
-       text: "على حافة بردية مرمية جنب النار سطر صغير بحبر، ولقب لسه هييجي بعد ألف سنة. نفس الإيد اللي نحتت علامة الحجر. مين محتاج التزوير ده؟", contradicts: [], requires: []}
+       text: "على حافة بردية مرمية جنب النار سطر صغير بحبر، مكتوب من الشمال لليمين عكس كتابة الكتبة، ولقب لسه هييجي بعد ألف سنة. نفس الإيد اللي نحتت علامة الحجر. مين محتاج التزوير ده؟", contradicts: [], requires: []}
     - {id: c_dice, source: object, location_or_npc: o_dice,
        text: "عظام نرد عليها بقع حبر الكتبة الأسود", contradicts: [l_senenmut_never_left], requires: []}
     - {id: c_lamp_oil, source: object, location_or_npc: o_lamps,
@@ -420,6 +420,7 @@ fallback_case:
 
   trial:   # V3.2: deterministic court (CourtEngine). Code rules; the LLM only voices.
     court_ar: "محكمة الوزير"
+    judge: {npc: khenti, ask_ar: "باسم ماعت، الوزير يسمع. قدّم شهودك وأدلتك، فالريشة لا تكذب."}   # V24: walk to this NPC to open the court
     law_ar: "قانون ماعت: الشهادة لازم تتحلّف، والدليل المأخود من أرض مقدسة بدون إذن مايتقبلش"
     charge: {accused_id: neferet, offense_ar: "سرقة البردية المقدسة"}
     procedure:   # an action's step may only start after its requires are done
@@ -683,6 +684,7 @@ extra_cases:
     في وادي الجرف سنة ٢٠١٣ من أقدم البرديات المكتوبة المعروفة، وبتحكي عن مراكب بتنقل الحجر الجيري الأبيض لهرم خوفو.
   trial:
     court_ar: محكمة الوزير
+    judge: {npc: senenmut, ask_ar: "أنا كاتب الوزير، وسأدوّن قضيتك. قدّم الدليل، فماعت تزن الكلام."}   # V24: walk to this NPC to open the court
     law_ar: 'قانون ماعت: الشهادة لازم تتحلّف، والسجل المعدّل ماينفعش دليل لوحده'
     charge: {accused_id: hori, offense_ar: تحويل حجر الهرم لمصلحته}
     procedure:
@@ -849,6 +851,7 @@ extra_cases:
     حراس وموظفين اتقاضوا رشوة.
   trial:
     court_ar: مجلس المعبد عند ركن المعبد
+    judge: {npc: senenmut, ask_ar: "أنا كاتب الوزير، وسأدوّن قضيتك. قدّم الدليل، فماعت تزن الكلام."}   # V24: walk to this NPC to open the court
     law_ar: في نهب الأماكن المقدسة لازم بيّنة تربط المتهم بالأمر والمكان والغنيمة. السابقة القديمة أو العدة المرمية
       لوحدها مابتحكمش.
     charge: {accused_id: khenti, offense_ar: نهب الغرفة الغربية وكسر الختم المقدس}

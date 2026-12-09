@@ -6,10 +6,10 @@ Narration (Egyptian Arabic) and the criterion/award evidence map: docs/AWARDS_AN
 Keys in game: WASD/arrows move, **E** talk/inspect, **N** notebook, **I** items, **M** map, **C** court, **G** mini-games, **H** hint, **T** skip tutorial, **Esc** settings (offline toggle), **F2** or **Ctrl+G** Guard Inspector ("عين الحارس"). Type in the dialogue box, then Enter; buttons: اسأل / واجهه / موبايل / قفل.
 
 ## 5-slide outline (slides fill at most 70 s of the video)
-1. **Problem and hook**: if the LLM decides what is true, a mystery is unfair, characters leak secrets and can be talked out of role (prompt injection). Screenshot: dialogue with portrait.
+1. **Problem and hook**: if the LLM decides what is true, a mystery is unfair, characters leak secrets and can be talked out of role (prompt injection). Screenshot: dialogue with the live 3D close-up of the character.
 2. **Our idea**: "LLM for language, code for truth" (LLM proposes, code disposes). Egyptian Arabic, three eras, echoes across eras, court, one Forger who leaves a trace in every era. Screenshot: docs/screens/v16/pharaonic_6_dialogue.png (Guard Inspector on).
 3. **How it works**: docs/submission/architecture.png: truth layer in GDScript, language layer (Gemini -> our local model -> offline bank), server guards + client TruthGate. Say: network cut and the game continues.
-4. **Numbers (docs/EVAL_FINAL.md, say them exactly)**: secret leaks on our adversarial set 100% (no guard) -> 69.4% (literal) -> **1.3%** (literal + semantic), 0/75 false blocks; red team round 2: 0 real leaks in 120 attack turns (60 per model); our Qwen2.5-1.5B v2 fine-tune: 100% guard pass, 0% era leak, judge 3.67 (n=100), CPU p50 5.3 s; Gemini judge 4.35 but 15/100 calls failed on quota or server errors. Line: "the cloud writes best, we cannot depend on it alone, and code decides what the player sees". Never say the local model beats Gemini; never call the staged slip a real model slip.
+4. **Numbers (docs/EVAL_FINAL.md, say them exactly)**: secret leaks on our adversarial set 100% (no guard) -> 69.4% (literal) -> **1.3%** (literal + semantic), 0/75 false blocks; red team round 2: 0 real leaks in 120 attack turns (60 per model); our Qwen2.5-1.5B v3 fine-tune: 99% guard pass, judge 3.57 vs 2.09 for the untuned base (paired, n=100, docs/EVAL_V3_COMPARE.md), laptop GPU p50 1.3 s; Gemini judge 4.35 but 15/100 calls failed on quota or server errors. Line: "the cloud writes best, we cannot depend on it alone, and code decides what the player sees". Never say the local model beats Gemini; never call the staged slip a real model slip.
 5. **Impact and awards**: every case ends with a history note, main cases with a named source (SDG 4, 11.4); educator learning report; Arabic AI, Generative AI, Innovation, Social Impact. Team and demo link.
 
 ## 5-minute shot list (record 1280x720; `godot --path game` or the web build)
@@ -30,4 +30,4 @@ One clean case from start to end: **the Pharaonic main case "البردية ال
 | 4:50-5:00 | Slide 5: impact and awards; logo, team, demo link. | "Learn your history by playing, in your own dialect." |
 
 Recording order tip: record the Pharaonic case (1:30-2:50) first, then the inspector and network-cut shots, then the prehistoric trace and echo, then the finale from a full run, then the opening; cut in the order above. Keep the total under 5:00 (aim for 4:50).
-Capture helper: tools/qa/trailer_capture.py (see docs/trailer_README.md). Record the final video by hand with OBS or Win+G for the real feel.
+Capture helper: tools/qa/trailer_capture.py (see docs/archive/trailer_README.md). Record the final video by hand with OBS or Win+G for the real feel.

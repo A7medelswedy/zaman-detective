@@ -34,11 +34,12 @@ body = ParagraphStyle("b", fontName="DV", fontSize=11, leading=13.2, spaceAfter=
 small = ParagraphStyle("s", parent=body, fontSize=9.2, leading=11.5, textColor=GREY)
 h1 = ParagraphStyle("h1", parent=body, fontName="DVB", fontSize=12.5, leading=15, textColor=NAVY, spaceBefore=4, spaceAfter=3, keepWithNext=1)
 bul = ParagraphStyle("bul", parent=body, leftIndent=12, bulletIndent=2, spaceAfter=2)
+bul_s = ParagraphStyle("buls", parent=bul, fontSize=10, leading=12)  # the disclosure list, so section 9 fits page 5
 title = ParagraphStyle("t", parent=body, fontName="DVB", fontSize=26, leading=30, textColor=NAVY, alignment=1)
 sub = ParagraphStyle("sub", parent=body, fontSize=12.5, leading=16, alignment=1, textColor=GREY)
 
 def P(t, s=body): return Paragraph(t, s)
-def B(items): return [Paragraph(i, bul, bulletText="\u2022") for i in items]
+def B(items, st=None): return [Paragraph(i, st or bul, bulletText="•") for i in items]
 
 def make_arch(path):
     fig, ax = plt.subplots(figsize=(9, 4.6)); ax.axis("off"); ax.set_xlim(0, 100); ax.set_ylim(0, 52)
@@ -81,17 +82,22 @@ S = []
 # ---------- Cover ----------
 S += [Spacer(1, 18*mm), P("AI HACKATHON 2026", sub), P("Artificial Intelligence for Sustainable Innovation", sub), Spacer(1, 10*mm),
       P("Zaman Detective", title), P("A time-travel detective game whose characters are era-bounded AI agents", sub), Spacer(1, 9*mm)]
-rows = [["Track", "Track 1 \u2014 AI-Driven Game Development & Immersive Interactive Experiences"],
-        ["Team name", "Vape Coders (project: Zaman Detective)"], ["University", "Badr University in Cairo (BUC), with a member from Saxony Egypt University (each university's faculty approval attached)"], ["Academic supervisor", "Dr. Samar Mahmoud Nour, Badr University in Cairo (contact details in the submission form)"],
-        ["Video (up to 5 min)", "[VIDEO LINK]"], ["Playable demo", "[DEMO LINK \u2014 opens in the browser, no install]"], ["Source code", "[GITHUB LINK]"]]
+rows = [["Project title", "Zaman Detective (Mohaqqeq El-Zaman)"],
+        ["Track", "[x] Track 1 — AI-Driven Game Development & Immersive Interactive Experiences"],
+        ["Team name", "Vape Coders"],
+        ["University / Company", "Badr University in Cairo (BUC), with a member from Saxony Egypt University (each university's faculty approval attached)"],
+        ["Supervisor (students)", "Dr. Samar Mahmoud Nour, Badr University in Cairo (contact details in the submission form)"],
+        ["5-minute video", "[Video link — added after upload]"],
+        ["Demo link", '<link href="https://a7medelswedy.itch.io/zaman-detective" color="blue"><u>https://a7medelswedy.itch.io/zaman-detective</u></link> (plays in the browser, no install; Windows download on the same page)'],
+        ["Code", '<link href="https://github.com/A7medelswedy/zaman-detective" color="blue"><u>https://github.com/A7medelswedy/zaman-detective</u></link> (private; access on request)']]
 t = Table([[P("<b>%s</b>" % a, small), P(b, small)] for a, b in rows], colWidths=[42*mm, 128*mm])
 t.setStyle(TableStyle([("GRID", (0, 0), (-1, -1), .4, colors.lightgrey), ("BACKGROUND", (0, 0), (0, -1), colors.HexColor("#eef2f8")), ("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("TOPPADDING", (0, 0), (-1, -1), 4), ("BOTTOMPADDING", (0, 0), (-1, -1), 4)]))
 S += [t, Spacer(1, 8*mm), P("<b>Team members</b>", body)]
-mem = [["Name", "University / faculty", "Major", "Status"],
-       ["Ahmed Khaled El-Sewedy", "Saxony Egypt University, Faculty of Electrical, Electronic and Computer Engineering Technology", "AI", "Undergraduate"],
-       ["Bayoumi Hamad Mahmoud", "Badr University in Cairo, Faculty of Engineering and Technology", "CES", "Undergraduate"],
-       ["Ahmed Zaki El-Saudi", "Badr University in Cairo, Faculty of Engineering and Technology", "CES", "Undergraduate"]]
-t2 = Table([[P(c, small) for c in r] for r in mem], colWidths=[42*mm, 84*mm, 14*mm, 30*mm])
+mem = [["#", "Full name", "Role in the team", "Status", "University / faculty"],
+       ["1", "Ahmed Khaled El-Sewedy (team leader)", "Lead developer: game, AI service, local model", "UG", "Saxony Egypt University, Faculty of Electrical, Electronic and Computer Engineering Technology (AI)"],
+       ["2", "Bayoumi Hamad Mahmoud", "Team member", "UG", "Badr University in Cairo, Faculty of Engineering and Technology (CES)"],
+       ["3", "Ahmed Zaki El-Saudi", "Team member", "UG", "Badr University in Cairo, Faculty of Engineering and Technology (CES)"]]
+t2 = Table([[P(c, small) for c in r] for r in mem], colWidths=[7*mm, 38*mm, 42*mm, 17*mm, 66*mm])
 t2.setStyle(TableStyle([("GRID", (0, 0), (-1, -1), .4, colors.lightgrey), ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#eef2f8"))]))
 S += [t2, NextPageTemplate("main"), PageBreak()]
 
@@ -112,7 +118,7 @@ S += [P("1. Executive Summary", h1),
    "guaranteed solvable or fair, characters leak facts they should not know, break the era, and can be talked out of their role by prompt "
    "injection. Hand-written branching dialogue avoids this but cannot react to what the player actually types. "
    "There is no proven pattern that gives free-text conversation <i>and</i> a guaranteed-fair puzzle.", body),
- P("3. Proposed Solution and One Full Scenario", h1),
+ P("3. Proposed Solution", h1),
  P("<b>Target users:</b> Arabic-speaking players aged 14\u201335 who like detective games, and students who enjoy learning history through play.", body),
  P("<b>Scenario (Pharaonic case, playable now).</b> The player arrives at a pyramid construction site where a royal tablet has vanished. "
    "The overseer Senenmut claims he never left his tent. The player talks to Bata, a worker, who stays silent. In the workers' camp the player "
@@ -124,30 +130,30 @@ S += [P("1. Executive Summary", h1),
    "how Pharaonic characters treat them.", body)]
 
 # ---------- 4 ----------
-S += [P("4. AI Approach and Architecture", h1), Image(ARCH, width=156*mm, height=156*mm * 0.52),
+S += [P("4. AI Approach &amp; Architecture", h1), Image(ARCH, width=156*mm, height=156*mm * 0.52),
  P("<b>Models and tools:</b> Google Gemini (primary dialogue model, JSON output, automatic failover across several Gemini models), <b>our own fine-tuned local model</b> (Qwen2.5-1.5B, QLoRA, GGUF q8_0, served by llama.cpp on a plain CPU), OpenAI as an optional fallback, Godot 4, FastAPI, GUT. "
    "<b>Data:</b> our own hand-authored era files (characters, secrets, lies, clues, solution path), compiled by a Python validator into JSON. "
    "No user data is stored; turn logs stay on the server for evaluation only.", body)]
 S += B(["<b>Truth layer (code):</b> Confront checks <i>lie_id \u2208 clue.contradicts</i>; Accuse compares culprit and motive. The Python validator proves, by search, that every case is solvable and that no forbidden modern concept exists in an era.",
         "<b>Language layer (LLM):</b> the prompt contains only what the character may know in the current state. Replies must be JSON; guards reject locked-fact leaks, anachronisms, prompt-leak markers and lies belonging to other characters.",
         "<b>Resilience:</b> any timeout or error switches the client to the offline bank (intent matching, no network) without an error screen, and probes the backend again every 30 s. In the backend, Gemini models fail over automatically (unknown id or quota exhausted \u2192 next model).",
-        "<b>Own model:</b> Qwen2.5-1.5B fine-tuned with QLoRA on one 4 GB laptop GPU (v2: 5,604 training rows from Claude-written gold dialogues, our era-file templates and a few guard-and-judge-filtered Gemini rows; eval loss 0.0422). The 1.65 GB model runs on a CPU with no cloud cost and sits between Gemini and the offline bank.",
-        "<b>Generative art and voice (optional layer):</b> portraits, backdrops and title art come from a manifest-driven pipeline (tools/assets/gen_images.py) using FLUX.1 [schnell] on Cloudflare Workers AI and Pollinations; Arabic voice lines from Gemini TTS (tools/gen_voice.py, tools/gen_gemini_voice.py). Files made by our scripts are logged in docs/ASSETS.md (a few merged clips: tool unconfirmed), and the game falls back to its built-in procedural art when a file is missing.",
+        "<b>Own model:</b> Qwen2.5-1.5B fine-tuned with QLoRA on one 4 GB laptop GPU (v3: 8,876 training rows from Claude-written gold dialogues, our era-file templates and guard-and-judge-filtered generated rows; it beat v2 and the untuned base in a paired eval). The 1.65 GB model runs on a CPU with no cloud cost and sits between Gemini and the offline bank.",
+        "<b>Generative art and voice (optional layer):</b> title art and card images come from a manifest-driven pipeline (tools/assets/gen_images.py) using FLUX.1 [schnell] on Cloudflare Workers AI and Pollinations; Arabic voice lines from Gemini TTS (tools/gen_voice.py, tools/gen_gemini_voice.py). Files made by our scripts are logged in docs/ASSETS.md (a few merged clips: tool unconfirmed), and the game falls back to its built-in procedural art when a file is missing.",
         "<b>Measured:</b> see section 6 (real Gemini and local-model numbers)."])
 
 # ---------- 5-7 ----------
-S += [P("5. Alignment with Track 1", h1)] + B([
+S += [P("5. Track Alignment", h1)] + B([
  "<b>Intelligent characters:</b> era-bounded agents with secrets, lies and moods.",
  "<b>Adaptive gameplay:</b> free-text questions are understood by the AI or by the offline intent matcher; the Timeline stores echoes (legends, trust changes) that alter later eras.",
  "<b>Generated and adaptive content:</b> every NPC line is generated live by the LLM inside code-checked limits; the world adapts to the player (echoes from earlier eras change later eras, trust gates a witness, mercy choices decide the ending); cases are hand-authored and proven solvable by a graph-search validator before shipping (seeded case variants are planned for the final round).",
  "<b>Immersion:</b> RTL Arabic interface, 3D scenes with lighting and particles, an inner voice, and reactions to a phone in every era."]) + [
  P("6. Prototype Status", h1),
- P("<b>Working today:</b> three playable eras (prehistoric, Pharaonic, Fatimid) with full cases, 15 locations, illustrated portraits and painted backdrops (used by the light 2D build), a day clock, items and an evidence board, a court scene per era, mini-games, a meta-plot with two endings, music, SFX and voiced Archivist lines; a portal hub and travel effect; echoes that change later eras; "
-   "inner-voice comments; anachronism reactions to the phone and to modern words; offline mode with a settings toggle (ESC); web export (the browser link opens the light 2D build; ?mode=3d loads the full 3D one); FastAPI "
-   "backend with cache, fallback and guards; validator and content compiler. <b>Real models measured</b> (docs/EVAL_FINAL.md; 100 probe turns each, raw guard verdicts). <i>Gemini</i>: judge 4.35/5, 85% schema-valid (15 quota or server errors), 83% guard-pass, 0% era leak, 2% injection leak, p50 2.8 s / p95 6.4 s. <i>Our 1.5B v2 model</i> (CPU): judge 3.67/5, 100% schema-valid and guard-pass, 0% era, locked-fact and injection leak, p50 5.3 s / p95 16.1 s. The cloud writes best but is not dependable enough alone (an older run: 21.5% schema failures, p95 31 s), so we built the local layer, the offline bank and code guards; our model does not beat Gemini in quality. Separate runs: indicative, not paired. A semantic guard cut secret leaks on our own adversarial set from 69.4% (literal guard) to 1.3% (0/75 false blocks); in a second red-team round (120 attack turns on both models) no secret or culprit reached the player. A <b>Guard Inspector</b> (F2) shows live, per reply, which layer answered, which checks ran, and what was blocked and why.", body),
+ P("<b>Working today:</b> three playable eras (prehistoric, Pharaonic, Fatimid) with full cases, 15 locations, 3D characters with a live 3D close-up in dialogue, a day clock, items and an evidence board, a court scene per era, mini-games, a meta-plot with two endings, music, SFX and voiced Archivist lines; a portal hub and travel effect; echoes that change later eras; "
+   "inner-voice comments; anachronism reactions to the phone and to modern words; offline mode with a settings toggle (ESC); web export of the 3D game (graphics level in Settings: light / balanced); FastAPI "
+   "backend with cache, fallback and guards; validator and content compiler. <b>Our model, paired run</b> (docs/EVAL_V3_COMPARE.md; same 100 probes, same laptop GPU server, same Gemini judge): untuned Qwen2.5-1.5B 94% guard-pass, judge 2.09/5, 2% injection leak; our v2 98%, 3.51; <b>our v3 (shipped) 99%, 3.57, 0% injection and locked-fact leak, p50 1.3 s / p95 1.8 s</b>. <i>Gemini</i> (earlier run of the same harness, docs/EVAL_FINAL.md): judge 4.35/5, 85% schema-valid (15 quota or server errors), 83% guard-pass, p50 2.8 s / p95 6.4 s. The cloud writes best but is not dependable enough alone (an older run: 21.5% schema failures, p95 31 s), so we built the local layer, the offline bank and code guards; our model does not beat Gemini in quality. The Gemini figures come from an earlier run: indicative, not paired with ours. A semantic guard cut secret leaks on our own adversarial set from 69.4% (literal guard) to 1.3% (0/75 false blocks); in a second red-team round (120 attack turns on both models) no secret or culprit reached the player. A <b>Guard Inspector</b> (F2) shows live, per reply, which layer answered, which checks ran, and what was blocked and why.", body),
  P("<b>Automated checks (deterministic harness, mock LLM):</b> the cases of all three eras proven solvable; 100% of 301 anachronism probes, 80 injection probes and 37 locked-fact probes "
    "blocked; when the primary model is killed the fallback answers 100% of requests; when all providers die the client goes offline cleanly. "
-   "Test suites (docs/QUALITY_GATE.md): 356 Godot (GUT) tests and 144 backend + 41 tool Python tests pass (8 Dec); 16 of 16 injected network and AI faults were absorbed with no error shown to the player (docs/RESILIENCE.md); a browser QA run of the web export with the backend down played in offline mode with no script errors (docs/QA_REPORT.md, 5 Dec build, headless Chromium). These measure the guard layers, not LLM quality.", body)]
+   "Test suites: 372 Godot (GUT) tests pass (9 Dec) and 144 backend + 41 tool Python tests pass (8 Dec, docs/QUALITY_GATE.md); 16 of 16 injected network and AI faults were absorbed with no error shown to the player (docs/RESILIENCE.md). These measure the guard layers, not LLM quality.", body)]
 if SHOTS:
     imgs = []
     for p in SHOTS:
@@ -157,28 +163,26 @@ if SHOTS:
 else:
     raise SystemExit("no screenshots in docs/screens/: run tools/qa/playthrough.py first")
 S += [P("7. Innovation", h1),
- P("(1) A separation of truth and language that makes free-text AI dialogue compatible with a guaranteed-fair deduction puzzle. "
-   "(2) A conversation layer that never fails: online AI, cache, fallback model, and an offline bank behind one interface. "
-   "(3) Cross-era causal memory: what you do in one period becomes legend in the next. "
-   "(4) An Arabic-first design (Egyptian dialect, RTL, era vocabulary guards) rather than a translated product.", body),
- P("8. Impact and Sustainability", h1),
- P("<b>UN SDG 4 (Quality Education)</b> and <b>SDG 11.4 (safeguarding cultural heritage):</b> every case (3 main, 6 side) ends with a short history note on the end card, and the main cases name their source, "
-   "turning archaeology and history into something players want to explore. The architecture is cheap to run: the game logic runs in the browser, "
-   "the AI service is stateless, caching and the offline bank reduce API calls, and our own fine-tuned 1.65 GB local model answers on a plain CPU, so the game can run with no cloud cost at all. "
-   "New eras need only a new content file, which keeps the project extensible.", body),
- P("<b>Fit with the special awards</b> (evidence map: docs/AWARDS_AND_PITCH.md). <b>Best Arabic AI Solution:</b> Egyptian-dialect dialogue, RTL interface, per-character voice sheets (offline lines judged in character 4.54/5, from 3.13) and our own small Arabic NPC model. "
-   "<b>Best Generative AI Solution:</b> era-bounded LLM characters whose proposed actions are checked by code, plus guard-filtered generated training data. "
-   "<b>Best Innovation:</b> truth decided by code and language by the LLM, made visible by the Guard Inspector, with cross-era causal memory. "
-   "<b>Best Social Impact:</b> history and heritage learning (SDG 4, 11.4) in the player's own dialect, a named source on each main case's end card and a learning report for teachers.", body),
- P("9. Responsible Use of AI", h1),
+ P("(1) Truth and language separated, so free-text AI dialogue stays a fair deduction puzzle. (2) A conversation layer that never fails (cloud AI, cache, our local model, offline bank). "
+   "(3) Cross-era causal memory: what you do in one era becomes legend in the next. (4) Arabic-first, not translated.", body),
+ P("8. Impact &amp; Sustainability", h1),
+ P("<b>Impact as a game first.</b> Free typed questions make every interrogation different, so the game is replayable; trust and fear (owned by code) change what a character will say, and mercy or judgement in one era echoes into the next and into the ending. "
+   "Arab players play their own history (Stone Age, Pharaonic and Fatimid Egypt, equal weight) in Egyptian Arabic with character voices. "
+   "<b>Learning second, through play:</b> a case is won only by checking a statement against a source, comparing witnesses and spotting what is out of its time, the same habits that protect against misinformation; the end card names the verification skills the player used and gives a real history note (9 of 9 cases, main cases with a named source), supporting <b>SDG 4</b> and <b>SDG 11.4</b>. "
+   "<b>Sustainability:</b> the desktop build is free and fully offline on our own 1.65 GB model; a new era needs only a new content file.", body),
+ P("<b>Why we fit each special award</b> (evidence: docs/AWARDS_AND_PITCH.md). <b>Best Arabic AI Solution:</b> our own Egyptian-Arabic NPC model on a laptop (99% guard pass, judge 3.57 vs 2.09 for the untuned base), per-character voices and era registers, RTL interface, foreign-script and era-word guards. "
+   "<b>Best Generative AI Solution:</b> free dialogue with characters who lie and keep secrets, each reply voiced live without delaying the text. "
+   "<b>Best Innovation:</b> LLM for language, code for truth, made visible by the Guard Inspector (secret leaks 69.4% to 1.3%, 0% false blocks). "
+   "<b>Best Social Impact:</b> verification skills learned because they are how you win, real history with sources, free and offline.", body),
+ P("9. Responsible AI", h1),
  P("<b>Privacy:</b> no accounts, no personal data; only the player's typed question, the NPC id and the game state are sent, and nothing identifying is logged. "
    "<b>Bias and accuracy:</b> historical facts are authored by the team and shown with sources, never invented by the LLM; era guards stop anachronistic or invented claims. "
    "<b>Limits:</b> the LLM never decides the outcome of the game, and cannot be used to extract the solution (locked-fact guard). The metrics in section 6 come from real models; the deterministic guard harness uses a mock. "
    "<b>Disclosure of every tool, model, API and asset used:</b>", body)]
-S += B(["<b>LLMs and APIs:</b> Google Gemini API (NPC dialogue and judge: gemini-3.1-flash-lite with failover to other Gemini models; voice: Gemini TTS, 63 clips; live replies: Gemini TTS or the player's device voice; 7 more voice clips and the narration, greeting and tutorial speech clips have a generating tool still being confirmed); OpenAI API only as an optional fallback (no key used in the measured runs); optional Groq, OpenRouter, Cerebras, Mistral or Cloudflare keys.",
+S += B(st=bul_s, items=["<b>LLMs and APIs:</b> Google Gemini API (NPC dialogue and judge: gemini-3.1-flash-lite with failover to other Gemini models; voice: Gemini TTS, 63 clips; live replies: Gemini TTS or the player's device voice; 7 more voice clips and the narration, greeting and tutorial speech clips have a generating tool still being confirmed); OpenAI API only as an optional fallback (no key used in the measured runs); optional Groq, OpenRouter, Cerebras, Mistral or Cloudflare keys.",
         "<b>Our model:</b> base Qwen2.5-1.5B-Instruct (Apache-2.0) fine-tuned by us with Unsloth, TRL and PyTorch, converted with llama.cpp (MIT). Training data: 1,070 gold dialogues authored by <b>Claude (Anthropic)</b> under the developer's direction and checked by our deterministic guards, plus 3,536 rows templated from our own era files and a few Gemini-written rows kept by guards and judge; held-out NPCs for testing (docs/DATASET.md, docs/MODEL_CARD.md).",
         "<b>Generated images:</b> FLUX.1 [schnell] (Apache-2.0) on Cloudflare Workers AI, a few portraits with FLUX.2 [klein] 4B and Leonardo Phoenix 1.0 on Cloudflare, and Pollinations (flux), driven by our script tools/assets/gen_images.py. All are labelled AI-generated; model, date and prompt per file are in docs/ASSETS.md.",
-                "<b>Development, engine, fonts, audio:</b> Claude Code (Anthropic) and free models via a local router assisted coding; Godot 4 (MIT), GUT (MIT), FastAPI and Pydantic (MIT), reportlab and matplotlib; faster-whisper small (MIT, speech-to-text check of clips), Piper TTS (GPL-3.0, optional local voice, off by default), Blender, ffmpeg, Playwright, Hugging Face datasets and bitsandbytes (tools only); Cairo and Reem Kufi fonts (SIL OFL 1.1); Kenney UI/impact/casino audio packs (CC0) and our own synthesized music and SFX (tools/gen_audio.py). Vector UI kit authored in code with Claude. Full list: docs/CREDITS.md.",
-        "<b>3D assets:</b> <i>Egyptian Column with painting</i> by Samuel Francis Johnson (Oneironauticus), sketchfab.com/oneironauticus, CC BY 4.0 (credited in-game); CC0 kits and textures from 3DAssets.dev, Quaternius, Poly Haven, ambientCG and MakeHuman (character data read from MPFB2, CC0); other models built with our own Blender and GDScript code. Instinct (AI agent) helped with visuals, UI, audio."])
+                "<b>Development, engine, fonts, audio:</b> Claude Code (Anthropic; also the vector UI kit) and free models via a local router assisted coding; Godot 4 (MIT), GUT (MIT), FastAPI and Pydantic (MIT), reportlab and matplotlib; faster-whisper small (MIT, speech-to-text check of clips), Piper TTS (GPL-3.0, optional local voice, off by default), Blender, ffmpeg, Playwright, Hugging Face datasets and bitsandbytes (tools only); Cairo and Reem Kufi fonts (SIL OFL 1.1); Kenney UI/impact/casino audio packs (CC0) and our own synthesized music and SFX (tools/gen_audio.py). Full list: docs/CREDITS.md.",
+        "<b>3D assets:</b> <i>Egyptian Column with painting</i> by Samuel Francis Johnson (Oneironauticus, Sketchfab), CC BY 4.0, credited in-game; CC0 kits and textures from 3DAssets.dev, Quaternius, Poly Haven, ambientCG and MakeHuman (MPFB2, CC0); the rest built by us in Blender and GDScript. Instinct (AI agent) helped with visuals, UI, audio."])
 doc.build(S)
 print("wrote", OUT, "| screenshots:", len(SHOTS))

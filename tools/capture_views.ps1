@@ -7,6 +7,7 @@ param(
   [int]$Frames = 150,
   [int]$Fps = 30,
   [string[]]$Only = @(),
+  [string]$Res = "1280x720",   # window size, e.g. 1920x1080
   [string]$Extra = "",   # extra debug variable for every view, e.g. ZAMAN_DEBUG_LOW=1
   [switch]$List
 )
@@ -56,6 +57,11 @@ foreach ($panel in "notebook", "cases", "confront", "accuse", "court", "settings
   $Views += V "ui_$panel" $fat @{ ZAMAN_DEBUG_OPEN = $panel }
 }
 $Views += V "ui_verdict" $fat @{ ZAMAN_DEBUG_END = "1" }
+# V24: the court in every era, and the judge's dialogue (with the "المحكمة" button)
+foreach ($j in @(@{ id = "prehistoric"; npc = "kabo" }, @{ id = "pharaonic"; npc = "khenti" }, @{ id = "fatimid"; npc = "qadi_ibrahim" })) {
+  $Views += V "court_$($j.id)" "res://scenes/eras/$($j.id).tscn" @{ ZAMAN_DEBUG_OPEN = "court" }
+  $Views += V "judge_$($j.id)" "res://scenes/eras/$($j.id).tscn" @{ ZAMAN_DEBUG_DIALOGUE = $j.npc }
+}
 
 # the era scenes take their era from ZAMAN_DEBUG_ERA (main.gd normally sets it)
 foreach ($v in $Views) { if ($v.scene -match "eras/(\w+)\.tscn") { $v.vars["ZAMAN_DEBUG_ERA"] = $Matches[1] } }
@@ -83,7 +89,7 @@ foreach ($v in $Views) {
   if ($Extra) { $kv = $Extra.Split("=", 2); Set-Item ("Env:" + $kv[0]) $kv[1] }
   $movie = Join-Path $tmp "f.png"
   $log = Join-Path $tmp "log.txt"
-  $godotArgs = @("--path", "game", $v.scene, "--resolution", "1280x720", "--write-movie", "`"$movie`"", "--fixed-fps", "$Fps", "--quit-after", "$Frames")
+  $godotArgs = @("--path", "game", $v.scene, "--resolution", $Res, "--write-movie", "`"$movie`"", "--fixed-fps", "$Fps", "--quit-after", "$Frames")
   $p = Start-Process -FilePath $Godot -ArgumentList $godotArgs -PassThru -RedirectStandardOutput $log -RedirectStandardError "$log.err"
   if (-not $p.WaitForExit(180000)) { Stop-Process -Id $p.Id -Force; Write-Host "$($v.name): timeout" -ForegroundColor Yellow }
   $env:APPDATA = $realAppData

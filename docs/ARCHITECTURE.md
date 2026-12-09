@@ -56,7 +56,7 @@ An era file holds one main case (`fallback_case`) and any number of `extra_cases
 - A side case reuses the era's map, characters and painted backdrops, but gives each character a new role, secret and lies for that case, so one person can be a witness in one case and a suspect in another.
 - A side case does not give a portal fragment and does not end the era. Only the main case does.
 - UI: key B opens `CaseBoardPanel`. Truth rules are unchanged: all checks are code, the LLM only phrases.
-- Current side cases: pharaonic `pharaonic_tura_short` (Merer logbook), fatimid `fatimid_short_weights` (muhtasib and weights), prehistoric `prehistoric_moved_marker` (solstice marker stone, inspired by Nabta Playa). Real-history anchors and sources are listed in `docs/V2_CASES.md`.
+- Current side cases: pharaonic `pharaonic_tura_short` (Merer logbook), fatimid `fatimid_short_weights` (muhtasib and weights), prehistoric `prehistoric_moved_marker` (solstice marker stone, inspired by Nabta Playa). Real-history anchors and sources are listed in `docs/archive/V2_CASES.md`.
 - QA hooks (dev only, read from environment): `ZAMAN_DEBUG_ERA`, `ZAMAN_DEBUG_CASE`, `ZAMAN_DEBUG_LOC` jump to an era, case and place for screenshots.
 
 ## 5. Client core (GDScript)

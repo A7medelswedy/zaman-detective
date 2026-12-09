@@ -8,7 +8,7 @@ const DEFAULT_URL := "http://127.0.0.1:8000"
 ## Public demo: put the deployed backend here (https, no trailing slash) before the web export,
 ## or open the page with ?backend=https://your-backend, or set window.ZAMAN_BACKEND in index.html.
 ## Empty = the web build runs on its offline bank only (the game never breaks).
-const WEB_BACKEND := ""
+const WEB_BACKEND := "https://vercel-omega-steel-64.vercel.app"  # V23: our Vercel AI service (no keys in the client)
 const TALK_TIMEOUT := 10.0  # above the backend's total budget, so a fallback layer's answer still arrives
 const PROBE_EVERY := 30.0
 const MAX_HISTORY := 6

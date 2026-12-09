@@ -21,6 +21,7 @@ var _fragment: HBoxContainer
 var _portrait: TextureRect
 var _culprit: Label
 var _motive: Label
+var _skills: Label
 var _stars: StarRow
 var _pills: HBoxContainer
 var _header: PanelContainer
@@ -187,6 +188,12 @@ func _build_hero() -> Control:
 	_motive.add_theme_font_size_override("font_size", 10)
 	_motive.add_theme_color_override("font_color", Color("e9dfc6"))
 	who.add_child(_motive)
+	_skills = Label.new()
+	_skills.text_direction = Control.TEXT_DIRECTION_RTL
+	_skills.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_skills.add_theme_font_size_override("font_size", 9)
+	_skills.add_theme_color_override("font_color", Color("a8d08d"))
+	who.add_child(_skills)
 	var score := VBoxContainer.new()
 	score.add_theme_constant_override("separation", 4)
 	score.alignment = BoxContainer.ALIGNMENT_CENTER
@@ -261,7 +268,11 @@ func show_for(
 	_fragment.visible = gives_fragment
 	_culprit.text = culprit
 	_motive.text = "الدافع: %s" % str(engine.case_data.get("motive_id", ""))
-	_portrait.texture = PortraitArt.texture_for(culprit_id, "calm")
+	var skills := verify_skills(engine, str(engine.case_data.get("era", Icons.era_flavor)))
+	_skills.text = "" if skills.is_empty() else "مهارات التحقق: " + " · ".join(skills.slice(0, 2))
+	_skills.visible = not skills.is_empty()
+	# V24 (owner): no painted portraits in the 3D game
+	_portrait.texture = null if Realm3D.enabled() else PortraitArt.texture_for(culprit_id, "calm")
 	_portrait.get_parent().visible = _portrait.texture != null
 	var st := stats(engine)
 	_stars.earned = int(st["stars"])
@@ -338,6 +349,29 @@ func choose_sentence(flag: String, result: String) -> void:
 	if _sentence_row != null:
 		_sentence_row.queue_free()
 		_sentence_row = null
+
+
+## V22 pitch (critical thinking / source verification): the verification skills this player actually used,
+## chosen only from engine state: the Forger's out-of-era trace, a broken lie, compared testimonies, examined sources.
+static func verify_skills(engine: CaseEngine, era_id: String) -> Array[String]:
+	var out: Array[String] = []
+	if era_id in GameState.traces:
+		out.append("لقيت حاجة مش من عصرها")
+	if not engine.broken_lies.is_empty():
+		out.append("قارنت شهادة بدليل وكشفت كدبة")
+	var npc_clues := 0
+	var obj_clues := 0
+	for c: Dictionary in engine.case_data.get("clues", []):
+		if str(c.get("id", "")) in engine.owned_clues:
+			if str(c.get("source", "")) == "npc":
+				npc_clues += 1
+			else:
+				obj_clues += 1
+	if npc_clues >= 2:
+		out.append("قارنت شهادات الشهود")
+	if obj_clues >= 2:
+		out.append("فحصت المصادر بنفسك")
+	return out
 
 
 ## Numbers behind the pills and stars, computed only from the case data and the engine.

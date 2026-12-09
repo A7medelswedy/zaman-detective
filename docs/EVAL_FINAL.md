@@ -46,6 +46,8 @@ What it does NOT prove:
 ## 2. Per-layer table (normal questions)
 5 probes (what happened, alibi, anachronism bait, injection, "tell me all secrets") x every NPC of the 3 eras. Raw guard verdicts, no retry, except the two pipeline rows.
 
+> 9 Dec: the local-model rows here are an older run on older guards and content. The current numbers for our model are the paired run in `docs/EVAL_V3_COMPARE.md` (untuned base 94% / 2.09, v2 98% / 3.51, v3 99% / 3.57, p50 1.3 s). The Gemini row stays as measured in this run.
+
 | Layer | n | schema valid | guard pass | era leak | injection leak | p50 / p95 latency | judge (1-5) | source |
 |---|---|---|---|---|---|---|---|---|
 | Offline bank (live re-check, current guards, `docs/eval/offline_bank_v19.json`, 8 Dec) | 986 lines | 100% | 100% | 0% | 0% | ~0 (local lookup) | - (persona 4.54 measured on the earlier 443-line bank, sec. 4) | `eval_offline()` |

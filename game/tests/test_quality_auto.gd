@@ -59,7 +59,8 @@ func test_a_single_hiccup_does_not_degrade() -> void:
 
 
 func test_web_is_light_unless_the_url_asks_for_3d() -> void:
-	assert_false(Realm3D.wants_3d(true, "", false, false))
+	assert_true(Realm3D.wants_3d(true, "", false, false), "V24: the browser is 3D by default")
+	assert_true(Realm3D.wants_3d(true, "2d", false, false), "V24: no 2D for players, ?mode=2d is ignored")
 	assert_true(Realm3D.wants_3d(true, "3d", false, false))
 	assert_false(Realm3D.wants_3d(true, "3d", true, false), "Web2D ships no 3D assets")
 	assert_true(Realm3D.wants_3d(false, "", false, false))

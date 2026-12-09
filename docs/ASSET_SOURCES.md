@@ -17,7 +17,7 @@ Not used for the game: STL and 3D-print sites (Printables, Thingiverse, Cults3D,
 3. Never download from these sites from a script. Never put a file in the game without a CREDITS row.
 
 ## Design tools worth using (from the Awesome-Design-Tools list; only the part of the list that was readable was reviewed)
-- Colour palettes: Coolors, Color Hunt, Paletton, Adobe Color, Leonardo (palettes built from target contrast ratios), plus colordesigner.io, Huemint, mycolor.space for era palettes. Keep one palette per era in `docs/DESIGN_V2.md`.
+- Colour palettes: Coolors, Color Hunt, Paletton, Adobe Color, Leonardo (palettes built from target contrast ratios), plus colordesigner.io, Huemint, mycolor.space for era palettes. Keep one palette per era in `docs/archive/DESIGN_V2.md`.
 - Accessibility: Colorable and Contrast Checker for text and background pairs (aim for WCAG AA on every HUD and dialogue text), Color Oracle to test the clues and UI colours under colour blindness.
 - Fonts: Google Fonts (open licence, OFL). Check Arabic coverage and features with Wakamai Fondue before choosing a font, and record the font licence in CREDITS.
 - Flows and sketches: Excalidraw for quick UI flow sketches.

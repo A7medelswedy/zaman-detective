@@ -60,3 +60,7 @@ tools/audio/_decoded/
 # V17.3 live TTS disk cache
 backend/cache/
 docs/voice_samples/v22_tashkeel_plus/_takes/
+
+# video: raw recordings and the cut stay local
+video/raw/
+video/out/

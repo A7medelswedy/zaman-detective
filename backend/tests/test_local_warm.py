@@ -70,8 +70,11 @@ def test_server_uses_one_slot_per_npc_and_prefers_v2():
     assert args[args.index("-np") + 1] == str(local_server.SLOTS)
     assert local_server.SLOTS >= max(len(load_era(e)["case"]["npcs"]) for e in ("prehistoric", "pharaonic", "fatimid"))
     assert int(args[args.index("-c") + 1]) == local_server.SLOTS * local_server.CTX_PER_SLOT
+    v3 = local_server.MODELS / "zaman-npc-1p5b-v3-q8_0.gguf"
     v2 = local_server.MODELS / "zaman-npc-1p5b-v2-q8_0.gguf"
-    if v2.is_file():
+    if v3.is_file():
+        assert local_server.MODEL_FILE == v3  # V24: v3 won the comparison
+    elif v2.is_file():
         assert local_server.MODEL_FILE == v2
 
 

@@ -21,7 +21,8 @@ Evidence map (criterion/award -> file -> number): `docs/AWARDS_AND_PITCH.md` §1
 - [x] **Full quality gate** PASS (V10.3, `docs/QUALITY_GATE.md`: GUT 306, min 1% low 114.8 FPS on RTX 3050 Ti); tag `v2-submission`. Builds: `dist/web2d` (upload this), `dist/web`, `dist/windows/ZamanDetective.exe`.
 
 **Human (cannot be done by the autopilot)**
-- [ ] Deploy the `dist/web2d` folder on a host that gzips (see docs/ENGINEERING.md); open the link in a private Chrome window: loads < 15 s, Arabic letters joined, first NPC reply < 6 s. Set the backend with `WEB_BACKEND` before building, or `?backend=https://...`.
+- [ ] V24 (9 Dec): the game is 3D only. Upload `dist/itch/zaman_3d_web_fix.zip` (replaces `zaman_3d_final.zip`) and `dist/itch/zaman_detective_windows.zip` (Windows) to https://a7medelswedy.itch.io/zaman-detective; Embed options: viewport 1280x720 + fullscreen button. Older lines about `dist/web2d` are history.
+- [ ] (superseded) Deploy the `dist/web2d` folder on a host that gzips (see docs/ENGINEERING.md); open the link in a private Chrome window: loads < 15 s, Arabic letters joined, first NPC reply < 6 s. Set the backend with `WEB_BACKEND` before building, or `?backend=https://...`.
 - [ ] Deploy the backend (Render, `GEMINI_API_KEY` as a secret) or accept offline-only for the web demo; set `WEB_BACKEND` / `?backend=`.
 - [ ] Network cut mid-game on web and on the Windows build: the game continues offline.
 - [ ] Record the 3-minute video following `docs/PITCH_OUTLINE.md` (Pharaonic case start to end, Guard Inspector F2 + "اختبار زلّة", offline toggle, numbers slide, end card with source). Upload Unlisted to YouTube.

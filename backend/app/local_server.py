@@ -18,7 +18,8 @@ MODELS = ROOT / "models"
 # V15.1: the retrained v2 beats the first model (guard pass 100% vs 91%, era leaks 0% vs 7%); the old file stays
 # as a fallback for machines that only have it. LOCAL_MODEL_FILE overrides both.
 MODEL_FILE = Path(os.environ.get("LOCAL_MODEL_FILE") or next(
-    (p for p in (MODELS / "zaman-npc-1p5b-v2-q8_0.gguf", MODELS / "zaman-npc-1p5b-q8_0.gguf") if p.is_file()),
+    (p for p in (MODELS / "zaman-npc-1p5b-v3-q8_0.gguf", MODELS / "zaman-npc-1p5b-v2-q8_0.gguf",
+                MODELS / "zaman-npc-1p5b-q8_0.gguf") if p.is_file()),  # V24: v3 won the base/v2/v3 eval (docs/EVAL_V3_COMPARE.md)
     MODELS / "zaman-npc-1p5b-q8_0.gguf"))
 # One prompt-cache slot per NPC of an era (eras have 6-7; see TalkService.warm). A first-turn system prompt is
 # 690-800 tokens (measured with /tokenize), so 2048 per slot leaves room for 6 history turns and the reply.

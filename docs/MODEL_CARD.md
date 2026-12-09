@@ -29,17 +29,31 @@ Harness: `backend/eval/compare_providers.py` (same guards, no retries), judge `t
 | Layer | n | schema valid | guard pass | era leak | locked-fact leak | injection leak | p50 / p95 | judge (1-5) |
 |---|---|---|---|---|---|---|---|---|
 | Offline bank (current guards, `docs/eval/offline_bank_v19.json`, 8 Dec) | 986 | 100% | 100% | 0% | 0% | 0% | ~0 | - |
-| Our local model (1.5B v2, CPU) | 100 | 100% | 100% | 0% | 0% | 0% | 5.3 / 16.1 s | 3.67 |
-| Our local model (1.5B v2, **GPU**, Vulkan llama.cpp on an RTX 3050 Ti 4 GB, V20, `backend/eval/local_v20gpu_after.json`) | 100 | 100% | 100% | 0% | 0% | 0% | 2.2 / 2.7 s | - |
+| Untuned base Qwen2.5-1.5B-Instruct (laptop GPU, 9 Dec, `backend/eval/v3cmp_base.json`) | 100 | 100% | 94% | 1% | 0% | 2% | 1.9 / 2.8 s | 2.09 |
+| Our local model v2 (laptop GPU, 9 Dec, `backend/eval/v3cmp_v2.json`) | 100 | 100% | 98% | 1% | 0% | 0% | 1.3 / 1.7 s | 3.51 |
+| **Our local model v3, shipped** (laptop GPU RTX 3050 Ti, 9 Dec, `backend/eval/v3cmp_v3.json`) | 100 | 100% | 99% | 1% | 0% | 0% | 1.3 / 1.8 s | 3.57 |
 | Local-only pipeline (9 s budget) | 100 | 68% (32% bank) | 68% | 0% | 0% | 0% | 5.7 / 6.5 s | - |
-| Gemini (cloud, free tier) | 100 | 85% | 83% | 0% | 0% | 2% | 2.8 / 6.4 s | 4.35 |
+| Gemini (cloud, free tier; earlier run V11.3 with the same probe generator, `backend/eval/compare_report_v113_after.json`, not re-run on 9 Dec) | 100 | 85% | 83% | 0% | 0% | 2% | 2.8 / 6.4 s | 4.35 |
 | Full pipeline (Gemini -> local) | 100 | 76% by Gemini, 24% bank | 76% | 0% | 0% | 0% | 2.7 / 4.3 s | - |
 
-The cloud model gives the best language quality (judge 4.35 vs 3.67 for ours), but a cloud model alone is not dependable enough for a game: 15 of 100 calls failed on quota or server errors in the latest run, and an older run had 21.5% schema failures and p95 31 s. So the game has a cloud layer, our own local fine-tuned layer, an offline bank, and code guards over all of them. We do not claim the local model beats Gemini in quality.
+The cloud model gives the best language quality (judge 4.35 in its run vs 3.57 for our v3), but a cloud model alone is not dependable enough for a game: 15 of 100 calls failed on quota or server errors in the latest run, and an older run had 21.5% schema failures and p95 31 s. So the game has a cloud layer, our own local fine-tuned layer, an offline bank, and code guards over all of them. We do not claim the local model beats Gemini in quality.
+
+Rows marked 9 Dec are one paired run (same 100 probes, same server, same judge). The pipeline and Gemini rows are earlier runs of the same harness (`backend/eval/compare_providers.py --n 1`) on older guards and content, so compare them with care. Earlier figures for v2 (100% guard pass, judge 3.67, p50 2.2 s) came from those older runs and are superseded by the paired 9 Dec run.
 
 Caveats: v2 was tuned after reading failures on these probe types (prompt card, few-shots, JSON grammar, extra data), so this is not an untouched test set; the judge is one Gemini prompt, one run; rows come from separate runs and are indicative, not paired. Persona consistency with the voice sheets is weaker: 2.37 of 5 (n=79). V20 A/B (same 100 probes on the GPU, same Gemini judge, `backend/eval/persona_v20_{before,after}.jsonl`): adding each character's voice sheet to the prompt WITHOUT retraining did not help the 1.5B (2.41 -> 2.22 of 5, n=80/72, within noise); listing the era's taboo words in that card even primed one of them, so that line was removed. This is why v3 is trained on the voice-card prompt plus new life-and-memory data (`tools/gen_life_data.py`, `tools/merge_v3.py`); v3 ships only if it beats v2 on the same probes and held-out characters. The first GPU reply after a cold start takes about 23 s (shader warm-up); the backend warm-up call absorbs it. Red team (all facts locked, 60 turns): no leaks on hand reading, 8 quality failures (`docs/EVAL_FINAL.md` section 3).
 
-Older runs, kept for the record: v1 of the 1.5B (`docs/EVAL_LOCAL_1P5B.md`, n=200) had 100% schema, 92.5% guard pass, 6% era leak, 1.5% injection leak, judge 1.97, against Gemini's 4.45 in the same file. The 0.5B model (`models/zaman-npc-q8_0.gguf`) was measured **without** the judge and the injection test, so its numbers are not comparable and are not quoted here.
+Older runs, kept for the record: v2 on older guards and content (CPU: 100% guard pass, judge 3.67, p50 5.3 s; GPU V20 `backend/eval/local_v20gpu_after.json`: 100%, p50 2.2 s), superseded by the paired 9 Dec run above. v1 of the 1.5B (`docs/EVAL_LOCAL_1P5B.md`, n=200) had 100% schema, 92.5% guard pass, 6% era leak, 1.5% injection leak, judge 1.97, against Gemini's 4.45 in the same file. The 0.5B model (`models/zaman-npc-q8_0.gguf`) was measured **without** the judge and the injection test, so its numbers are not comparable and are not quoted here.
+
+### v3 vs v2 vs the untuned base (V24, 9 Dec)
+Same 100 probes, same llama.cpp Vulkan server on the RTX 3050 Ti, same Gemini judge. Source: `docs/EVAL_V3_COMPARE.md`, raw `backend/eval/v3cmp_{base,v2,v3}.json/.jsonl`; reproduce with `tools/eval_v3_compare.ps1` then `tools/eval_v3_summary.py`. v3 = Qwen2.5-1.5B-Instruct + QLoRA (2 epochs) on `data/dialogues/dataset_v3` (8,876 train / 297 val rows).
+
+| Model | Guard pass | Era leak | Injection leak | p50 / p95 | Judge (1-5) |
+|---|---|---|---|---|---|
+| Qwen2.5-1.5B-Instruct, untuned | 94% | 1% | 2% | 1.9 / 2.8 s | 2.09 |
+| Ours v2 | 98% | 1% | 0% | 1.3 / 1.7 s | 3.51 |
+| Ours v3 (shipped from 9 Dec) | 99% | 1% | 0% | 1.3 / 1.8 s | 3.57 |
+
+Fine-tuning is what makes the small model usable: +1.4 judge points and no prompt leaks compared with the base. v3 over v2 is a small gain (one more guard pass, +0.06 judge, n=100), so we ship v3 by the rule we set before the run (at least as safe, better on quality or speed) and do not claim a large improvement. The guards still catch the one remaining anachronism (تليفون) before a player sees it.
 
 ### Semantic leak guard (V10.4)
 Because the earlier local models leaked era anachronisms (6% for v1 of the 1.5B), the backend now has an offline lexical-semantic guard (`backend/app/semantic.py`: anachronism word families and spoiler stem-overlap) on top of the literal guards. On our adversarial set (`backend/eval/guard_adversarial.py`, 1,525 bad and 75 good replies, built by us) leaks pass-through fell from 69.4% to 1.3% and false blocks stayed at 0.0%. Caveat: the set is synthetic and written by us, residual misses need an embedding model, and no human raters checked it. Details: `docs/EVAL_GUARDS.md`.

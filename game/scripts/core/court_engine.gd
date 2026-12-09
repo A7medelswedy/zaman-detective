@@ -44,6 +44,20 @@ static func from_case(case_data: Dictionary, owned: Array, key: String = "trial"
 	return c
 
 
+## V24: the case's judge ({npc, ask_ar}) from its trial (or defense trial). {} = no court in this case.
+static func judge_of(case_data: Dictionary) -> Dictionary:
+	for k in ["trial", "defense_trial"]:
+		var j: Variant = (case_data.get(k, {}) as Dictionary).get("judge", {})
+		if j is Dictionary and str((j as Dictionary).get("npc", "")) != "":
+			return j
+	return {}
+
+
+## V24: true when this NPC presides over the case's court (the player walks to them to open it).
+static func is_judge(case_data: Dictionary, npc_id: String) -> bool:
+	return npc_id != "" and str(judge_of(case_data).get("npc", "")) == npc_id
+
+
 func max_strikes() -> int:
 	return int(trial.get("max_strikes", 3))
 

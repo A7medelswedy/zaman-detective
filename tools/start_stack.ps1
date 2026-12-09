@@ -16,7 +16,8 @@ if ($srv -and $env:LOCAL_GPU -ne "0") {
   if ($dev) { $gpuArgs = " --device " + $dev.Matches[0].Groups[1].Value + " -ngl 99" }
 } else { $srv = $null }
 if (-not $srv) { $srv = Get-ChildItem (Join-Path $Root "training\llama.cpp\bin") -Recurse -Filter llama-server.exe -ErrorAction SilentlyContinue | Select-Object -First 1 }
-$model = Join-Path $Root "models\zaman-npc-1p5b-v2-q8_0.gguf"  # V15.1: retrained v2 (falls back to the first model)
+$model = Join-Path $Root "models\zaman-npc-1p5b-v3-q8_0.gguf"  # V24: v3 won base/v2/v3 (docs/EVAL_V3_COMPARE.md)
+if (-not (Test-Path $model)) { $model = Join-Path $Root "models\zaman-npc-1p5b-v2-q8_0.gguf" }  # V15.1: retrained v2
 if (-not (Test-Path $model)) { $model = Join-Path $Root "models\zaman-npc-1p5b-q8_0.gguf" }
 if (Test-Url "http://127.0.0.1:8081/health") { Write-Host "Model server already running." -ForegroundColor Green }
 elseif ($srv -and (Test-Path $model)) {

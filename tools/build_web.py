@@ -37,6 +37,11 @@ def report(label: str, folder: pathlib.Path) -> None:
 
 
 def main() -> None:
+    if "--3d-only" in sys.argv:  # V24: the web game is the 3D game (dist/web3d/, upload that folder)
+        out3 = ROOT / "dist" / "web3d"
+        export("Web", out3)
+        report("3D web", out3)
+        return
     export("Web2D", OUT)
     report("2D demo", OUT)
     if "--no-3d" not in sys.argv:
