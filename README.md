@@ -6,8 +6,8 @@
 
 **Core idea: "LLM for language, code for truth".** The language model only phrases dialogue. Facts, lies, clues and the solution are validated data enforced by deterministic code, so a mystery is always solvable and fair, and an NPC cannot be talked out of its era or its role.
 
-- Play (browser, no install): *see the demo link on the proposal cover*
-- Video: *see the proposal cover*
+- Play (browser, no install): https://a7medelswedy.itch.io/zaman-detective
+- Video (Google Drive folder): https://drive.google.com/drive/folders/1nH-xIW9z55OMgEQ8pxhrcex9Dj-AaIVo?usp=sharing
 - Track 1 proposal: `docs/submission/`
 
 ## What is in the game
@@ -27,7 +27,7 @@
 | Award | What we built | Evidence |
 |---|---|---|
 | Best Arabic AI Solution | Our own Egyptian-Arabic NPC model (Qwen2.5-1.5B + QLoRA) running on a laptop; an era register per character; per-character voices, with an Egyptian-Arabic TTS pipeline (NileTTS, tashkeel and a pronunciation lexicon) for new lines; RTL UI; guards that block foreign-script and out-of-era words | `docs/MODEL_CARD.md`, `content/voices.yaml`, `tools/voice_local/`; ours: 100% guard pass and 0% era-word leak on 100 probes |
-| Best Generative AI Solution | Free-text dialogue with characters who lie and keep secrets; each reply is spoken live through a voice chain (clip, cloud TTS, engine voice) without delaying the text | `game/scripts/ai/voice_chain.gd`, `game/scripts/ai/npc_brain.gd`, `docs/EVAL_FINAL.md` |
+| Best Generative AI Solution | Free-text dialogue with characters who lie and keep secrets; each reply is spoken live through a voice chain (clip, cloud TTS, engine voice) without delaying the text; the offline Windows build uses recorded clips only and shows other replies as text | `game/scripts/ai/voice_chain.gd`, `game/scripts/ai/npc_brain.gd`, `docs/EVAL_FINAL.md` |
 | Best Innovation | "LLM for language, code for truth": the model only phrases replies, deterministic code owns facts, clues and the verdict; the Guard Inspector (F2) shows every decision live | `backend/app/guards.py`, `backend/app/semantic.py`, `docs/GUARD_INSPECTOR.md`; secret leaks 69.4% to 1.3% with 0% false blocks on our adversarial set; no secret leaked in 120 red-team turns |
 | Best Social Impact | Verification skills learned by playing (sources, witnesses, anachronisms), real history with sources, free and fully offline | `game/scripts/ui/end_card.gd`, `content/eras/*.yaml`; 986 offline lines, 100% guard pass |
 
@@ -83,7 +83,7 @@ python tools/build_content.py             # validates every era (solvable, no an
 ```
 Not in this repository (size): the local model weights (`models/*.gguf`, 1.6 GB), the LoRA training outputs, the desktop and web builds, and the voice-trial audio. The model file and the builds are attached to the GitHub Release of the submission; the model can also be rebuilt from `training/train_lora.py` and the dataset in `data/dialogues/` (see `docs/MODEL_CARD.md` and `docs/FINETUNE.md`).
 
-Play in the browser: https://a7medelswedy.itch.io/zaman-detective (Windows download on the same page). Code: https://github.com/A7medelswedy/zaman-detective (private).
+Play in the browser: https://a7medelswedy.itch.io/zaman-detective. Code: https://github.com/A7medelswedy/zaman-detective (public).
 
 Web build: `python tools/build_web.py --3d-only` writes the browser game to `dist/web3d` (zip that folder for itch.io). To use a hosted backend, open the page with `?backend=https://your-backend` or set `WEB_BACKEND` in `game/scripts/ai/ai_client.gd`; with neither, a public page runs offline. A `render.yaml` is provided for the backend.
 

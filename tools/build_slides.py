@@ -1,7 +1,7 @@
 """V24: pitch deck for Zaman Detective (16:9). Calm palette, icon rows, fade transitions and timed fade-in animations,
 and a hook slide first. Run: uv run --no-project --with python-pptx python tools/build_slides.py
 Output: docs/submission/ZamanDetective_pitch.pptx. Numbers come from docs/EVAL_V3_COMPARE.md, docs/MODEL_CARD.md and
-the GUT run (372 tests, 9 Dec).
+the GUT run (372 tests, 9 Dec; docs/QUALITY_GATE.md).
 """
 import os
 
@@ -228,7 +228,20 @@ r2 = row(s, 5.2, "✨", "Best Generative AI: free-form characters bound to their
 r3 = row(s, 7.4, "💡", "Best Innovation: the LLM proposes, the code disposes, live in the Guard Inspector.", 19)
 r4 = row(s, 9.6, "🌍", "Best Social Impact: winning means checking sources, the skill that fights fake news.", 19)
 end = text(s, 0, cm(13.4), W, cm(2.6), "العب تاريخك بلهجتك", 44, ACCENT, True, PP_ALIGN.CENTER, rtl=True)
-animate(s, [k, r1, r2, r3, r4, end])
+links = text(s, 0, cm(16.5), W, cm(1.2), "", 13, SOFT, align=PP_ALIGN.CENTER)
+lp = links.text_frame.paragraphs[0]
+for i, (label, url) in enumerate([("Play: a7medelswedy.itch.io/zaman-detective", "https://a7medelswedy.itch.io/zaman-detective"),
+                                  ("Code: github.com/A7medelswedy/zaman-detective", "https://github.com/A7medelswedy/zaman-detective"),
+                                  ("Video: Google Drive", "https://drive.google.com/drive/folders/1nH-xIW9z55OMgEQ8pxhrcex9Dj-AaIVo?usp=sharing")]):
+    if i:
+        sep = lp.add_run()
+        sep.text = "   ·   "
+        sep.font.size, sep.font.color.rgb, sep.font.name = Pt(13), SOFT, "Segoe UI"
+    r = lp.add_run()
+    r.text = label
+    r.font.size, r.font.color.rgb, r.font.name = Pt(13), TEXT, "Segoe UI"
+    r.hyperlink.address = url
+animate(s, [k, r1, r2, r3, r4, end, links])
 
 prs.save(OUT)
 print("wrote", OUT, len(prs.slides._sldIdLst), "slides")

@@ -21,16 +21,16 @@ Evidence map (criterion/award -> file -> number): `docs/AWARDS_AND_PITCH.md` §1
 - [x] **Full quality gate** PASS (V10.3, `docs/QUALITY_GATE.md`: GUT 306, min 1% low 114.8 FPS on RTX 3050 Ti); tag `v2-submission`. Builds: `dist/web2d` (upload this), `dist/web`, `dist/windows/ZamanDetective.exe`.
 
 **Human (cannot be done by the autopilot)**
-- [ ] V24 (9 Dec): the game is 3D only. Upload `dist/itch/zaman_3d_web_fix.zip` (replaces `zaman_3d_final.zip`) and `dist/itch/zaman_detective_windows.zip` (Windows) to https://a7medelswedy.itch.io/zaman-detective; Embed options: viewport 1280x720 + fullscreen button. Older lines about `dist/web2d` are history.
+- [ ] V24 (9 Dec): the game is 3D only. Upload the web zip rebuilt from 7dea8f9 or later (era loading warm-up + title banner; `dist/itch/zaman_3d_web_fix.zip` predates it) (replaces `zaman_3d_final.zip`) and `dist/itch/zaman_detective_windows.zip` (Windows) to https://a7medelswedy.itch.io/zaman-detective; Embed options: viewport 1280x720 + fullscreen button. Older lines about `dist/web2d` are history.
 - [ ] (superseded) Deploy the `dist/web2d` folder on a host that gzips (see docs/ENGINEERING.md); open the link in a private Chrome window: loads < 15 s, Arabic letters joined, first NPC reply < 6 s. Set the backend with `WEB_BACKEND` before building, or `?backend=https://...`.
 - [ ] Deploy the backend (Render, `GEMINI_API_KEY` as a secret) or accept offline-only for the web demo; set `WEB_BACKEND` / `?backend=`.
 - [ ] Network cut mid-game on web and on the Windows build: the game continues offline.
 - [ ] Record the 3-minute video following `docs/PITCH_OUTLINE.md` (Pharaonic case start to end, Guard Inspector F2 + "اختبار زلّة", offline toggle, numbers slide, end card with source). Upload Unlisted to YouTube.
-- [ ] Proposal cover: team name, university, supervisor, members, demo / video / GitHub links in `tools/build_proposal.py`, then `python tools/build_proposal.py`; check it is still 5 pages and < 10 MB (now ~2.7 MB, 5 pages). Rename to `AIH26_T1_<University>_<Team>.pdf`.
+- [x] (9 Dec) Proposal cover: team name, university, supervisor, members, demo / video / GitHub links in `tools/build_proposal.py`, then `python tools/build_proposal.py`; check it is still 5 pages and < 10 MB (now ~2.7 MB, 5 pages). Rename to `AIH26_T1_<University>_<Team>.pdf`.
 - [ ] Look at the 4 proposal screenshots in the PDF (NEEDS_REVIEW).
 - [ ] College / dean letter with the member names.
-- [ ] Licences still open (`NEEDS_HUMAN.md`): voice/{intro,npc,tutorial} clips, 7 voice_*.wav clips, the painted animal textures (now excluded from exports), FLUX.2 klein / Leonardo Phoenix terms, the LICENSE file; the git history still holds the removed Giza model (clean it before making the GitHub repo public).
-- [ ] Push the branch so GitHub Actions CI (`.github/workflows/ci.yml`) runs once; put the repo link on the cover.
+- [ ] Licences still open (`NEEDS_HUMAN.md`): voice/{intro,npc,tutorial} clips, 7 voice_*.wav clips, the painted animal textures (now excluded from exports), FLUX.2 klein / Leonardo Phoenix terms, the LICENSE file; the local git history still holds the removed Giza model; the public GitHub repo is a clean snapshot without it.
+- [x] (9 Dec, commit 4b1746f, public repo, history = 2 commits, secret scan 0 hits) Push the branch so GitHub Actions CI (`.github/workflows/ci.yml`) runs once; put the repo link on the cover.
 - [ ] Optional for phase 1, needed for the final: fill `docs/HUMAN_EVAL.md` (2 raters, 30 replies), then `python tools/qa/human_eval.py score`.
 - [ ] Play `dist/windows/ZamanDetective.exe` by hand once with the network off.
 - [ ] Open the demo link in a private window once more just before submitting.
